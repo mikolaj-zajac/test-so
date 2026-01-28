@@ -1,0 +1,1442 @@
+[
+  {
+    "id": 1,
+    "pytanie": "Zgodnie z definicją, system operacyjny pełni przede wszystkim rolę:",
+    "opcje": {
+      "A": "Interfejsu programistycznego dla zaawansowanych baz danych",
+      "B": "Pośrednika między użytkownikiem a sprzętem komputerowym",
+      "C": "Środowiska do bezpośredniego sterowania rejestrami procesora",
+      "D": "Narzędzia do optymalizacji fizycznej wydajności urządzeń I/O"
+    },
+    "poprawna_odp": "B",
+    "zrodlo": "[1, 2]"
+  },
+  {
+    "id": 2,
+    "pytanie": "Który z wymienionych elementów jest podstawowym zadaniem systemu operacyjnego?",
+    "opcje": {
+      "A": "Implementacja algorytmów szyfrujących dane w locie",
+      "B": "Projektowanie struktur graficznych interfejsu użytkownika",
+      "C": "Kontrola i alokacja dostępnej pamięci operacyjnej",
+      "D": "Zarządzanie protokołami warstwy aplikacyjnej sieci"
+    },
+    "poprawna_odp": "C",
+    "zrodlo": "[1, 2]"
+  },
+  {
+    "id": 3,
+    "pytanie": "Zadanie systemu operacyjnego polegające na planowaniu procesów to:",
+    "opcje": {
+      "A": "Określanie fizycznego rozmieszczenia sektorów na dysku",
+      "B": "Określanie kolejności wykonania programów w czasie",
+      "C": "Monitorowanie temperatury rdzeni procesora głównego",
+      "D": "Zarządzanie przepustowością magistrali systemowej"
+    },
+    "poprawna_odp": "B",
+    "zrodlo": "[1, 3]"
+  },
+  {
+    "id": 4,
+    "pytanie": "Zarządzanie wejściem-wyjściem w SO jest kluczowe ze względu na:",
+    "opcje": {
+      "A": "Potrzebę zapewnienia niezawodności i wydajności systemu",
+      "B": "Konieczność emulacji urządzeń w trybie użytkownika",
+      "C": "Ograniczenia wynikające z architektury von Neumanna",
+      "D": "Wymóg izolacji sterowników od pamięci wirtualnej"
+    },
+    "poprawna_odp": "A",
+    "zrodlo": "[3]"
+  },
+  {
+    "id": 5,
+    "pytanie": "Multiprogramowanie to technika, której głównym celem jest:",
+    "opcje": {
+      "A": "Zwiększenie bezpieczeństwa poprzez izolację procesów",
+      "B": "Optymalne wykorzystanie procesora i zasobów systemu",
+      "C": "Umożliwienie interaktywnej pracy wielu użytkownikom",
+      "D": "Redukcja zapotrzebowania na pamięć fizyczną RAM"
+    },
+    "poprawna_odp": "B",
+    "zrodlo": "[4]"
+  },
+  {
+    "id": 6,
+    "pytanie": "W systemie z multiprogramowaniem, gdy zadanie czeka na zasób I/O:",
+    "opcje": {
+      "A": "Procesor przechodzi w stan uśpienia do czasu przerwania",
+      "B": "System operacyjny przełącza procesor na inne zadanie",
+      "C": "Zadanie jest terminowane i usuwane z pamięci głównej",
+      "D": "System operacyjny zwiększa priorytet oczekującego procesu"
+    },
+    "poprawna_odp": "B",
+    "zrodlo": "[4]"
+  },
+  {
+    "id": 7,
+    "pytanie": "Istotą systemów z podziałem czasu (time-sharing) jest:",
+    "opcje": {
+      "A": "Wykonywanie wielu procesów w sposób ściśle równoległy",
+      "B": "Przydzielanie użytkownikom małych wycinków czasu procesora",
+      "C": "Zarezerwowanie procesora dla jednego zadania aż do końca",
+      "D": "Dynamiczne skalowanie częstotliwości taktowania rdzeni"
+    },
+    "poprawna_odp": "B",
+    "zrodlo": "[5]"
+  },
+  {
+    "id": 8,
+    "pytanie": "Proces w systemie operacyjnym definiujemy najtrafniej jako:",
+    "opcje": {
+      "A": "Zbiór instrukcji przechowywanych na nośniku trwałym",
+      "B": "Program załadowany do pamięci i będący w trakcie wykonywania",
+      "C": "Statyczny obraz kodu binarnego w formacie wykonywalnym",
+      "D": "Instancję biblioteki systemowej współdzielonej przez jądro"
+    },
+    "poprawna_odp": "B",
+    "zrodlo": "[6]"
+  },
+  {
+    "id": 9,
+    "pytanie": "Różnica między programem a procesem polega na tym, że:",
+    "opcje": {
+      "A": "Program to jednostka aktywna, a proces to jednostka pasywna",
+      "B": "Program to jednostka pasywna, a proces to jednostka aktywna",
+      "C": "Program posiada stos, natomiast proces posiada tylko stertę",
+      "D": "Program jest zarządzany przez procesor, a proces przez SO"
+    },
+    "poprawna_odp": "B",
+    "zrodlo": "[6]"
+  },
+  {
+    "id": 10,
+    "pytanie": "W stanie 'Ready' (Gotowy) proces charakteryzuje się tym, że:",
+    "opcje": {
+      "A": "Wykonuje aktualnie instrukcje w trybie użytkownika",
+      "B": "Czeka na przydział czasu procesora przez planistę",
+      "C": "Oczekuje na zakończenie operacji na urządzeniu I/O",
+      "D": "Został wstrzymany z powodu błędu ochrony pamięci"
+    },
+    "poprawna_odp": "B",
+    "zrodlo": "[7]"
+  },
+  {
+    "id": 11,
+    "pytanie": "Sekcja sterty (heap) w strukturze procesu służy do:",
+    "opcje": {
+      "A": "Przechowywania parametrów funkcji i zmiennych lokalnych",
+      "B": "Dynamicznego przydzielania pamięci w czasie działania",
+      "C": "Przechowywania zainicjalizowanych zmiennych globalnych",
+      "D": "Przechowywania kodu binarnego i instrukcji sterujących"
+    },
+    "poprawna_odp": "B",
+    "zrodlo": "[8]"
+  },
+  {
+    "id": 12,
+    "pytanie": "Pamięć wirtualna to mechanizm abstrakcji, który:",
+    "opcje": {
+      "A": "Pozwala na wykonanie procesu niebędącego w całości w RAM",
+      "B": "Zwiększa fizyczną przepustowość pamięci operacyjnej DRAM",
+      "C": "Służy wyłącznie do ochrony rejestrów procesora głównego",
+      "D": "Eliminuje potrzebę stosowania stronicowania w jądrze"
+    },
+    "poprawna_odp": "A",
+    "zrodlo": "[8]"
+  },
+  {
+    "id": 13,
+    "pytanie": "Główną zaletą schematu pamięci wirtualnej dla programisty jest:",
+    "opcje": {
+      "A": "Możliwość bezpośredniego adresowania fizycznego urządzeń",
+      "B": "Uruchamianie programów większych niż rzeczywista pamięć RAM",
+      "C": "Gwarancja wykonania instrukcji w czasie rzeczywistym",
+      "D": "Automatyczna optymalizacja zużycia energii procesora"
+    },
+    "poprawna_odp": "B",
+    "zrodlo": "[8]"
+  },
+  {
+    "id": 14,
+    "pytanie": "Zastosowanie timera w systemie operacyjnym ma na celu:",
+    "opcje": {
+      "A": "Synchronizację zegarów w systemach rozproszonych",
+      "B": "Uniemożliwienie programowi zajęcia procesora na zawsze",
+      "C": "Mierzenie czasu odpowiedzi urządzeń wejścia-wyjścia",
+      "D": "Zwiększenie liczby instrukcji wykonywanych w cyklu"
+    },
+    "poprawna_odp": "B",
+    "zrodlo": "[9]"
+  },
+  {
+    "id": 15,
+    "pytanie": "Wywołanie systemowe (system call) definiujemy jako:",
+    "opcje": {
+      "A": "Polecenie powłoki służące do zarządzania plikami",
+      "B": "Interfejs do usług udostępnianych przez jądro systemu",
+      "C": "Przerwanie sprzętowe generowane przez klawiaturę",
+      "D": "Mechanizm bezpośredniej wymiany danych między procesami"
+    },
+    "poprawna_odp": "B",
+    "zrodlo": "[10]"
+  },
+  {
+    "id": 16,
+    "pytanie": "W trybie jądra (kernel mode) procesor posiada:",
+    "opcje": {
+      "A": "Dostęp wyłącznie do instrukcji arytmetycznych i logicznych",
+      "B": "Pełny dostęp do sprzętu i instrukcji uprzywilejowanych",
+      "C": "Dostęp do pamięci ograniczonej przez tablicę stron procesu",
+      "D": "Ograniczoną możliwość generowania przerwań maskowalnych"
+    },
+    "poprawna_odp": "B",
+    "zrodlo": "[11]"
+  },
+  {
+    "id": 17,
+    "pytanie": "Pułapka (trap) jest przerwaniem programowym spowodowanym przez:",
+    "opcje": {
+      "A": "Zdarzenie asynchroniczne pochodzące od kontrolera dysku",
+      "B": "Błąd w programie lub żądanie wykonania usługi systemowej",
+      "C": "Spadek napięcia na magistrali zasilającej procesor",
+      "D": "Konieczność odświeżenia zawartości komórek pamięci DRAM"
+    },
+    "poprawna_odp": "B",
+    "zrodlo": "[12]"
+  },
+  {
+    "id": 18,
+    "pytanie": "Usługa systemowa 'Accounting' (Dziennik) odpowiada za:",
+    "opcje": {
+      "A": "Weryfikację uprawnień dostępu do plików systemowych",
+      "B": "Śledzenie zużycia zasobów przez poszczególne programy",
+      "C": "Tworzenie kopii zapasowych danych w systemie plików",
+      "D": "Zarządzanie kontami użytkowników i ich hasłami"
+    },
+    "poprawna_odp": "B",
+    "zrodlo": "[13]"
+  },
+  {
+    "id": 19,
+    "pytanie": "Ochrona zasobów (Protection) w systemie operacyjnym polega na:",
+    "opcje": {
+      "A": "Szyfrowaniu komunikacji sieciowej między komputerami",
+      "B": "Kontrolowaniu dostępu procesów do zasobów systemowych",
+      "C": "Zapewnieniu ciągłości zasilania dla pamięci lotnej RAM",
+      "D": "Izolacji fizycznej procesorów w systemach wielordzeniowych"
+    },
+    "poprawna_odp": "B",
+    "zrodlo": "[13, 14]"
+  },
+  {
+    "id": 20,
+    "pytanie": "System rozproszony to zbiór systemów połączonych siecią, który:",
+    "opcje": {
+      "A": "Działa wyłącznie na procesorach o identycznej architekturze",
+      "B": "Zapewnia użytkownikom dostęp do rozproszonych zasobów",
+      "C": "Eliminuje potrzebę stosowania systemów plików na hostach",
+      "D": "Wymaga fizycznej bliskości wszystkich jednostek obliczeniowych"
+    },
+    "poprawna_odp": "B",
+    "zrodlo": "[15, 16]"
+  },
+  {
+    "id": 21,
+    "pytanie": "Cechą odróżniającą pamięć RAM od pamięci trwałych jest:",
+    "opcje": {
+      "A": "Możliwość przechowywania danych bez zasilania",
+      "B": "Utrata zawartości po wyłączeniu zasilania (lotność)",
+      "C": "Brak bezpośredniego dostępu procesora do komórek pamięci",
+      "D": "Wielokrotnie większa pojemność niż w przypadku dysków SSD"
+    },
+    "poprawna_odp": "B",
+    "zrodlo": "[17, 18]"
+  },
+  {
+    "id": 22,
+    "pytanie": "Polecenie 'ls -l' w systemach Unix/Linux wyświetla dodatkowo:",
+    "opcje": {
+      "A": "Pełną strukturę drzewiastą podkatalogów",
+      "B": "Uprawnienia, właściciela, rozmiar i datę modyfikacji",
+      "C": "Zawartość plików tekstowych w formacie szesnastkowym",
+      "D": "Listę procesów aktualnie korzystających z danych plików"
+    },
+    "poprawna_odp": "B",
+    "zrodlo": "[19]"
+  },
+  {
+    "id": 23,
+    "pytanie": "Polecenie 'pwd' zwraca informację o:",
+    "opcje": {
+      "A": "Aktualnym haśle zalogowanego użytkownika",
+      "B": "Pełnej ścieżce do bieżącego katalogu roboczego",
+      "C": "Liczbie procesów działających w tle terminala",
+      "D": "Nazwie hosta w lokalnej sieci komputerowej"
+    },
+    "poprawna_odp": "B",
+    "zrodlo": "[20]"
+  },
+  {
+    "id": 24,
+    "pytanie": "Opcja '-p' w poleceniu 'mkdir' służy do:",
+    "opcje": {
+      "A": "Nadawania uprawnień (permissions) nowym katalogom",
+      "B": "Tworzenia brakujących katalogów nadrzędnych w ścieżce",
+      "C": "Pokazywania postępu (progress) tworzenia struktur",
+      "D": "Zabezpieczania (protect) katalogów hasłem systemowym"
+    },
+    "poprawna_odp": "B",
+    "zrodlo": "[21]"
+  },
+  {
+    "id": 25,
+    "pytanie": "Polecenie 'cp -u' wykonuje kopiowanie tylko wtedy, gdy:",
+    "opcje": {
+      "A": "Plik docelowy jest zabezpieczony przed zapisem",
+      "B": "Źródło jest nowsze od celu lub cel nie istnieje",
+      "C": "Użytkownik posiada uprawnienia administratora (root)",
+      "D": "Pliki mają identyczną sumę kontrolną MD5"
+    },
+    "poprawna_odp": "B",
+    "zrodlo": "[21]"
+  },
+  {
+    "id": 26,
+    "pytanie": "Zastosowanie polecenia 'touch' obejmuje głównie:",
+    "opcje": {
+      "A": "Sprawdzanie integralności plików systemowych",
+      "B": "Tworzenie pustych plików lub zmianę znaczników czasu",
+      "C": "Fizyczne usuwanie danych z sektorów dysku",
+      "D": "Wyświetlanie atrybutów bezpieczeństwa plików"
+    },
+    "poprawna_odp": "B",
+    "zrodlo": "[22]"
+  },
+  {
+    "id": 27,
+    "pytanie": "Polecenie 'tail -f' jest szczególnie przydatne do:",
+    "opcje": {
+      "A": "Szybkiego przewijania pliku do jego początku",
+      "B": "Ciągłego podglądu zmian w pliku w czasie rzeczywistym",
+      "C": "Formatowania końcowych sektorów partycji Linux",
+      "D": "Wyszukiwania fraz tekstowych od końca dokumentu"
+    },
+    "poprawna_odp": "B",
+    "zrodlo": "[23]"
+  },
+  {
+    "id": 28,
+    "pytanie": "W poleceniu 'grep -rni' opcja '-i' oznacza:",
+    "opcje": {
+      "A": "Wyświetlanie informacji o indeksach plików",
+      "B": "Ignorowanie wielkości liter podczas wyszukiwania",
+      "C": "Przeszukiwanie wyłącznie plików binarnych",
+      "D": "Wymuszenie interaktywnego trybu potwierdzania"
+    },
+    "poprawna_odp": "B",
+    "zrodlo": "[24]"
+  },
+  {
+    "id": 29,
+    "pytanie": "Polecenie 'uname -a' wyświetla między innymi:",
+    "opcje": {
+      "A": "Listę aktywnych połączeń sieciowych",
+      "B": "Wersję jądra i typ architektury procesora",
+      "C": "Szczegółowe statystyki użycia pamięci RAM",
+      "D": "Nazwy wszystkich użytkowników w systemie"
+    },
+    "poprawna_odp": "B",
+    "zrodlo": "[24, 25]"
+  },
+  {
+    "id": 30,
+    "pytanie": "Polecenie 'df -h' wyświetla ilość wolnego miejsca:",
+    "opcje": {
+      "A": "W pamięci podręcznej procesora (cache)",
+      "B": "Na zamontowanych systemach plików w czytelnym formacie",
+      "C": "W obszarze wymiany (swap) pamięci wirtualnej",
+      "D": "W strukturach danych tablicy deskryptorów procesów"
+    },
+    "poprawna_odp": "B",
+    "zrodlo": "[25]"
+  },
+  {
+    "id": 31,
+    "pytanie": "Operator '>' w powłoce shell powoduje:",
+    "opcje": {
+      "A": "Przekazanie wyjścia do innego polecenia (potok)",
+      "B": "Przekierowanie wyjścia do pliku (z nadpisaniem)",
+      "C": "Dopisanie wyniku polecenia na końcu pliku",
+      "D": "Porównanie dwóch plików pod kątem wielkości"
+    },
+    "poprawna_odp": "B",
+    "zrodlo": "[26]"
+  },
+  {
+    "id": 32,
+    "pytanie": "Operator potoku '|' (pipe) służy do:",
+    "opcje": {
+      "A": "Łączenia dwóch plików w jeden strumień binarny",
+      "B": "Przekazywania wyjścia jednego polecenia na wejście drugiego",
+      "C": "Równoległego uruchamiania dwóch niezależnych programów",
+      "D": "Przekierowania błędów systemowych do pliku logów"
+    },
+    "poprawna_odp": "B",
+    "zrodlo": "[26]"
+  },
+  {
+    "id": 33,
+    "pytanie": "Przerwanie sprzętowe (interrupt) jest mechanizmem, w którym:",
+    "opcje": {
+      "A": "Użytkownik wymusza zatrzymanie procesu klawiszem Ctrl+C",
+      "B": "Sprzęt wskazuje procesorowi zdarzenie wymagające uwagi SO",
+      "C": "Procesor kończy wykonywanie aktualnej instrukcji i wyłącza się",
+      "D": "Jądro systemu operacyjnego sprawdza stan wszystkich urządzeń"
+    },
+    "poprawna_odp": "B",
+    "zrodlo": "[27]"
+  },
+  {
+    "id": 34,
+    "pytanie": "Przerwania niemaskowalne (NMI) wyróżniają się tym, że:",
+    "opcje": {
+      "A": "Mogą być ignorowane przez system w trybie oszczędzania energii",
+      "B": "Nie można ich zablokować i służą do sygnalizowania błędów krytycznych",
+      "C": "Są generowane wyłącznie przez urządzenia peryferyjne USB",
+      "D": "Posiadają najniższy priorytet w kontrolerze przerwań procesora"
+    },
+    "poprawna_odp": "B",
+    "zrodlo": "[28, 29]"
+  },
+  {
+    "id": 35,
+    "pytanie": "W architekturze von Neumanna procesor może ładować instrukcje wyłącznie z:",
+    "opcje": {
+      "A": "Pamięci masowej (dyski twarde i SSD)",
+      "B": "Pamięci głównej (operacyjnej)",
+      "C": "Zewnętrznych kontrolerów wejścia-wyjścia",
+      "D": "Rejestrów konfiguracyjnych mostka północnego"
+    },
+    "poprawna_odp": "B",
+    "zrodlo": "[30, 31]"
+  },
+  {
+    "id": 36,
+    "pytanie": "Architektura NUMA (NonUniform Memory Access) charakteryzuje się:",
+    "opcje": {
+      "A": "Jednakowym czasem dostępu do każdej komórki pamięci RAM",
+      "B": "Nierównomiernym czasem dostępu zależnym od lokalizacji danych",
+      "C": "Wykorzystaniem wyłącznie jednego, centralnego procesora",
+      "D": "Całkowitą izolacją pamięci podręcznej od pamięci głównej"
+    },
+    "poprawna_odp": "B",
+    "zrodlo": "[32]"
+  },
+  {
+    "id": 37,
+    "pytanie": "Zwiększona niezawodność (reliability) systemów wieloprocesorowych polega na:",
+    "opcje": {
+      "A": "Szybszym wykonywaniu pojedynczych instrukcji arytmetycznych",
+      "B": "Przejęciu zadań uszkodzonego procesora przez pozostałe jednostki",
+      "C": "Zastosowaniu redundantnych modułów pamięci operacyjnej",
+      "D": "Możliwości pracy bez konieczności chłodzenia procesorów"
+    },
+    "poprawna_odp": "B",
+    "zrodlo": "[33]"
+  },
+  {
+    "id": 38,
+    "pytanie": "Klaster asymetryczny działa w trybie, w którym:",
+    "opcje": {
+      "A": "Wszystkie maszyny uruchamiają aplikacje jednocześnie",
+      "B": "Jedna maszyna jest w trybie gotowości (hot-standby), a druga pracuje",
+      "C": "Zadania są rozdzielane losowo między wszystkie dostępne węzły",
+      "D": "Systemy nie współdzielą ze sobą żadnej pamięci masowej"
+    },
+    "poprawna_odp": "B",
+    "zrodlo": "[34]"
+  },
+  {
+    "id": 39,
+    "pytanie": "Mechanizm DMA (Direct Memory Access) ma na celu:",
+    "opcje": {
+      "A": "Bezpośrednie przesyłanie danych między I/O a RAM bez udziału CPU",
+      "B": "Zwiększenie częstotliwości taktowania magistrali systemowej",
+      "C": "Zablokowanie dostępu procesora do pamięci głównej",
+      "D": "Emulację urządzeń wejścia-wyjścia w pamięci wirtualnej"
+    },
+    "poprawna_odp": "A",
+    "zrodlo": "[35]"
+  },
+  {
+    "id": 40,
+    "pytanie": "Bitmapy (mapy bitowe) w zarządzaniu zasobami są efektywne, ponieważ:",
+    "opcje": {
+      "A": "Pozwalają na przechowywanie skomplikowanych obiektów graficznych",
+      "B": "Używają jednego bitu do reprezentowania stanu pojedynczego zasobu",
+      "C": "Zwiększają fizyczną pojemność nośników danych poprzez kompresję",
+      "D": "Są jedynym sposobem na adresowanie pamięci w trybie jądra"
+    },
+    "poprawna_odp": "B",
+    "zrodlo": "[36]"
+  },
+  {
+    "id": 41,
+    "pytanie": "Komponent zarządzający pamięcią w podsystemie I/O odpowiada za:",
+    "opcje": {
+      "A": "Fizyczne formatowanie sektorów na dysku twardym",
+      "B": "Buforowanie, buforowanie (caching) i spooling",
+      "C": "Instalację sterowników dla nowych urządzeń USB",
+      "D": "Tłumaczenie nazw plików na ich fizyczne adresy"
+    },
+    "poprawna_odp": "B",
+    "zrodlo": "[37, 38]"
+  },
+  {
+    "id": 42,
+    "pytanie": "W architekturze UMA (Uniform Memory Access) czas dostępu do RAM:",
+    "opcje": {
+      "A": "Zależy od obciążenia procesora w danej chwili",
+      "B": "Jest taki sam z poziomu dowolnego procesora",
+      "C": "Różni się w zależności od numeru szyny adresowej",
+      "D": "Jest mniejszy dla instrukcji niż dla danych"
+    },
+    "poprawna_odp": "B",
+    "zrodlo": "[39]"
+  },
+  {
+    "id": 43,
+    "pytanie": "Failover w klastrach komputerowych to proces:",
+    "opcje": {
+      "A": "Dynamicznego zwiększania mocy obliczeniowej procesora",
+      "B": "Automatycznego przejęcia usług przez inny węzeł po awarii",
+      "C": "Ręcznego restartowania wszystkich maszyn w sieci",
+      "D": "Szyfrowania danych przesyłanych między węzłami"
+    },
+    "poprawna_odp": "B",
+    "zrodlo": "[40]"
+  },
+  {
+    "id": 44,
+    "pytanie": "Rola API (Application Programming Interface) polega na:",
+    "opcje": {
+      "A": "Bezpośrednim sterowaniu napięciem na procesorze",
+      "B": "Udostępnieniu znormalizowanego interfejsu do usług jądra",
+      "C": "Zastępowaniu systemu operacyjnego w prostych zadaniach",
+      "D": "Kompilowaniu kodu źródłowego do postaci kodu maszynowego"
+    },
+    "poprawna_odp": "B",
+    "zrodlo": "[41]"
+  },
+  {
+    "id": 45,
+    "pytanie": "Struktura monolityczna jądra charakteryzuje się tym, że:",
+    "opcje": {
+      "A": "Każdy sterownik działa w osobnej, izolowanej przestrzeni adresowej",
+      "B": "Cała funkcjonalność działa w jednym binarnym pliku w trybie jądra",
+      "C": "System jest podzielony na setki małych modułów komunikujących się przez IPC",
+      "D": "Jądro nie posiada bezpośredniego dostępu do sprzętu komputerowego"
+    },
+    "poprawna_odp": "B",
+    "zrodlo": "[42]"
+  },
+  {
+    "id": 46,
+    "pytanie": "Główną ideą mikrojądra (microkernel) jest:",
+    "opcje": {
+      "A": "Maksymalne zwiększenie rozmiaru jądra dla lepszej wydajności",
+      "B": "Utrzymanie minimalnego jądra z usługami w przestrzeni użytkownika",
+      "C": "Rezygnacja z mechanizmów komunikacji międzyprocesowej (IPC)",
+      "D": "Wykonywanie wszystkich usług systemu w trybie uprzywilejowanym"
+    },
+    "poprawna_odp": "B",
+    "zrodlo": "[43]"
+  },
+  {
+    "id": 47,
+    "pytanie": "W architekturze warstwowej systemu operacyjnego:",
+    "opcje": {
+      "A": "Warstwy mogą dowolnie wywoływać funkcje z warstw wyższych",
+      "B": "Każda warstwa wykorzystuje wyłącznie usługi warstwy poniżej",
+      "C": "Warstwa 0 odpowiada za graficzny interfejs użytkownika (GUI)",
+      "D": "Wszystkie warstwy mają identyczny poziom uprawnień procesora"
+    },
+    "poprawna_odp": "B",
+    "zrodlo": "[44]"
+  },
+  {
+    "id": 48,
+    "pytanie": "Moduły jądra (LKM) w systemie Linux pozwalają na:",
+    "opcje": {
+      "A": "Pisanie aplikacji bez znajomości wywołań systemowych",
+      "B": "Dynamiczne ładowanie sterowników bez restartu systemu",
+      "C": "Całkowitą eliminację trybu użytkownika w procesorze",
+      "D": "Zwiększenie liczby rejestrów dostępnych dla procesów"
+    },
+    "poprawna_odp": "B",
+    "zrodlo": "[45]"
+  },
+  {
+    "id": 49,
+    "pytanie": "Bootloader w procesie startu systemu odpowiada za:",
+    "opcje": {
+      "A": "Sprawdzenie poprawności haseł użytkowników w bazie danych",
+      "B": "Lokalizację i załadowanie jądra systemu do pamięci RAM",
+      "C": "Zarządzanie priorytetami procesów w kolejce gotowości",
+      "D": "Fizyczne przetestowanie wszystkich komórek pamięci operacyjnej"
+    },
+    "poprawna_odp": "B",
+    "zrodlo": "[46]"
+  },
+  {
+    "id": 50,
+    "pytanie": "Initramfs to tymczasowy system plików, który jest:",
+    "opcje": {
+      "A": "Zapisywany na partycji wymiany (swap) po każdym starcie",
+      "B": "Przechowywany w RAM i używany podczas inicjalizacji jądra",
+      "C": "Wykorzystywany do przechowywania logów błędów sprzętowych",
+      "D": "Tworzony przez kompilator C w procesie konsolidacji"
+    },
+    "poprawna_odp": "B",
+    "zrodlo": "[47]"
+  },
+  {
+    "id": 51,
+    "pytanie": "Linker (konsolidator) pełni rolę narzędzia, które:",
+    "opcje": {
+      "A": "Zastępuje biblioteki standardowe kodem maszynowym",
+      "B": "Łączy moduły obiektowe w jeden binarny plik wykonywalny",
+      "C": "Przenosi procesy między różnymi rdzeniami procesora",
+      "D": "Szyfruje kod źródłowy przed jego kompilacją"
+    },
+    "poprawna_odp": "B",
+    "zrodlo": "[48]"
+  },
+  {
+    "id": 52,
+    "pytanie": "Loader (ładowacz programu) odpowiada za:",
+    "opcje": {
+      "A": "Pobranie najnowszej wersji oprogramowania z sieci",
+      "B": "Umieszczenie pliku wykonywalnego w pamięci RAM",
+      "C": "Tłumaczenie instrukcji asemblera na kod binarny",
+      "D": "Weryfikację certyfikatów cyfrowych aplikacji"
+    },
+    "poprawna_odp": "B",
+    "zrodlo": "[49]"
+  },
+  {
+    "id": 53,
+    "pytanie": "Polecenie 'make menuconfig' przy budowie jądra służy do:",
+    "opcje": {
+      "A": "Automatycznej instalacji sterowników karty graficznej",
+      "B": "Konfiguracji opcji i parametrów jądra przed kompilacją",
+      "C": "Wyświetlenia listy błędów podczas linkowania modułów",
+      "D": "Uruchomienia graficznego instalatora dystrybucji Linux"
+    },
+    "poprawna_odp": "B",
+    "zrodlo": "[49]"
+  },
+  {
+    "id": 54,
+    "pytanie": "Sekcja tekstu (text section) w pamięci procesu zawiera:",
+    "opcje": {
+      "A": "Dane wejściowe od użytkownika wprowadzone w konsoli",
+      "B": "Kod wykonywalny (instrukcje maszynowe) programu",
+      "C": "Zmienne lokalne zadeklarowane wewnątrz funkcji",
+      "D": "Wskaźniki do dynamicznie zaalokowanych struktur danych"
+    },
+    "poprawna_odp": "B",
+    "zrodlo": "[50]"
+  },
+  {
+    "id": 55,
+    "pytanie": "Sekcja BSS (część sekcji danych) przechowuje:",
+    "opcje": {
+      "A": "Zainicjalizowane zmienne statyczne programu",
+      "B": "Nieinicjalizowane zmienne globalne procesu",
+      "C": "Adresy powrotu z wywołań podprogramów",
+      "D": "Historię wszystkich wywołań systemowych procesu"
+    },
+    "poprawna_odp": "B",
+    "zrodlo": "[50]"
+  },
+  {
+    "id": 56,
+    "pytanie": "Sekcja stosu (stack) w procesie charakteryzuje się tym, że:",
+    "opcje": {
+      "A": "Jej rozmiar jest stały i niezmienny przez cały czas pracy",
+      "B": "Służy do przechowywania danych tymczasowych funkcji",
+      "C": "Wszystkie dane w niej zawarte są widoczne dla innych procesów",
+      "D": "Rośnie w górę w kierunku sekcji tekstu"
+    },
+    "poprawna_odp": "B",
+    "zrodlo": "[51]"
+  },
+  {
+    "id": 57,
+    "pytanie": "Proces w stanie 'Zombie' w systemie Linux to proces, który:",
+    "opcje": {
+      "A": "Został wstrzymany sygnałem SIGSTOP przez użytkownika",
+      "B": "Zakończył działanie, ale jego PCB czeka na odczyt przez rodzica",
+      "C": "Próbuje uzyskać dostęp do nieistniejącego urządzenia I/O",
+      "D": "Działa w tle bez przypisanego terminala sterującego"
+    },
+    "poprawna_odp": "B",
+    "zrodlo": "[52]"
+  },
+  {
+    "id": 58,
+    "pytanie": "PCB (Process Control Block) zawiera Licznik Programu (PC), który:",
+    "opcje": {
+      "A": "Zlicza całkowitą liczbę instrukcji wykonanych przez proces",
+      "B": "Wskazuje adres następnej instrukcji do wykonania",
+      "C": "Określa numer priorytetu procesu w kolejce planisty",
+      "D": "Przechowuje identyfikator (PID) procesu nadrzędnego"
+    },
+    "poprawna_odp": "B",
+    "zrodlo": "[53]"
+  },
+  {
+    "id": 59,
+    "pytanie": "Zmiana kontekstu (context switch) wiąże się z:",
+    "opcje": {
+      "A": "Fizycznym przeniesieniem danych procesu z RAM na dysk",
+      "B": "Zapisaniem i wczytaniem stanu procesów z ich PCB",
+      "C": "Zmianą priorytetu procesu z trybu niskiego na wysoki",
+      "D": "Przełączeniem monitora z trybu graficznego na tekstowy"
+    },
+    "poprawna_odp": "B",
+    "zrodlo": "[54, 55]"
+  },
+  {
+    "id": 60,
+    "pytanie": "Funkcja 'fork()' w systemach Unix/Linux służy do:",
+    "opcje": {
+      "A": "Zakończenia bieżącego procesu i zwolnienia jego zasobów",
+      "B": "Utworzenia procesu-potomka będącego duplikatem rodzica",
+      "C": "Uruchomienia nowego programu w bieżącej przestrzeni adresowej",
+      "D": "Synchronizacji wątków za pomocą zmiennych warunkowych"
+    },
+    "poprawna_odp": "B",
+    "zrodlo": "[55]"
+  },
+  {
+    "id": 61,
+    "pytanie": "Funkcja 'execlp()' działa w taki sposób, że:",
+    "opcje": {
+      "A": "Tworzy nowy PID dla ładowanego programu w systemie",
+      "B": "Zastępuje obraz bieżącego procesu nowym programem",
+      "C": "Uruchamia program jako niezależny wątek jądra",
+      "D": "Kopiuje kod programu do współdzielonego segmentu pamięci"
+    },
+    "poprawna_odp": "B",
+    "zrodlo": "[55]"
+  },
+  {
+    "id": 62,
+    "pytanie": "Proces współdziałający (cooperating) różni się od niezależnego tym, że:",
+    "opcje": {
+      "A": "Zawsze wykonuje się szybciej dzięki optymalizacji jądra",
+      "B": "Może wpływać na inne procesy lub wymieniać z nimi dane",
+      "C": "Nie wymaga przydziału czasu procesora przez system",
+      "D": "Posiada bezpośredni dostęp do rejestrów kontrolnych I/O"
+    },
+    "poprawna_odp": "B",
+    "zrodlo": "[56, 57]"
+  },
+  {
+    "id": 63,
+    "pytanie": "Komunikacja IPC poprzez pamięć współdzieloną polega na:",
+    "opcje": {
+      "A": "Wysyłaniu komunikatów przez systemowe skrzynki pocztowe",
+      "B": "Dostępie wielu procesów do tego samego obszaru RAM",
+      "C": "Przesyłaniu danych za pośrednictwem gniazd sieciowych (sockets)",
+      "D": "Zapisywaniu wyników pracy procesów do plików tymczasowych"
+    },
+    "poprawna_odp": "B",
+    "zrodlo": "[57]"
+  },
+  {
+    "id": 64,
+    "pytanie": "Komunikacja bezpośrednia w schemacie IPC wymaga:",
+    "opcje": {
+      "A": "Stworzenia obiektu pośredniczącego w jądrze systemu",
+      "B": "Jawnego adresowania odbiorcy przez jego identyfikator",
+      "C": "Wykorzystania wyłącznie pamięci podręcznej procesora",
+      "D": "Użycia sygnałów systemowych do powiadamiania o danych"
+    },
+    "poprawna_odp": "B",
+    "zrodlo": "[58]"
+  },
+  {
+    "id": 65,
+    "pytanie": "Bufor o pojemności zero (Zero Capacity) charakteryzuje się:",
+    "opcje": {
+      "A": "Nieskończoną wielkością kolejki komunikatów w jądrze",
+      "B": "Wymogiem jednoczesnego działania nadawcy i odbiorcy",
+      "C": "Automatycznym usuwaniem wiadomości po 1 milisekundzie",
+      "D": "Brakiem możliwości przesyłania danych binarnych"
+    },
+    "poprawna_odp": "B",
+    "zrodlo": "[59]"
+  },
+  {
+    "id": 66,
+    "pytanie": "Analiza procesów współdziałających jest trudna ze względu na:",
+    "opcje": {
+      "A": "Brak odpowiednich narzędzi w powłoce systemowej Linux",
+      "B": "Niedeterministyczne wyniki zależne od warunków czasowych",
+      "C": "Konieczność stosowania wyłącznie języków niskiego poziomu",
+      "D": "Ograniczoną liczbę deskryptorów plików w procesie"
+    },
+    "poprawna_odp": "B",
+    "zrodlo": "[60]"
+  },
+  {
+    "id": 67,
+    "pytanie": "Wątki w ramach jednego procesu współdzielą ze sobą:",
+    "opcje": {
+      "A": "Własne liczniki programu i rejestry procesora",
+      "B": "Wirtualną przestrzeń adresową i otwarte pliki",
+      "C": "Oddzielne stosy wykonawcze dla każdej funkcji",
+      "D": "Identyfikatory procesów nadrzędnych (PPID)"
+    },
+    "poprawna_odp": "B",
+    "zrodlo": "[61]"
+  },
+  {
+    "id": 68,
+    "pytanie": "Równoległość danych (data parallelism) skupia się na:",
+    "opcje": {
+      "A": "Wykonywaniu różnych zadań na identycznych danych",
+      "B": "Podziale tych samych danych między wiele rdzeni obliczeniowych",
+      "C": "Zwiększeniu szybkości zapisu na dyskach macierzy RAID",
+      "D": "Przesyłaniu danych wieloma kanałami komunikacyjnymi jednocześnie"
+    },
+    "poprawna_odp": "B",
+    "zrodlo": "[62]"
+  },
+  {
+    "id": 69,
+    "pytanie": "W modelu wielowątkowości 'many-to-one':",
+    "opcje": {
+      "A": "Każdy wątek użytkownika posiada własny wątek jądra",
+      "B": "Wiele wątków użytkownika mapuje się na jeden wątek jądra",
+      "C": "Wątki jądra mogą dowolnie przejmować zadania użytkownika",
+      "D": "System operacyjny nie obsługuje przełączania kontekstu"
+    },
+    "poprawna_odp": "B",
+    "zrodlo": "[63]"
+  },
+  {
+    "id": 70,
+    "pytanie": "Model 'one-to-one' w wielowątkowości zapewnia:",
+    "opcje": {
+      "A": "Większą wydajność poprzez brak użycia wątków jądra",
+      "B": "Prawdziwą równoległość na systemach wieloprocesorowych",
+      "C": "Ograniczenie liczby procesów możliwych do uruchomienia",
+      "D": "Automatyczne szyfrowanie danych wewnątrz procesów"
+    },
+    "poprawna_odp": "B",
+    "zrodlo": "[64]"
+  },
+  {
+    "id": 71,
+    "pytanie": "Przełączanie między wątkami jest szybsze niż między procesami, ponieważ:",
+    "opcje": {
+      "A": "Wątki nie posiadają żadnych rejestrów procesora",
+      "B": "Wątki współdzielą tę samą przestrzeń adresową",
+      "C": "Jądro systemu nie bierze udziału w planowaniu wątków",
+      "D": "Wątki są zawsze przechowywane w pamięci podręcznej L1"
+    },
+    "poprawna_odp": "B",
+    "zrodlo": "[65]"
+  },
+  {
+    "id": 72,
+    "pytanie": "Warunek wzajemnego wykluczania (mutual exclusion) gwarantuje, że:",
+    "opcje": {
+      "A": "Wszystkie procesy zostaną wykonane w skończonym czasie",
+      "B": "Tylko jeden proces naraz korzysta z zasobu krytycznego",
+      "C": "Dane w pamięci RAM nigdy nie zostaną usunięte",
+      "D": "Procesor zawsze wykonuje co najmniej jedno zadanie"
+    },
+    "poprawna_odp": "B",
+    "zrodlo": "[66]"
+  },
+  {
+    "id": 73,
+    "pytanie": "Problem producenta i konsumenta dotyczy głównie synchronizacji:",
+    "opcje": {
+      "A": "Dostępu do wspólnego, ograniczonego bufora danych",
+      "B": "Prędkości taktowania procesora i pamięci operacyjnej",
+      "C": "Uprawnień użytkowników w systemie rozproszonym",
+      "D": "Kolejności przesyłania pakietów w sieci lokalnej"
+    },
+    "poprawna_odp": "A",
+    "zrodlo": "[66, 67]"
+  },
+  {
+    "id": 74,
+    "pytanie": "Instrukcja Compare-and-Swap (CAS) jest wykonywana:",
+    "opcje": {
+      "A": "Jako seria wywołań systemowych w trybie użytkownika",
+      "B": "Atomowo (niepodzielnie) na poziomie procesora",
+      "C": "Tylko wtedy, gdy system wykryje warunek wyścigu",
+      "D": "Przez specjalny sterownik w podsystemie wejścia-wyjścia"
+    },
+    "poprawna_odp": "B",
+    "zrodlo": "[68]"
+  },
+  {
+    "id": 75,
+    "pytanie": "Operacja 'semWait(s)' na semaforze powoduje:",
+    "opcje": {
+      "A": "Inkrementację wartości semafora i wybudzenie procesu",
+      "B": "Dekrementację wartości i ewentualne zablokowanie procesu",
+      "C": "Całkowite usunięcie semafora z pamięci jądra",
+      "D": "Sprawdzenie, czy semafor posiada wartość logiczną TRUE"
+    },
+    "poprawna_odp": "B",
+    "zrodlo": "[69]"
+  },
+  {
+    "id": 76,
+    "pytanie": "Monitor jako mechanizm synchronizacji charakteryzuje się:",
+    "opcje": {
+      "A": "Koniecznością ręcznego ustawiania blokad przez programistę",
+      "B": "Automatycznym zapewnianiem wzajemnego wykluczania",
+      "C": "Działaniem wyłącznie w systemach jednoprocesorowych",
+      "D": "Brakiem wsparcia dla zmiennych warunkowych"
+    },
+    "poprawna_odp": "B",
+    "zrodlo": "[70]"
+  },
+  {
+    "id": 77,
+    "pytanie": "Oczekiwanie aktywne (busy waiting) jest uznawane za niepożądane, ponieważ:",
+    "opcje": {
+      "A": "Zbyt szybko zwalnia zasoby systemowe dla innych zadań",
+      "B": "Marnuje czas procesora na bezużyteczne sprawdzanie warunku",
+      "C": "Powoduje natychmiastowe zakończenie procesu z błędem",
+      "D": "Wymaga przydzielenia dodatkowej pamięci na stosie"
+    },
+    "poprawna_odp": "B",
+    "zrodlo": "[71]"
+  },
+  {
+    "id": 78,
+    "pytanie": "Brak zagłodzenia (no starvation) oznacza dla procesu, że:",
+    "opcje": {
+      "A": "Zawsze będzie miał dostęp do 100% mocy procesora",
+      "B": "Otrzyma żądany zasób w skończonym czasie",
+      "C": "Nigdy nie zostanie zablokowany przez inne procesy",
+      "D": "Może korzystać z zasobów bez posiadania uprawnień"
+    },
+    "poprawna_odp": "B",
+    "zrodlo": "[71, 72]"
+  },
+  {
+    "id": 79,
+    "pytanie": "Deadlock (zakleszczenie) to sytuacja, w której:",
+    "opcje": {
+      "A": "Procesor wykonuje instrukcję dzielenia przez zero",
+      "B": "Zbiór procesów czeka na zdarzenia, które mogą wywołać tylko one same",
+      "C": "Użytkownik zablokował dostęp do terminala hasłem",
+      "D": "System operacyjny nie posiada wystarczającej ilości RAM"
+    },
+    "poprawna_odp": "B",
+    "zrodlo": "[72]"
+  },
+  {
+    "id": 80,
+    "pytanie": "Który z wymienionych jest jednym z warunków koniecznych Coffmana?",
+    "opcje": {
+      "A": "Wykorzystanie pamięci wirtualnej (virtual memory)",
+      "B": "Wstrzymanie i oczekiwanie (hold and wait)",
+      "C": "Wielowątkowość (multithreading)",
+      "D": "Stronicowanie na żądanie (demand paging)"
+    },
+    "poprawna_odp": "B",
+    "zrodlo": "[73]"
+  },
+  {
+    "id": 81,
+    "pytanie": "Strategia unikania deadlocka (avoidance) polega na:",
+    "opcje": {
+      "A": "Zabronieniu procesom posiadania więcej niż jednego zasobu",
+      "B": "Sprawdzaniu, czy przydział zasobów prowadzi do stanu bezpiecznego",
+      "C": "Cyklicznym restartowaniu usług systemowych w tle",
+      "D": "Ignorowaniu problemu aż do momentu zawieszenia systemu"
+    },
+    "poprawna_odp": "B",
+    "zrodlo": "[74]"
+  },
+  {
+    "id": 82,
+    "pytanie": "Algorytm bankiera wykorzystuje Macierz Roszczeń (Claim matrix) do:",
+    "opcje": {
+      "A": "Przechowywania haseł dostępu do plików zaszyfrowanych",
+      "B": "Określenia maksymalnego zapotrzebowania procesu na zasoby",
+      "C": "Zliczania liczby przerwań wygenerowanych przez I/O",
+      "D": "Monitorowania czasu pracy procesora w trybie jądra"
+    },
+    "poprawna_odp": "B",
+    "zrodlo": "[75]"
+  },
+  {
+    "id": 83,
+    "pytanie": "Metoda odzyskiwania 'Rollback' po wystąpieniu deadlocka polega na:",
+    "opcje": {
+      "A": "Usunięciu wszystkich procesów z kolejki gotowości",
+      "B": "Wycofaniu procesów do wcześniej zapisanego punktu kontrolnego",
+      "C": "Fizycznym odłączeniu urządzenia powodującego blokadę",
+      "D": "Zwiększeniu priorytetu procesów znajdujących się w cyklu"
+    },
+    "poprawna_odp": "B",
+    "zrodlo": "[76]"
+  },
+  {
+    "id": 84,
+    "pytanie": "Aplikacje są dostosowane do konkretnego SO głównie z powodu:",
+    "opcje": {
+      "A": "Różnych kolorów interfejsu graficznego (GUI)",
+      "B": "Różnych formatów binarnych i zestawów wywołań systemowych",
+      "C": "Konieczności posiadania licencji na kod źródłowy jądra",
+      "D": "Ograniczeń wynikających z wielkości monitora użytkownika"
+    },
+    "poprawna_odp": "B",
+    "zrodlo": "[77]"
+  },
+  {
+    "id": 85,
+    "pytanie": "Struktura monoliczna jest uważana za najprostszą, ponieważ:",
+    "opcje": {
+      "A": "Nie posiada żadnej wewnętrznej organizacji i działa w jednej przestrzeni",
+      "B": "Składa się wyłącznie z modułów ładowalnych dynamicznie",
+      "C": "Zawsze zajmuje najmniej miejsca na dysku twardym",
+      "D": "Może być modyfikowana bez konieczności kompilacji"
+    },
+    "poprawna_odp": "A",
+    "zrodlo": "[78]"
+  },
+  {
+    "id": 86,
+    "pytanie": "Wątek w systemie Linux składa się między innymi z:",
+    "opcje": {
+      "A": "Własnej, odrębnej tablicy stron pamięci wirtualnej",
+      "B": "Stosu wykonawczego i zachowanego kontekstu rejestrów",
+      "C": "Pełnej kopii wszystkich zmiennych globalnych procesu",
+      "D": "Niezależnej listy otwartych połączeń sieciowych"
+    },
+    "poprawna_odp": "B",
+    "zrodlo": "[79]"
+  },
+  {
+    "id": 87,
+    "pytanie": "Współbieżność w systemie jednordzeniowym realizowana jest poprzez:",
+    "opcje": {
+      "A": "Fizyczne wykonywanie wielu instrukcji w tym samym czasie",
+      "B": "Szybkie przełączanie kontekstu między procesami/wątkami",
+      "C": "Zwiększenie liczby jednostek wykonawczych wewnątrz ALU",
+      "D": "Wykorzystanie wyłącznie przerwań niemaskowalnych (NMI)"
+    },
+    "poprawna_odp": "B",
+    "zrodlo": "[80]"
+  },
+  {
+    "id": 88,
+    "pytanie": "Model 'many-to-many' w wielowątkowości multipleksuje wątki do:",
+    "opcje": {
+      "A": "Zawsze większej liczby wątków jądra dla lepszej stabilności",
+      "B": "Mniejszej lub równej liczby wątków jądra",
+      "C": "Jednego, centralnego wątku zarządzającego wszystkimi procesami",
+      "D": "Struktury opartej wyłącznie na przerwaniach programowych"
+    },
+    "poprawna_odp": "B",
+    "zrodlo": "[80]"
+  },
+  {
+    "id": 89,
+    "pytanie": "Warunek wyścigu (race condition) występuje, gdy:",
+    "opcje": {
+      "A": "Dwa procesory próbują wykonać tę samą instrukcję skoku",
+      "B": "Wiele wątków uzyskuje dostęp do wspólnych danych bez synchronizacji",
+      "C": "System plików nie nadąża z zapisywaniem danych na dysk",
+      "D": "Użytkownik próbuje uruchomić zbyt wiele aplikacji naraz"
+    },
+    "poprawna_odp": "B",
+    "zrodlo": "[81]"
+  },
+  {
+    "id": 90,
+    "pytanie": "Semafor binarny o wartości 0 oznacza zazwyczaj, że:",
+    "opcje": {
+      "A": "Zasób jest dostępny i może zostać zajęty przez proces",
+      "B": "Zasób jest zajęty i proces musi poczekać",
+      "C": "Semafor uległ uszkodzeniu i należy go zresetować",
+      "D": "W systemie nie ma procesów czekających w kolejce"
+    },
+    "poprawna_odp": "B",
+    "zrodlo": "[82]"
+  },
+  {
+    "id": 91,
+    "pytanie": "Podstawowym zadaniem systemu operacyjnego jest również:",
+    "opcje": {
+      "A": "Kompilowanie skryptów powłoki (shell scripts)",
+      "B": "Sterowanie urządzeniami wejścia-wyjścia (I/O control)",
+      "C": "Tworzenie dokumentacji technicznej oprogramowania",
+      "D": "Zarządzanie layoutem stron internetowych"
+    },
+    "poprawna_odp": "B",
+    "zrodlo": "[1]"
+  },
+  {
+    "id": 92,
+    "pytanie": "Zarządzanie plikami przez SO obejmuje:",
+    "opcje": {
+      "A": "Szyfrowanie sprzętowe magistrali PCI Express",
+      "B": "Odwzorowywanie plików na pamięci masowej",
+      "C": "Projektowanie fizycznej budowy talerzy dyskowych",
+      "D": "Wyłączną kontrolę nad BIOS-em płyty głównej"
+    },
+    "poprawna_odp": "B",
+    "zrodlo": "[83]"
+  },
+  {
+    "id": 93,
+    "pytanie": "Przepustowość (throughput) systemu w multiprogramowaniu to:",
+    "opcje": {
+      "A": "Maksymalna prędkość przesyłu danych przez sieć LAN",
+      "B": "Liczba zadań wykonanych w jednostce czasu",
+      "C": "Czas potrzebny na załadowanie jądra do pamięci",
+      "D": "Wielkość plików możliwych do zapisania na dysku"
+    },
+    "poprawna_odp": "B",
+    "zrodlo": "[4]"
+  },
+  {
+    "id": 94,
+    "pytanie": "W systemie z podziałem czasu, przełączanie procesów następuje:",
+    "opcje": {
+      "A": "Tylko gdy proces dobrowolnie odda kontrolę systemowi",
+      "B": "Bardzo szybko, dając iluzję równoczesności",
+      "C": "Zawsze po wykonaniu dokładnie 100 instrukcji maszynowych",
+      "D": "Gdy temperatura procesora przekroczy dopuszczalną normę"
+    },
+    "poprawna_odp": "B",
+    "zrodlo": "[5]"
+  },
+  {
+    "id": 95,
+    "pytanie": "Jednostka pasywna przechowywana na dysku to:",
+    "opcje": {
+      "A": "Wątek (thread)",
+      "B": "Program",
+      "C": "Proces (process)",
+      "D": "Semafor (semaphore)"
+    },
+    "poprawna_odp": "B",
+    "zrodlo": "[6]"
+  },
+  {
+    "id": 96,
+    "pytanie": "Stan procesu 'Waiting' (Oczekujący) oznacza, że:",
+    "opcje": {
+      "A": "Proces został właśnie stworzony i czeka na PID",
+      "B": "Proces czeka na zakończenie operacji I/O lub zdarzenia",
+      "C": "Procesor wykonuje instrukcję skoku w pętli procesu",
+      "D": "Pamięć procesu została przeniesiona do obszaru swap"
+    },
+    "poprawna_odp": "B",
+    "zrodlo": "[7]"
+  },
+  {
+    "id": 97,
+    "pytanie": "Sekcja danych procesu zawiera przede wszystkim:",
+    "opcje": {
+      "A": "Instrukcje sterujące przepływem programu",
+      "B": "Zmienne globalne i zainicjalizowane dane",
+      "C": "Adresy powrotne z funkcji systemowych",
+      "D": "Tymczasowe bufory urządzeń wejścia"
+    },
+    "poprawna_odp": "B",
+    "zrodlo": "[7]"
+  },
+  {
+    "id": 98,
+    "pytanie": "Pamięć zamiany (swap space) służy pamięci wirtualnej do:",
+    "opcje": {
+      "A": "Przechowywania haseł w bezpiecznym kontenerze",
+      "B": "Tymczasowego przechowywania części procesów na dysku",
+      "C": "Zwiększenia prędkości zapisu do pamięci podręcznej",
+      "D": "Obsługi przerwań sprzętowych kontrolera klawiatury"
+    },
+    "poprawna_odp": "B",
+    "zrodlo": "[9]"
+  },
+  {
+    "id": 99,
+    "pytanie": "Timer systemowy odzyskuje kontrolę nad CPU poprzez:",
+    "opcje": {
+      "A": "Wywołanie funkcji systemowej exit()",
+      "B": "Generowanie przerwania po upływie czasu",
+      "C": "Wysłanie sygnału SIGKILL do jądra systemu",
+      "D": "Fizyczne odłączenie zasilania od rdzenia"
+    },
+    "poprawna_odp": "B",
+    "zrodlo": "[10]"
+  },
+  {
+    "id": 100,
+    "pytanie": "Dostęp do sprzętu w trybie użytkownika jest:",
+    "opcje": {
+      "A": "Nieograniczony dla programów napisanych w języku C",
+      "B": "Ograniczony i możliwy tylko przez wywołania systemowe",
+      "C": "Realizowany bezpośrednio przez magistralę danych",
+      "D": "Zależny wyłącznie od modelu karty graficznej"
+    },
+    "poprawna_odp": "B",
+    "zrodlo": "[11, 84]"
+  },
+  {
+    "id": 101,
+    "pytanie": "Przykładem pułapki (trap) wywołanej błędem jest:",
+    "opcje": {
+      "A": "Ruch myszką po pulpicie",
+      "B": "Dzielenie przez zero",
+      "C": "Nadejście pakietu sieciowego",
+      "D": "Podłączenie nowej drukarki"
+    },
+    "poprawna_odp": "B",
+    "zrodlo": "[12, 85]"
+  },
+  {
+    "id": 102,
+    "pytanie": "Najpopularniejszą formą interfejsu użytkownika w SO jest:",
+    "opcje": {
+      "A": "Wiersz poleceń (CLI)",
+      "B": "Graficzny interfejs użytkownika (GUI)",
+      "C": "Interfejs tekstowy oparty na systemie BIOS",
+      "D": "Bezpośrednie połączenie przez port szeregowy"
+    },
+    "poprawna_odp": "B",
+    "zrodlo": "[85]"
+  },
+  {
+    "id": 103,
+    "pytanie": "Uwierzytelnianie użytkowników jest elementem usługi:",
+    "opcje": {
+      "A": "Zarządzania plikami",
+      "B": "Bezpieczeństwa systemu",
+      "C": "Wykrywania błędów",
+      "D": "Przydzielania zasobów"
+    },
+    "poprawna_odp": "B",
+    "zrodlo": "[86]"
+  },
+  {
+    "id": 104,
+    "pytanie": "Zapewnienie, że proces nie uszkodzi danych innego procesu to:",
+    "opcje": {
+      "A": "Wydajność systemowa",
+      "B": "Izolacja procesów",
+      "C": "Kompresja pamięci",
+      "D": "Wielowątkowość"
+    },
+    "poprawna_odp": "B",
+    "zrodlo": "[87]"
+  },
+  {
+    "id": 105,
+    "pytanie": "Replikacja danych w systemach rozproszonych zwiększa:",
+    "opcje": {
+      "A": "Złożoność obliczeniową algorytmów",
+      "B": "Dostępność danych i niezawodność",
+      "C": "Koszt zakupu licencji na oprogramowanie",
+      "D": "Pobór energii przez pojedynczą stację"
+    },
+    "poprawna_odp": "B",
+    "zrodlo": "[17]"
+  },
+  {
+    "id": 106,
+    "pytanie": "Polecenie 'cd ..' powoduje:",
+    "opcje": {
+      "A": "Usunięcie dwóch ostatnich plików w katalogu",
+      "B": "Przejście do katalogu nadrzędnego",
+      "C": "Powrót do katalogu głównego systemu /",
+      "D": "Wyświetlenie pomocy dla polecenia cd"
+    },
+    "poprawna_odp": "B",
+    "zrodlo": "[20]"
+  },
+  {
+    "id": 107,
+    "pytanie": "Zjawisko 'failover' jest charakterystyczne dla:",
+    "opcje": {
+      "A": "Systemów jednoprocesorowych bez sieci",
+      "B": "Klastrów zapewniających wysoką dostępność",
+      "C": "Prostych interpreterów poleceń tekstowych",
+      "D": "Zarządzania stosem wewnątrz pojedynczej funkcji"
+    },
+    "poprawna_odp": "B",
+    "zrodlo": "[40]"
+  },
+  {
+    "id": 108,
+    "pytanie": "W architekturze mikrojądra awaria sterownika systemu plików:",
+    "opcje": {
+      "A": "Zawsze powoduje natychmiastowe zawieszenie jądra",
+      "B": "Nie zagraża jądru dzięki izolacji procesów",
+      "C": "Jest naprawiana sprzętowo przez procesor",
+      "D": "Wymaga fizycznej wymiany dysku twardego"
+    },
+    "poprawna_odp": "B",
+    "zrodlo": "[88]"
+  },
+  {
+    "id": 109,
+    "pytanie": "Warstwa 0 w hierarchii warstwowej SO to:",
+    "opcje": {
+      "A": "Interfejs użytkownika (shell)",
+      "B": "Interfejs sprzętowy (sprzęt)",
+      "C": "Zarządzanie systemem plików",
+      "D": "Obsługa protokołów komunikacyjnych"
+    },
+    "poprawna_odp": "B",
+    "zrodlo": "[89]"
+  },
+  {
+    "id": 110,
+    "pytanie": "Architektura hybrydowa pozwala projektantom na:",
+    "opcje": {
+      "A": "Stosowanie wyłącznie modelu monolitycznego",
+      "B": "Wybieranie najlepszych cech z różnych modeli",
+      "C": "Rezygnację z trybu jądra w procesorze",
+      "D": "Obsługę tylko jednego rodzaju systemu plików"
+    },
+    "poprawna_odp": "B",
+    "zrodlo": "[90]"
+  },
+  {
+    "id": 111,
+    "pytanie": "Kolejka gotowości (ready queue) przechowuje procesy, które:",
+    "opcje": {
+      "A": "Są aktualnie wykonywane przez procesor",
+      "B": "Mają wszystkie zasoby oprócz procesora",
+      "C": "Czekają na zakończenie zapisu na dysku",
+      "D": "Zostały trwale usunięte z pamięci operacyjnej"
+    },
+    "poprawna_odp": "B",
+    "zrodlo": "[54]"
+  },
+  {
+    "id": 112,
+    "pytanie": "Proces potomny po funkcji fork() jest:",
+    "opcje": {
+      "A": "Pustym procesem czekającym na instrukcje",
+      "B": "Duplikatem procesu-rodzica",
+      "C": "Wątkiem działającym w tej samej sekcji danych",
+      "D": "Procesem o wyższym priorytecie niż rodzic"
+    },
+    "poprawna_odp": "B",
+    "zrodlo": "[55]"
+  },
+  {
+    "id": 113,
+    "pytanie": "W komunikacji pośredniej (mailbox) wiadomości są:",
+    "opcje": {
+      "A": "Wysyłane bezpośrednio do rejestrów odbiorcy",
+      "B": "Przechowywane w abstrakcyjnej strukturze jądra",
+      "C": "Zapisywane w sektorach rozruchowych dysku",
+      "D": "Przekazywane przez sygnały dźwiękowe płyty głównej"
+    },
+    "poprawna_odp": "B",
+    "zrodlo": "[91]"
+  },
+  {
+    "id": 114,
+    "pytanie": "Asynchroniczność pełna występuje w buforze o pojemności:",
+    "opcje": {
+      "A": "Zerowej (Zero Capacity)",
+      "B": "Nieograniczonej (Unbounded Capacity)",
+      "C": "Ograniczonej do jednego elementu",
+      "D": "Zależnej od liczby procesorów w klastrze"
+    },
+    "poprawna_odp": "B",
+    "zrodlo": "[92]"
+  },
+  {
+    "id": 115,
+    "pytanie": "Równoległość zadaniowa (task parallelism) polega na:",
+    "opcje": {
+      "A": "Wykonywaniu tej samej operacji na wielu fragmentach danych",
+      "B": "Rozdzieleniu różnych unikalnych operacji na wiele rdzeni",
+      "C": "Kopiowaniu tego samego zadania na wszystkie dostępne procesory",
+      "D": "Szeregowaniu zadań wyłącznie według czasu ich przybycia"
+    },
+    "poprawna_odp": "B",
+    "zrodlo": "[63]"
+  },
+  {
+    "id": 116,
+    "pytanie": "W modelu 'many-to-many' biblioteka wątków współpracuje z:",
+    "opcje": {
+      "A": "BIOS-em w celu przydzielenia przerwań sprzętowych",
+      "B": "Jądrem w celu mapowania wątków użytkownika na jądra",
+      "C": "Zewnętrznym serwerem czasu do synchronizacji",
+      "D": "Kontrolerem DMA w celu pominięcia procesora"
+    },
+    "poprawna_odp": "B",
+    "zrodlo": "[64]"
+  },
+  {
+    "id": 117,
+    "pytanie": "Warunek Coffmana 'No Preemption' oznacza, że:",
+    "opcje": {
+      "A": "Procesor nie może przerwać wykonywania instrukcji",
+      "B": "Zasób może być zwolniony tylko dobrowolnie przez proces",
+      "C": "System operacyjny nie może usuwać plików bez zgody",
+      "D": "Pamięć RAM nie może być stronicowana na dysk"
+    },
+    "poprawna_odp": "B",
+    "zrodlo": "[73]"
+  },
+  {
+    "id": 118,
+    "pytanie": "W algorytmie bankiera 'Stan bezpieczny' to taki, z którego:",
+    "opcje": {
+      "A": "Można przejść do trybu jądra bez generowania pułapki",
+      "B": "Istnieje sekwencja zakończenia wszystkich procesów",
+      "C": "Wszystkie dane są automatycznie szyfrowane kluczem AES",
+      "D": "Procesor pobiera instrukcje bezpośrednio z pamięci L1"
+    },
+    "poprawna_odp": "B",
+    "zrodlo": "[74]"
+  },
+  {
+    "id": 119,
+    "pytanie": "Zaletą specjalnych instrukcji maszynowych (np. Test-and-Set) jest:",
+    "opcje": {
+      "A": "Możliwość ich przerwania w połowie przez planistę",
+      "B": "Prostota i możliwość stosowania na wielu procesorach",
+      "C": "Całkowite wyeliminowanie potrzeby stosowania semaforów",
+      "D": "Zmniejszenie zapotrzebowania na pamięć stosu"
+    },
+    "poprawna_odp": "B",
+    "zrodlo": "[82]"
+  },
+  {
+    "id": 120,
+    "pytanie": "Wartość 1 semafora binarnego informuje, że:",
+    "opcje": {
+      "A": "W kolejce czekają dokładnie dwa procesy",
+      "B": "Zasób jest aktualnie dostępny",
+      "C": "System operacyjny uległ zakleszczeniu (deadlock)",
+      "D": "Proces posiada najwyższy możliwy priorytet"
+    },
+    "poprawna_odp": "B",
+    "zrodlo": "[82, 93]"
+  }
+]
