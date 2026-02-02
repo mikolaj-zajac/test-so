@@ -1,1430 +1,3633 @@
+
 [
   {
     "id": 1,
-    "pytanie": "Zgodnie z Twoimi notatkami, system operacyjny pełni przede wszystkim rolę:",
+    "pytanie": "> ¿Dónde ...... los servicios, por favor? < En la segunda planta.",
     "opcje": {
-      "A": "Interfejsu do bezpośredniego sterowania rejestrami procesora głównego",
-      "B": "Pośrednika między użytkownikiem komputera a sprzętem komputerowym",
-      "C": "Środowiska do optymalizacji fizycznej wydajności urządzeń wejścia-wyjścia",
-      "D": "Narzędzia do kompilacji i linkowania programów użytkowych"
+      "A": "está",
+      "B": "hay",
+      "C": "están",
+      "D": ""
     },
-    "poprawna_odp": "B",
-    "zrodlo": "[1]"
+    "poprawna_odp": "C"
   },
   {
     "id": 2,
-    "pytanie": "Który z poniższych elementów jest kluczowym zadaniem systemu operacyjnego?",
+    "pytanie": "> ¿Hay ...... boca de metro por aquí? < Sí, al final de esta calle.",
     "opcje": {
-      "A": "Zarządzanie layoutem stron internetowych w przeglądarce",
-      "B": "Projektowanie struktur fizycznych układów scalonych RAM",
-      "C": "Implementacja algorytmów kompresji danych na poziomie aplikacji",
-      "D": "Kontrola i alokacja dostępnej pamięci operacyjnej"
+      "A": "Ø",
+      "B": "una",
+      "C": "la",
+      "D": ""
     },
-    "poprawna_odp": "D",
-    "zrodlo": "[1], [2]"
+    "poprawna_odp": "B"
   },
   {
     "id": 3,
-    "pytanie": "Na czym polega technika multiprogramowania?",
+    "pytanie": "> ¿Qué les pasa a Astrid y a Eli? < Que están ...... por el examen.",
     "opcje": {
-      "A": "System utrzymuje jednocześnie w pamięci kilka programów (zadań)",
-      "B": "System wykonuje tylko jeden program, aż do jego całkowitego zakończenia",
-      "C": "System dzieli jedno zadanie na wiele części wykonywanych w sieci",
-      "D": "System automatycznie naprawia błędy w kodzie źródłowym programów"
+      "A": "preocupado",
+      "B": "preocupada",
+      "C": "preocupadas",
+      "D": ""
     },
-    "poprawna_odp": "A",
-    "zrodlo": "[4]"
+    "poprawna_odp": "C"
   },
   {
     "id": 4,
-    "pytanie": "W systemie z podziałem czasu (time-sharing) istotne jest to, że:",
+    "pytanie": "> ¿Qué día ...... el Museo del Prado? < El lunes.",
     "opcje": {
-      "A": "Użytkownik ma wyłączny dostęp do procesora przez cały czas pracy",
-      "B": "Procesor wykonuje zadania wyłącznie w kolejności ich priorytetów",
-      "C": "Każdy użytkownik otrzymuje mały wycinek czasu procesora w rotacji",
-      "D": "System wyłącza multiprogramowanie, aby zwiększyć stabilność usług"
+      "A": "cerramos",
+      "B": "cierra",
+      "C": "cierro",
+      "D": ""
     },
-    "poprawna_odp": "C",
-    "zrodlo": "[5]"
+    "poprawna_odp": "B"
   },
   {
     "id": 5,
-    "pytanie": "Czym różni się proces od programu w systemie operacyjnym?",
+    "pytanie": "> ¿Qué ......? ¿Café para todos? < No, no te preocupes, nosotros ...... directamente al camarero.",
     "opcje": {
-      "A": "Program to jednostka aktywna, a proces to jednostka pasywna na dysku",
-      "B": "Proces to program w trakcie wykonywania (jednostka aktywna)",
-      "C": "Nie ma żadnej różnicy – oba terminy oznaczają to samo",
-      "D": "Proces posiada sekcję tekstu, a program posiada wyłącznie sekcję danych"
+      "A": "pido ... pedís",
+      "B": "pido ... pedimos",
+      "C": "pides ... pedimos",
+      "D": ""
     },
-    "poprawna_odp": "B",
-    "zrodlo": "[6]"
+    "poprawna_odp": "B"
   },
   {
     "id": 6,
-    "pytanie": "W jakim stanie znajduje się proces, gdy czeka na przydział czasu procesora?",
+    "pytanie": "> Che, vos, ¿cómo ......? < Bien, como siempre.",
     "opcje": {
-      "A": "Ready (Gotowy)",
-      "B": "Running (Wykonujący się)",
-      "C": "Waiting (Oczekujący)",
-      "D": "New (Nowy)"
+      "A": "andas",
+      "B": "andás",
+      "C": "andáis",
+      "D": ""
     },
-    "poprawna_odp": "A",
-    "zrodlo": "[7]"
+    "poprawna_odp": "B"
   },
   {
     "id": 7,
-    "pytanie": "Sekcja sterty (heap) w procesie służy do:",
+    "pytanie": "> Ayer conocí al novio de Rosa, ¡qué majo es! < Pues yo todavía no lo ......",
     "opcje": {
-      "A": "Przechowywania kodu wykonywalnego programu (read-only)",
-      "B": "Przechowywania tymczasowych danych podczas wywoływania funkcji",
-      "C": "Dynamicznego przydzielania pamięci w czasie działania programu",
-      "D": "Przechowywania zainicjalizowanych zmiennych globalnych i BSS"
+      "A": "conozco",
+      "B": "conocía",
+      "C": "he conocido",
+      "D": ""
     },
-    "poprawna_odp": "C",
-    "zrodlo": "[8], [9]"
+    "poprawna_odp": "C"
   },
   {
     "id": 8,
-    "pytanie": "Główną zaletą schematu pamięci wirtualnej jest to, że:",
+    "pytanie": "> ¿Cuánto ...... este pantalón? < 20 euros.",
     "opcje": {
-      "A": "Zwiększa fizyczną szybkość taktowania modułów pamięci DRAM",
-      "B": "Pozwala na wykonywanie procesów większych niż pamięć fizyczna",
-      "C": "Gwarantuje, że proces nigdy nie zostanie przerwany przez jądro",
-      "D": "Eliminuje potrzebę stosowania pliku wymiany (swap space) na dysku"
+      "A": "cuesto",
+      "B": "cuesta",
+      "C": "cuestan",
+      "D": ""
     },
-    "poprawna_odp": "B",
-    "zrodlo": "[8]"
+    "poprawna_odp": "B"
   },
   {
     "id": 9,
-    "pytanie": "Timer w systemie operacyjnym jest mechanizmem, który:",
+    "pytanie": "> ¿Les ...... a ustedes el cine español? < Sí, nos gusta mucho, sobre todo algunos directores.",
     "opcje": {
-      "A": "Uniemożliwia programowi użytkownika zajęcie procesora na zawsze",
-      "B": "Służy wyłącznie do wyświetlania aktualnej daty i godziny w GUI",
-      "C": "Przyspiesza operacje wejścia-wyjścia na dyskach SSD i HDD",
-      "D": "Zarządza kolejnością przesyłania pakietów w komunikacji sieciowej"
+      "A": "gustas",
+      "B": "gustan",
+      "C": "gusta",
+      "D": ""
     },
-    "poprawna_odp": "A",
-    "zrodlo": "[10]"
+    "poprawna_odp": "C"
   },
   {
     "id": 10,
-    "pytanie": "Wywołanie systemowe (system call) definiujemy jako:",
+    "pytanie": "> Voy a estar en Madrid solo dos días, ¿...... museo me recomiendas? < El Prado, El Thyssen, El Reina Sofía...",
     "opcje": {
-      "A": "Przerwanie sprzętowe generowane przez klawiaturę lub mysz",
-      "B": "Interfejs do usług udostępnianych przez system operacyjny",
-      "C": "Błąd arytmetyczny powodujący zatrzymanie pracy procesora",
-      "D": "Polecenie powłoki służące do zmiany uprawnień plików"
+      "A": "cuál",
+      "B": "qué",
+      "C": "cuánto",
+      "D": ""
     },
-    "poprawna_odp": "B",
-    "zrodlo": "[11]"
+    "poprawna_odp": "A"
   },
   {
     "id": 11,
-    "pytanie": "W trybie jądra (kernel mode) procesor:",
+    "pytanie": "> ¿...... es tu restaurante preferido? < No sé... No puedo decir uno solo.",
     "opcje": {
-      "A": "Może wykonywać wyłącznie bezpieczne instrukcje arytmetyczne",
-      "B": "Nie ma bezpośredniego dostępu do rejestrów sprzętowych I/O",
-      "C": "Działa w izolowanej przestrzeni adresowej użytkownika",
-      "D": "Ma dostęp do wszystkich instrukcji, w tym uprzywilejowanych"
+      "A": "qué",
+      "B": "cuál",
+      "C": "cuáles",
+      "D": ""
     },
-    "poprawna_odp": "D",
-    "zrodlo": "[12]"
+    "poprawna_odp": "B"
   },
   {
     "id": 12,
-    "pytanie": "Pułapka (trap) w systemie operacyjnym może zostać wywołana przez:",
+    "pytanie": "> ¿Qué te pasa? ¿No ...... sientes bien? Tienes mala cara. < Es que me duele el estómago.",
     "opcje": {
-      "A": "Podłączenie nowego urządzenia do portu USB w komputerze",
-      "B": "Sygnał asynchroniczny z kontrolera przerwań sprzętowych",
-      "C": "Błąd w programie lub świadome żądanie usługi systemowej",
-      "D": "Fizyczne uszkodzenie sektora na dysku twardym lub SSD"
+      "A": "te",
+      "B": "se",
+      "C": "le",
+      "D": ""
     },
-    "poprawna_odp": "C",
-    "zrodlo": "[13]"
+    "poprawna_odp": "A"
   },
   {
     "id": 13,
-    "pytanie": "Usługa systemowa 'Dziennik' (Accounting) odpowiada za śledzenie:",
+    "pytanie": "> Javi viene ...... tren al final, porque no ha encontrado billete de avión. < ¿Y ...... qué hora llega?",
     "opcje": {
-      "A": "Zużycia zasobów (ile i jakie) przez poszczególne programy",
-      "B": "Poprawności składni programów napisanych w języku C",
-      "C": "Prób nieautoryzowanego logowania do systemu operacyjnego",
-      "D": "Zgodności wersji jądra z zainstalowanymi sterownikami"
+      "A": "en ... a",
+      "B": "con ... Ø",
+      "C": "por ... a",
+      "D": ""
     },
-    "poprawna_odp": "A",
-    "zrodlo": "[14]"
+    "poprawna_odp": "A"
   },
   {
     "id": 14,
-    "pytanie": "Ochrona zasobów (Protection) w Twoich źródłach polega na:",
+    "pytanie": "> Me duelen ...... pies. < ¿Y por qué no te sientas?",
     "opcje": {
-      "A": "Zapewnieniu, że system posiada aktualne oprogramowanie antywirusowe",
-      "B": "Kontrolowaniu dostępu procesów do zasobów zdefiniowanych przez system",
-      "C": "Fizycznym zabezpieczeniu obudowy serwera przed otwarciem",
-      "D": "Tworzeniu kopii zapasowych jądra systemu na nośnikach zewnętrznych"
+      "A": "mi",
+      "B": "los",
+      "C": "mis",
+      "D": ""
     },
-    "poprawna_odp": "B",
-    "zrodlo": "[14], [15]"
+    "poprawna_odp": "B"
   },
   {
     "id": 15,
-    "pytanie": "Która cecha odróżnia pamięć RAM od pamięci trwałych?",
+    "pytanie": "> Tomad, esta es ...... mochila. < ¡Es verdad! No sabía dónde estaba.",
     "opcje": {
-      "A": "Jest nieulotna (non-volatile) – zachowuje dane bez zasilania",
-      "B": "Ma znacznie większą pojemność niż typowe dyski twarde",
-      "C": "Jest lotna (volatile) – traci zawartość po wyłączeniu zasilania",
-      "D": "Procesor nie ma do niej bezpośredniego dostępu adresowego"
+      "A": "vuestra",
+      "B": "el vuestro",
+      "C": "de vosotros",
+      "D": ""
     },
-    "poprawna_odp": "C",
-    "zrodlo": "[16]"
+    "poprawna_odp": "A"
   },
   {
     "id": 16,
-    "pytanie": "Polecenie 'ls -l' w systemach Unix/Linux wyświetla dodatkowo:",
+    "pytanie": "> ¿A vos ...... interesa el arte prehistórico? < Nada, en absoluto.",
     "opcje": {
-      "A": "Zawartość plików tekstowych strona po stronie",
-      "B": "Pełną ścieżkę do katalogu domowego użytkownika",
-      "C": "Sumę kontrolną MD5 dla każdego pliku w katalogu",
-      "D": "Uprawnienia, właściciela, rozmiar i datę modyfikacji"
+      "A": "te",
+      "B": "os",
+      "C": "les",
+      "D": ""
     },
-    "poprawna_odp": "D",
-    "zrodlo": "[17]"
+    "poprawna_odp": "B"
   },
   {
     "id": 17,
-    "pytanie": "Jaką informację zwraca polecenie 'pwd'?",
+    "pytanie": "> Este verano vamos ...... ir a Los Pirineos. < ¡Me encanta la idea!",
     "opcje": {
-      "A": "Pełną ścieżkę do bieżącego katalogu roboczego",
-      "B": "Listę procesów aktualnie działających w terminalu",
-      "C": "Hasło aktualnie zalogowanego użytkownika systemu",
-      "D": "Nazwę i wersję aktualnie używanej powłoki (shell)"
+      "A": "Ø",
+      "B": "a",
+      "C": "al",
+      "D": ""
     },
-    "poprawna_odp": "A",
-    "zrodlo": "[18]"
+    "poprawna_odp": "B"
   },
   {
     "id": 18,
-    "pytanie": "Opcja '-p' w poleceniu 'mkdir' służy do:",
+    "pytanie": "> ¿Dónde está José? ¡Ya son las 11 de la mañana! < ......",
     "opcje": {
-      "A": "Ustawiania specjalnych uprawnień dla nowych folderów",
-      "B": "Tworzenia katalogów wraz z brakującymi katalogami nadrzędnymi",
-      "C": "Zabezpieczania nowo utworzonych katalogów hasłem",
-      "D": "Pokazywania graficznego drzewa nowo utworzonych struktur"
+      "A": "está duchando",
+      "B": "está duchándose",
+      "C": "está duchado",
+      "D": ""
     },
-    "poprawna_odp": "B",
-    "zrodlo": "[19]"
+    "poprawna_odp": "B"
   },
   {
     "id": 19,
-    "pytanie": "Polecenie 'rm -r' jest używane do:",
+    "pytanie": "> Señora, ¿dónde pongo estas cajas? < ...... (usted) ahí, por favor.",
     "opcje": {
-      "A": "Naprawy uszkodzonych systemów plików na partycji Linux",
-      "B": "Wyświetlania rozmiaru plików w jednostkach czytelnych",
-      "C": "Usuwania katalogów wraz z całą ich zawartością",
-      "D": "Tworzenia dowiązań symbolicznych do katalogów"
+      "A": "póngalas",
+      "B": "ponlas",
+      "C": "las ponga",
+      "D": ""
     },
-    "poprawna_odp": "C",
-    "zrodlo": "[19]"
+    "poprawna_odp": "A"
   },
   {
     "id": 20,
-    "pytanie": "Kiedy polecenie 'cp -u' skopiuje plik do celu?",
+    "pytanie": "> (vos) ...... más cuidado o vas a romper las copas. < Vale, vale, tranquila.",
     "opcje": {
-      "A": "Gdy plik źródłowy ma identyczną zawartość co docelowy",
-      "B": "Gdy użytkownik wymusi operację za pomocą uprawnień root",
-      "C": "Gdy w miejscu docelowym plik jest nowszy niż źródłowy",
-      "D": "Gdy plik źródłowy jest nowszy lub cel jeszcze nie istnieje"
+      "A": "tené",
+      "B": "tenés",
+      "C": "ten",
+      "D": ""
     },
-    "poprawna_odp": "D",
-    "zrodlo": "[19], [20]"
+    "poprawna_odp": "A"
   },
   {
     "id": 21,
-    "pytanie": "Które polecenie służy do śledzenia końcówki pliku w czasie rzeczywistym?",
+    "pytanie": "> Ayer estuve en un espectáculo de flamenco y me gustó mucho. < ¿Y quién ......? ¿... un hombre joven o uno mayor?",
     "opcje": {
-      "A": "tail -f",
-      "B": "head -n",
-      "C": "grep -i",
-      "D": "cat -v"
+      "A": "canto",
+      "B": "cantaron",
+      "C": "cantó",
+      "D": ""
     },
-    "poprawna_odp": "A",
-    "zrodlo": "[21]"
+    "poprawna_odp": "C"
   },
   {
     "id": 22,
-    "pytanie": "W poleceniu 'grep -rni' opcja '-i' oznacza:",
+    "pytanie": "> Han dicho en las noticias que dentro de tres días ...... calor otra vez. < ¿Otra vez? ¡Pero si estamos en noviembre!",
     "opcje": {
-      "A": "Włączenie trybu interaktywnego potwierdzania",
-      "B": "Ignorowanie wielkości liter (np. Test, test)",
-      "C": "Wyświetlanie informacji o indeksie pliku",
-      "D": "Wyszukiwanie wyłącznie w plikach binarnych"
+      "A": "hará",
+      "B": "haré",
+      "C": "harán",
+      "D": ""
     },
-    "poprawna_odp": "B",
-    "zrodlo": "[22]"
+    "poprawna_odp": "A"
   },
   {
     "id": 23,
-    "pytanie": "Jakie informacje można uzyskać za pomocą polecenia 'uname -a'?",
+    "pytanie": "> La familia ...... para hablar de la herencia. < Sí, claro, es normal.",
     "opcje": {
-      "A": "Listę wszystkich plików w katalogu głównym root",
-      "B": "Pełny log błędów jądra od ostatniego uruchomienia",
-      "C": "Szczegółowe informacje o systemie, jadrze i architekturze",
-      "D": "Statystyki zużycia procesora przez wszystkie wątki"
+      "A": "se ha reunido",
+      "B": "se han reunido",
+      "C": "ha reunido",
+      "D": ""
     },
-    "poprawna_odp": "C",
-    "zrodlo": "[22], [23]"
+    "poprawna_odp": "A"
   },
   {
     "id": 24,
-    "pytanie": "Operator '>' w powłoce shell służy do:",
+    "pytanie": "> ¡Anda! ¡Qué foto! ¡Si eres tú con el pelo largo! < Sí, cuando ...... 18 años.",
     "opcje": {
-      "A": "Porównywania wielkości dwóch plików tekstowych",
-      "B": "Przekazania wyjścia jednego polecenia na wejście drugiego",
-      "C": "Uruchomienia procesu w tle z niskim priorytetem",
-      "D": "Zapisania wyniku polecenia do pliku (nadpisując go)"
+      "A": "era",
+      "B": "tenías",
+      "C": "tenía",
+      "D": ""
     },
-    "poprawna_odp": "D",
-    "zrodlo": "[24]"
+    "poprawna_odp": "C"
   },
   {
     "id": 25,
-    "pytanie": "Operator potoku '|' (pipe) w systemach Unix/Linux pozwala na:",
+    "pytanie": "> ¿Les has dicho a Rosa y a Lola que te casas? < No, todavía no ...... he dicho.",
     "opcje": {
-      "A": "Przekazanie wyjścia jednego polecenia jako wejścia drugiego",
-      "B": "Fizyczne połączenie dwóch dysków w jedną partycję logiczną",
-      "C": "Szyfrowanie strumienia danych przesyłanego przez sieć",
-      "D": "Przerwanie wszystkich procesów o danym identyfikatorze PID"
+      "A": "se lo",
+      "B": "se la",
+      "C": "te lo",
+      "D": ""
     },
-    "poprawna_odp": "A",
-    "zrodlo": "[24]"
+    "poprawna_odp": "A"
   },
   {
     "id": 26,
-    "pytanie": "Przerwanie sprzętowe (interrupt) jest mechanizmem, w którym:",
+    "pytanie": "> ¡Mira cómo se ríe! Me encanta verla reír. < Sí, tiene ...... cosquillas como su hermano.",
     "opcje": {
-      "A": "Jądro sprawdza cyklicznie stan wszystkich urządzeń peryferyjnych",
-      "B": "Sprzęt wskazuje procesorowi zdarzenie wymagające uwagi SO",
-      "C": "Procesor dobrowolnie oddaje kontrolę planiście procesów",
-      "D": "Użytkownik zamyka aplikację za pomocą menedżera zadań"
+      "A": "tanta",
+      "B": "tantas",
+      "C": "tanto",
+      "D": ""
     },
-    "poprawna_odp": "B",
-    "zrodlo": "[25]"
+    "poprawna_odp": "B"
   },
   {
     "id": 27,
-    "pytanie": "Przerwania niemaskowalne (NMI) charakteryzują się tym, że:",
+    "pytanie": "> ¿Qué día ...... la cena? < El próximo 16 de febrero.",
     "opcje": {
-      "A": "Mogą być ignorowane przez procesor w trybie oszczędzania energii",
-      "B": "Służą wyłącznie do obsługi wejść od myszy i klawiatury",
-      "C": "Nie można ich zablokować i sygnalizują stany błędów",
-      "D": "Mają najniższy priorytet i są obsługiwane na końcu kolejki"
+      "A": "está",
+      "B": "es",
+      "C": "fue",
+      "D": ""
     },
-    "poprawna_odp": "C",
-    "zrodlo": "[26], [27]"
+    "poprawna_odp": "B"
   },
   {
     "id": 28,
-    "pytanie": "W architekturze von Neumanna procesor pobiera instrukcje z:",
+    "pytanie": "> ¿No vas a probar esto? < Sí, ya he comido ......",
     "opcje": {
-      "A": "Kontrolera klawiatury i urządzeń wejścia",
-      "B": "Rejestrów kontrolnych mostka południowego",
-      "C": "Zewnętrznych serwerów w systemie rozproszonym",
-      "D": "Pamięci głównej (operacyjnej)"
+      "A": "poco",
+      "B": "un poco",
+      "C": "un algo",
+      "D": ""
     },
-    "poprawna_odp": "D",
-    "zrodlo": "[28], [29]"
+    "poprawna_odp": "B"
   },
   {
     "id": 29,
-    "pytanie": "Architektura NUMA (NonUniform Memory Access) wyróżnia się:",
+    "pytanie": "> No sé dónde he dejado mi vaso, ¿cuál es ......? < Este.",
     "opcje": {
-      "A": "Nierównomiernym czasem dostępu procesora do pamięci",
-      "B": "Jednakowym czasem dostępu do RAM dla każdego rdzenia",
-      "C": "Brakiem pamięci głównej i stosowaniem wyłącznie cache",
-      "D": "Stosowaniem tylko jednego procesora w całym systemie"
+      "A": "tu",
+      "B": "tuyo",
+      "C": "el tuyo",
+      "D": ""
     },
-    "poprawna_odp": "A",
-    "zrodlo": "[30]"
+    "poprawna_odp": "C"
   },
   {
     "id": 30,
-    "pytanie": "Zaletą systemów wieloprocesorowych jest 'Ekonomia Skali', co oznacza:",
+    "pytanie": "> El examen será el ...... día de clase. < ¡Otro examen!",
     "opcje": {
-      "A": "Mniejsze zużycie prądu przez pojedynczy procesor jądra",
-      "B": "Współdzielenie elementów (RAM, zasilanie) jest tańsze",
-      "C": "Możliwość pracy bez chłodzenia aktywnego na rdzeniach",
-      "D": "Brak konieczności instalowania systemu operacyjnego"
+      "A": "uno",
+      "B": "primer",
+      "C": "primero",
+      "D": ""
     },
-    "poprawna_odp": "B",
-    "zrodlo": "[31]"
+    "poprawna_odp": "B"
   },
   {
     "id": 31,
-    "pytanie": "Jak działa klaster asymetryczny?",
+    "pytanie": "> ¡Pero qué cabezota es! < Sí, Lali es ...... la familia.",
     "opcje": {
-      "A": "Wszystkie komputery w klastrze pracują jednocześnie nad zadaniem",
-      "B": "System losowo przydziela procesor do konkretnej aplikacji",
-      "C": "Jedna maszyna jest w trybie hot-standby, a druga pracuje",
-      "D": "Żadna maszyna nie ma dostępu do współdzielonej pamięci masowej"
+      "A": "la más ... de",
+      "B": "la menos ... de",
+      "C": "la más ... que",
+      "D": ""
     },
-    "poprawna_odp": "C",
-    "zrodlo": "[32]"
+    "poprawna_odp": "A"
   },
   {
     "id": 32,
-    "pytanie": "W klastrze symetrycznym hosty charakteryzują się tym, że:",
+    "pytanie": "> Ayer vi a tus hijos en la calle y les di su regalo. < ¿Ayer? ¿...... diste en la calle de verdad? No me han dicho nada.",
     "opcje": {
-      "A": "Jeden host jest nadrzędny (master), a reszta to słudzy (slave)",
-      "B": "Maszyny nie monitorują się nawzajem, aby zaoszczędzić zasoby",
-      "C": "Połowa maszyn jest zawsze wyłączona w celu oszczędności",
-      "D": "Dwa lub więcej hostów uruchamia aplikacje jednocześnie"
+      "A": "les ... lo",
+      "B": "se ... los",
+      "C": "se ... lo",
+      "D": ""
     },
-    "poprawna_odp": "D",
-    "zrodlo": "[33]"
+    "poprawna_odp": "C"
   },
   {
     "id": 33,
-    "pytanie": "Mechanizm DMA (Direct Memory Access) służy do:",
+    "pytanie": "> Los niños españoles ...... muy tarde. < Sí, es verdad, pero el colegio empieza más tarde que en innych países.",
     "opcje": {
-      "A": "Przesyłu danych między I/O a RAM bez udziału procesora",
-      "B": "Bezpośredniego zarządzania przerwaniami przez użytkownika",
-      "C": "Przyspieszania operacji zmiennoprzecinkowych w ALU",
-      "D": "Automatycznego tworzenia partycji na dyskach twardych"
+      "A": "acuestan",
+      "B": "se acuestan",
+      "C": "les acuestan",
+      "D": ""
     },
-    "poprawna_odp": "A",
-    "zrodlo": "[34]"
+    "poprawna_odp": "B"
   },
   {
     "id": 34,
-    "pytanie": "Bitmapy w zarządzaniu zasobami są szczególnie użyteczne do:",
+    "pytanie": "> ¿Habla usted ruso? < Sí, ...... bien, la verdad.",
     "opcje": {
-      "A": "Przechowywania tapet i ikon systemowych w GUI",
-      "B": "Reprezentowania dostępności dużej liczby zasobów",
-      "C": "Szyfrowania strumienia wideo przesyłanego przez sieć",
-      "D": "Obsługi przerwań niemaskowalnych w trybie użytkownika"
+      "A": "bastantes",
+      "B": "mucho",
+      "C": "bastante",
+      "D": ""
     },
-    "poprawna_odp": "B",
-    "zrodlo": "[35]"
+    "poprawna_odp": "C"
   },
   {
     "id": 35,
-    "pytanie": "W strukturze monolitycznej jądra wszystkie komponenty działają w:",
+    "pytanie": "> Me ha dicho Victoria que va ...... porque no sabe ir al centro. < Sí, sí, no te preocupes, yo la acompaño.",
     "opcje": {
-      "A": "Izolowanych kontenerach w przestrzeni użytkownika",
-      "B": "Oddzielnych mikroprocesorach rozproszonych fizycznie",
-      "C": "Jednej, wspólnej przestrzeni adresowej w trybie jądra",
-      "D": "Tymczasowym systemie plików initramfs po starcie"
+      "A": "con te",
+      "B": "con ti",
+      "C": "contigo",
+      "D": ""
     },
-    "poprawna_odp": "C",
-    "zrodlo": "[36], [37]"
+    "poprawna_odp": "C"
   },
   {
     "id": 36,
-    "pytanie": "Podejście mikrojądra (microkernel) polega na:",
+    "pytanie": "> ¿...... (vosotros) hacer los ejercicios de ayer? < Sí, ¿por qué?",
     "opcje": {
-      "A": "Wbudowaniu wszystkich sterowników na stałe w jądro systemu",
-      "B": "Rezygnacji z mechanizmów komunikacji międzyprocesowej IPC",
-      "C": "Stosowaniu wyłącznie jądra w systemach jednoprocesorowych",
-      "D": "Utrzymaniu jądra małym z usługami w user space"
+      "A": "sabéis",
+      "B": "supisteis",
+      "C": "supiste",
+      "D": ""
     },
-    "poprawna_odp": "D",
-    "zrodlo": "[38]"
+    "poprawna_odp": "B"
   },
   {
     "id": 37,
-    "pytanie": "W architekturze warstwowej SO warstwa 0 (najniższa) to:",
+    "pytanie": "> A mis padres les ...... mucho el viaje que ...... en primavera. < No me extraña. ¡Qué viaje tan interesante!",
     "opcje": {
-      "A": "Interfejs sprzętowy (sprzęt)",
-      "B": "Zarządzanie pamięcią operacyjną",
-      "C": "Interfejs użytkownika (shell)",
-      "D": "Planowanie procesów krótkoterminowe"
+      "A": "gustaron - hicieron",
+      "B": "gustó - hicieron",
+      "C": "gusta - hizo",
+      "D": ""
     },
-    "poprawna_odp": "A",
-    "zrodlo": "[39]"
+    "poprawna_odp": "B"
   },
   {
     "id": 38,
-    "pytanie": "Moduły jądra (LKM) w Linuksie pozwalają administratorowi na:",
+    "pytanie": "> ¿Cuántos años ...... en 1978? < 14, 14 años.",
     "opcje": {
-      "A": "Zmianę fizycznej architektury procesora bez jego wymiany",
-      "B": "Dynamiczne ładowanie sterowników bez restartu systemu",
-      "C": "Kompilowanie programów w trybie rzeczywistym bez linkera",
-      "D": "Zwiększenie liczby rejestrów dostępnych dla procesu"
+      "A": "tienes",
+      "B": "tenías",
+      "C": "tuviste",
+      "D": ""
     },
-    "poprawna_odp": "B",
-    "zrodlo": "[40]"
+    "poprawna_odp": "B"
   },
   {
     "id": 39,
-    "pytanie": "Jaką funkcję pełni bootloader w procesie startu?",
+    "pytanie": "> Parece mentira, estamos en enero, pero ¡qué calor ...... hoy! < Sí, es el cambio klimático.",
     "opcje": {
-      "A": "Tworzy pliki obiektowe z kodu źródłowego C",
-      "B": "Inicjalizuje wyłącznie interfejs graficzny GUI",
-      "C": "Lokalizuje i ładuje jądro systemu do pamięci RAM",
-      "D": "Służy do edycji znaczników czasu plików (touch)"
+      "A": "hago",
+      "B": "ha hecho",
+      "C": "haga",
+      "D": ""
     },
-    "poprawna_odp": "C",
-    "zrodlo": "[41]"
+    "poprawna_odp": "B"
   },
   {
     "id": 40,
-    "pytanie": "Initramfs to tymczasowy system plików, który jest używany:",
+    "pytanie": "> Rosana y Lars no pudieron ir al teatro, porque se ...... las entradas. < ¡Qué rabia! ¡Con lo que les gusta el teatro!",
     "opcje": {
-      "A": "W trybie uśpienia do hibernacji procesów na dysk",
-      "B": "Jako stały magazyn danych użytkownika w chmurze",
-      "C": "Przez linker do łączenia modułów relokowalnych",
-      "D": "Podczas startu jądra przed zamontowaniem dysku"
+      "A": "habían agotado",
+      "B": "agotaban",
+      "C": "había agotado",
+      "D": ""
     },
-    "poprawna_odp": "D",
-    "zrodlo": "[42], [43]"
+    "poprawna_odp": "A"
   },
   {
     "id": 41,
-    "pytanie": "Linker (konsolidator) odpowiada za:",
+    "pytanie": "> Han dicho que dentro de dos horas ...... los resultados de las elecciones. < ¿Tan pronto?",
     "opcje": {
-      "A": "Łączenie modułów obiektowych w plik wykonywalny",
-      "B": "Umieszczenie binarnego pliku w pamięci RAM",
-      "C": "Pobieranie instrukcji bezpośrednio z RAM do CPU",
-      "D": "Zarządzanie priorytetami w klastrze symetrycznym"
+      "A": "darán",
+      "B": "dieron",
+      "C": "han dado",
+      "D": ""
     },
-    "poprawna_odp": "A",
-    "zrodlo": "[44]"
+    "poprawna_odp": "A"
   },
   {
     "id": 42,
-    "pytanie": "Zadaniem loadera (ładowacza programu) jest:",
+    "pytanie": "> ¿Apago el ordenador? < No, por favor, no ......, tengo que imprimir aún el trabajo.",
     "opcje": {
-      "A": "Konfiguracja jądra za pomocą make menuconfig",
-      "B": "Załadowanie programu do RAM i przygotowanie do pracy",
-      "C": "Tłumaczenie poleceń shella na instrukcje procesora",
-      "D": "Wyświetlanie numerów linii za pomocą polecenia grep"
+      "A": "lo apagues",
+      "B": "lo apagas",
+      "C": "apágalo",
+      "D": ""
     },
-    "poprawna_odp": "B",
-    "zrodlo": "[45]"
+    "poprawna_odp": "A"
   },
   {
     "id": 43,
-    "pytanie": "Przy budowie jądra Linux, polecenie 'make' służy do:",
+    "pytanie": "> ¿Todavía sales a cenar un día al mes con los amigos de la universidad? < Sí, desde hace 10 años, pero ya no salimos los viernes ...... los jueves.",
     "opcje": {
-      "A": "Instalacji modułów w pliku vmlinuz",
-      "B": "Pobrania kodu źródłowego ze strony kernel.org",
-      "C": "Skompilowania głównego jądra (tworzy vmlinuz)",
-      "D": "Uruchomienia graficznego interfejsu konfiguracji"
+      "A": "pero",
+      "B": "sino",
+      "C": "si no",
+      "D": ""
     },
-    "poprawna_odp": "C",
-    "zrodlo": "[46]"
+    "poprawna_odp": "B"
   },
   {
     "id": 44,
-    "pytanie": "Sekcja tekstu (text) w pamięci procesu charakteryzuje się tym, że:",
+    "pytanie": "> ¡Ah! ¿Este es el libro que estás leyendo en clase? ¿Te gusta? < Ahora sí, pero cuando lo ...... no me gustaba nada.",
     "opcje": {
-      "A": "Jest jedyną sekcją tylko do odczytu (read-only)",
-      "B": "Przechowuje zmienne lokalne i parametry funkcji",
-      "C": "Rośnie w dół w kierunku sekcji sterty (heap)",
-      "D": "Zawiera dynamicznie przydzieloną pamięć malloc()"
+      "A": "empecé",
+      "B": "empiece",
+      "C": "empezaría",
+      "D": ""
     },
-    "poprawna_odp": "A",
-    "zrodlo": "[47]"
+    "poprawna_odp": "A"
   },
   {
     "id": 45,
-    "pytanie": "Sekcja stosu (stack) w strukturze procesu służy do:",
+    "pytanie": "> Espero que te guste, ale si no ...... lo puedes cambiar. < Sí, sí me encanta, es precioso.",
     "opcje": {
-      "A": "Tymczasowego przechowywania danych przy wywołaniu funkcji",
-      "B": "Przechowywania skompilowanego kodu maszynowego jądra",
-      "C": "Przechowywania nieinicjalizowanych zmiennych globalnych BSS",
-      "D": "Mapowania plików na pamięć masową w systemie plików"
+      "A": "te guste",
+      "B": "te gusta",
+      "C": "le gusta",
+      "D": ""
     },
-    "poprawna_odp": "A",
-    "zrodlo": "[9]"
+    "poprawna_odp": "A"
   },
   {
     "id": 46,
-    "pytanie": "Blok sterowania procesem (PCB) zawiera m.in.:",
+    "pytanie": "> ¿No vas a salir este fin de semana? < No, es que tengo examen el lunes, ...... voy a estudiar.",
     "opcje": {
-      "A": "Fizyczny adres MAC karty sieciowej komputera",
-      "B": "Licznik programu (PC) i stan procesu",
-      "C": "Listę wszystkich haseł użytkowników w systemie",
-      "D": "Pełną kopię binarną jądra systemu operacyjnego"
+      "A": "porque",
+      "B": "así que",
+      "C": "como",
+      "D": ""
     },
-    "poprawna_odp": "B",
-    "zrodlo": "[48], [49]"
+    "poprawna_odp": "B"
   },
   {
     "id": 47,
-    "pytanie": "Zmiana kontekstu (context switch) polega na:",
+    "pytanie": "> ¡Ojalá le ...... la beca a Juan! Tiene muchas ganas de ir a estudiar a otro país. < A ver si tiene suerte.",
     "opcje": {
-      "A": "Usunięciu wszystkich procesów zombie z pamięci RAM",
-      "B": "Fizycznym przełączeniu procesora w tryb oszczędny",
-      "C": "Zapisaniu stanu jednego procesu i wczytaniu innego",
-      "D": "Przekierowaniu wyjścia standardowego do innego pliku"
+      "A": "dan",
+      "B": "darán",
+      "C": "den",
+      "D": ""
     },
-    "poprawna_odp": "C",
-    "zrodlo": "[50], [51]"
+    "poprawna_odp": "C"
   },
   {
     "id": 48,
-    "pytanie": "Funkcja 'fork()' w systemach Unix/Linux służy do:",
+    "pytanie": "> ¿Es posible que todavía ...... al fútbol todos los domingos? < Sí, sí, seguimos jugando todos los domingos, claro que jest możliwe.",
     "opcje": {
-      "A": "Zastąpienia obrazu procesu zupełnie nowym programem",
-      "B": "Utworzenia nowego wątku wewnątrz tego samego procesu",
-      "C": "Zamknięcia wszystkich otwartych plików przez proces",
-      "D": "Utworzenia procesu-dziecka będącego duplikatem rodzica"
+      "A": "juguéis",
+      "B": "jugáis",
+      "C": "seguís jugando",
+      "D": ""
     },
-    "poprawna_odp": "D",
-    "zrodlo": "[51]"
+    "poprawna_odp": "A"
   },
   {
     "id": 49,
-    "pytanie": "Co robi funkcja 'execlp()'?",
+    "pytanie": "> ¡Qué raro que no ...... todavía! ¡Son muy puntuales! < A lo mejor ...... en un atasco.",
     "opcje": {
-      "A": "Zastępuje obraz procesu nowym programem (ten sam PID)",
-      "B": "Tworzy kopię procesu i nadaje jej nowy identyfikator",
-      "C": "Zawiesza proces rodzica do czasu zakończenia dziecka",
-      "D": "Dynamicznie przydziela pamięć na stercie (heap)"
+      "A": "hayan llegado - están",
+      "B": "han llegado - están",
+      "C": "hayan llegado - estén",
+      "D": ""
     },
-    "poprawna_odp": "A",
-    "zrodlo": "[51]"
+    "poprawna_odp": "C"
   },
   {
     "id": 50,
-    "pytanie": "Komunikacja międzyprocesowa (IPC) to zestaw mechanizmów do:",
+    "pytanie": "> ¿Cuándo me tendrán arreglado el coche? < La semana que viene, cuando lo ...... listo, le llamaremos.",
     "opcje": {
-      "A": "Formatowania dysków w różnych systemach plików",
-      "B": "Wymiany danych i koordynacji pracy między procesami",
-      "C": "Tłumaczenia instrukcji procesora na język asemblera",
-      "D": "Fizycznego łączenia procesorów w architekturze NUMA"
+      "A": "tengamos",
+      "B": "tiene",
+      "C": "tendrán",
+      "D": ""
     },
-    "poprawna_odp": "B",
-    "zrodlo": "[52], [53]"
+    "poprawna_odp": "A"
   },
   {
     "id": 51,
-    "pytanie": "Pamięć współdzielona (shared memory) w IPC polega na:",
+    "pytanie": "> Últimamente como fatal, no me da tiempo a preparar nada. < Pues te aconsejo que ...... para comer y que ...... después, aunque sea un poco.",
     "opcje": {
-      "A": "Wysyłaniu wiadomości przez skrzynki pocztowe jądra",
-      "B": "Korzystaniu z tego samego stosu przez dwa procesy",
-      "C": "Dostępie procesów do tego samego obszaru pamięci",
-      "D": "Dzieleniu się procesorem przez wątki w czasie"
+      "A": "pares - descanses",
+      "B": "paras - descansas",
+      "C": "pare - descanse",
+      "D": ""
     },
-    "poprawna_odp": "C",
-    "zrodlo": "[52]"
+    "poprawna_odp": "A"
   },
   {
     "id": 52,
-    "pytanie": "W komunikacji bezpośredniej procesy adresują się poprzez:",
+    "pytanie": "> ¿Hablaste ayer con Merche y Carmelo? ¿Cómo estaba la niña? < Sí, hablé con ellos por la noche y me dijeron que ...... la fiebre.",
     "opcje": {
-      "A": "Wspólne skrzynki pocztowe (mailboxy)",
-      "B": "Systemowe zmienne środowiskowe",
-      "C": "Rejestry ogólnego przeznaczenia w CPU",
-      "D": "Swoje identyfikatory (np. PID)"
+      "A": "seguía subiéndole",
+      "B": "ha seguido",
+      "C": "siguió subiéndole",
+      "D": ""
     },
-    "poprawna_odp": "D",
-    "zrodlo": "[53]"
+    "poprawna_odp": "A"
   },
   {
     "id": 53,
-    "pytanie": "Komunikacja pośrednia (mailbox) polega na tym, że:",
+    "pytanie": "> ¿Puedes decirme si ...... aula 401 está ya limpia? < Sí, sí ya está limpia, acabo de limpiarla.",
     "opcje": {
-      "A": "Procesy wysyłają wiadomości do skrzynek pocztowych",
-      "B": "Procesy muszą działać jednocześnie (synchronizacja)",
-      "C": "Dane są przesyłane bezpośrednio przez stos rodzica",
-      "D": "Wykorzystywane są wyłącznie przerwania sprzętowe"
+      "A": "la",
+      "B": "el",
+      "C": "un",
+      "D": ""
     },
-    "poprawna_odp": "A",
-    "zrodlo": "[54]"
+    "poprawna_odp": "A"
   },
   {
     "id": 54,
-    "pytanie": "Bufor o pojemności zero (Zero Capacity) oznacza, że:",
+    "pytanie": "> Mi abuela decía że w ...... tiempos la mujer estaba sometida al marido. < Mi abuela decía lo mismo.",
     "opcje": {
-      "A": "Kolejka komunikatów jest nieskończenie długa",
-      "B": "Nadawca i odbiorca muszą się zsynchronizować",
-      "C": "Wiadomości są przechowywane w pamięci swap na dysku",
-      "D": "Nie można przesyłać żadnych komunikatów między procesami"
+      "A": "estos",
+      "B": "aquellos",
+      "C": "aquel",
+      "D": ""
     },
-    "poprawna_odp": "B",
-    "zrodlo": "[55]"
+    "poprawna_odp": "B"
   },
   {
     "id": 55,
-    "pytanie": "Pojemność nieograniczona (Unbounded) w IPC zapewnia:",
+    "pytanie": "> ¿Qué ha dicho Ada? < Que ...... ha ocurrido una idea genial.",
     "opcje": {
-      "A": "Pełną asynchroniczność (nadawca nigdy nie czeka)",
-      "B": "Konieczność potwierdzenia każdego bajtu danych",
-      "C": "Automatyczne usuwanie duplikatów wiadomości",
-      "D": "Ograniczenie liczby komunikatów do dokładnie stu"
+      "A": "se lo",
+      "B": "se le",
+      "C": "Ø",
+      "D": ""
     },
-    "poprawna_odp": "A",
-    "zrodlo": "[56]"
+    "poprawna_odp": "B"
   },
   {
     "id": 56,
-    "pytanie": "Przełączanie między wątkami jest szybsze niż między procesami, bo:",
+    "pytanie": "> ¡Anda! Por ahí viene Ander, creía que ...... en Bucarest. < A mí me llamó el otro día para decirme que ya ...... aquí.",
     "opcje": {
-      "A": "Wątki nie używają rejestrów procesora ani stosu",
-      "B": "Procesy są zarządzane przez sprzęt, a wątki przez SO",
-      "C": "Wątki mają oddzielne tablice stron pamięci wirtualnej",
-      "D": "Wątki współdzielą tę samą przestrzeń adresową"
+      "A": "estabas ... estaba",
+      "B": "estaba ... estabas",
+      "C": "estaba ... estaba",
+      "D": ""
     },
-    "poprawna_odp": "D",
-    "zrodlo": "[57], [58]"
+    "poprawna_odp": "C"
   },
   {
     "id": 57,
-    "pytanie": "Równoległość danych (data parallelism) polega na:",
+    "pytanie": "> Perdona, ¿qué me ......? < Que si tenías un diccionario de español - inglés.",
     "opcje": {
-      "A": "Podziale danych na części i wykonaniu tej samej operacji",
-      "B": "Wykonywaniu unikalnych operacji na różnych danych",
-      "C": "Kopiowaniu danych na wiele dysków w celu ochrony",
-      "D": "Szeregowaniu danych w kolejce gotowości (ready queue)"
+      "A": "preguntas",
+      "B": "preguntabas",
+      "C": "preguntaras",
+      "D": ""
     },
-    "poprawna_odp": "A",
-    "zrodlo": "[59]"
+    "poprawna_odp": "B"
   },
   {
     "id": 58,
-    "pytanie": "Równoległość zadań (task parallelism) polega na:",
+    "pytanie": "> ¿Qué te parece si le regalo ese libro a Leonor? < No sé, es un poco antiguo, ¿no crees que ya lo ......?",
     "opcje": {
-      "A": "Wyłączeniu wielowątkowości w celu stabilizacji systemu",
-      "B": "Rozdzieleniu unikalnych operacji (wątków) na wiele rdzeni",
-      "C": "Wykonywaniu tej samej operacji na podzbiorach danych",
-      "D": "Przesyłaniu zadań do klastra asymetrycznego w sieci"
+      "A": "habrá leído",
+      "B": "leerá",
+      "C": "habría leído",
+      "D": ""
     },
-    "poprawna_odp": "B",
-    "zrodlo": "[59], [60]"
+    "poprawna_odp": "A"
   },
   {
     "id": 59,
-    "pytanie": "Model wielowątkowości many-to-one charakteryzuje się:",
+    "pytanie": "> ¿Vas a descansar un poco en casa przed la cena? < No, porque cuando llegue, ya ...... los niños.",
     "opcje": {
-      "A": "Mapowaniem każdego wątku użytkownika na jeden jądra",
-      "B": "Brakiem możliwości używania wątków w przestrzeni jądra",
-      "C": "Mapowaniem wielu wątków użytkownika na jeden wątek jądra",
-      "D": "Możliwością działania wątków na wielu procesorach naraz"
+      "A": "llegarán",
+      "B": "llegan",
+      "C": "habrán llegado",
+      "D": ""
     },
-    "poprawna_odp": "C",
-    "zrodlo": "[60], [61]"
+    "poprawna_odp": "C"
   },
   {
     "id": 60,
-    "pytanie": "W modelu one-to-one każdy wątek użytkownika posiada:",
+    "pytanie": "> No sé si utilizar 'tú' o 'usted' para dirigirme al nuevo director. < Yo le ...... de 'usted', por lo menos la primera vez.",
     "opcje": {
-      "A": "Wspólny stos z wszystkimi innymi procesami w systemie",
-      "B": "Identyczny numer PID co proces rodzica w BIOS",
-      "C": "Dostęp wyłącznie do przerwań niemaskowalnych NMI",
-      "D": "Dedykowany wątek jądra planowany na procesorze"
+      "A": "hablaré",
+      "B": "habría hablado",
+      "C": "hablaría",
+      "D": ""
     },
-    "poprawna_odp": "D",
-    "zrodlo": "[62]"
+    "poprawna_odp": "C"
   },
   {
     "id": 61,
-    "pytanie": "Struktura 'task_struct' w systemie Linux przechowuje m.in.:",
+    "pytanie": "> Estoy preocupada porque ayer estuvieron todos muy callados en clase. < ...... cansados; vamos, digo yo.",
     "opcje": {
-      "A": "Stan procesu, identyfikatory i informacje o planowaniu",
-      "B": "Wyłącznie kod źródłowy programów napisanych w Bash",
-      "C": "Zaszyfrowane klucze do komunikacji w systemie rozproszonym",
-      "D": "Listę wszystkich stron internetowych odwiedzonych przez proces"
+      "A": "estarían",
+      "B": "estuvieron",
+      "C": "habrían estado",
+      "D": ""
     },
-    "poprawna_odp": "A",
-    "zrodlo": "[63]"
+    "poprawna_odp": "A"
   },
   {
     "id": 62,
-    "pytanie": "Warunek wzajemnego wykluczania (mutual exclusion) zapewnia, że:",
+    "pytanie": "> ¡Qué rabia que no ...... a tiempo!, ha sido interesantísimo. < Ya me imagino, ale ha sido imposible salir antes de la reunión.",
     "opcje": {
-      "A": "Procesy kończą się dokładnie w tej samej kolejności co start",
-      "B": "Tylko jeden proces naraz ma dostęp do zasobu krytycznego",
-      "C": "System operacyjny działa wyłącznie w trybie użytkownika",
-      "D": "Wszystkie przerwania są maskowalne przez procesor"
+      "A": "hayáis llegado",
+      "B": "habéis llegado",
+      "C": "habréis llegado",
+      "D": ""
     },
-    "poprawna_odp": "B",
-    "zrodlo": "[64]"
+    "poprawna_odp": "A"
   },
   {
     "id": 63,
-    "pytanie": "W problemie producenta i konsumenta wspólnym zasobem jest:",
+    "pytanie": "> Es importante que ...... todo por fin. < Sí, parece mentira, ale por fin todo se ha aclarado.",
     "opcje": {
-      "A": "Interfejs graficzny GUI (Graphical User Interface)",
-      "B": "Rejestr licznika programu (Program Counter) w CPU",
-      "C": "Ograniczony bufor (przestrzeń pamięci)",
-      "D": "Kolejka przerwań niemaskowalnych kontrolera I/O"
+      "A": "se haya aclarado",
+      "B": "se aclare",
+      "C": "se aclara",
+      "D": ""
     },
-    "poprawna_odp": "C",
-    "zrodlo": "[64], [65]"
+    "poprawna_odp": "A"
   },
   {
     "id": 64,
-    "pytanie": "Instrukcja Compare-and-Swap (CAS) jest wykonywana:",
+    "pytanie": "> Ayer me llamó para que ...... < ¿Y por qué no quedasteis al final?",
     "opcje": {
-      "A": "W wielu krokach, które mogą być przerwane przez timer",
-      "B": "Wyłącznie przez programy działające w trybie użytkownika",
-      "C": "Przez sterownik urządzenia w podsystemie wejścia-wyjścia",
-      "D": "Atomowo (niepodzielnie) w jednym kroku"
+      "A": "saliéramos",
+      "B": "salíamos",
+      "C": "salimos",
+      "D": ""
     },
-    "poprawna_odp": "D",
-    "zrodlo": "[66]"
+    "poprawna_odp": "A"
   },
   {
     "id": 65,
-    "pytanie": "Operacja 'semWait(s)' na semaforze powoduje:",
+    "pytanie": "> ¿Te vas a comprar el piso este año? < ¡Ojalá ......!",
     "opcje": {
-      "A": "Zmniejszenie wartości semafora i ew. blokadę procesu",
-      "B": "Zwiększenie wartości semafora i wybudzenie innego procesu",
-      "C": "Natychmiastowe zakończenie procesu (terminated)",
-      "D": "Resetowanie wartości semafora do zera bez względu na stan"
+      "A": "puedo",
+      "B": "podré",
+      "C": "pudiera",
+      "D": ""
     },
-    "poprawna_odp": "A",
-    "zrodlo": "[67]"
+    "poprawna_odp": "C"
   },
   {
     "id": 66,
-    "pytanie": "Zaletą monitora jako mechanizmu synchronizacji jest:",
+    "pytanie": "> Si ...... en el momento adecuado, ya lo habríamos sabido. < Sí, pero ya no se puede hacer nada.",
     "opcje": {
-      "A": "Możliwość jednoczesnego wejścia wielu procesów do środka",
-      "B": "Automatyczne zapewnianie wzajemnego wykluczania",
-      "C": "Brak potrzeby stosowania zmiennych warunkowych",
-      "D": "Przechowywanie danych w ogólnodostępnej sekcji BSS"
+      "A": "hubiéramos llamado",
+      "B": "habíamos llamado",
+      "C": "habríamos llamado",
+      "D": ""
     },
-    "poprawna_odp": "B",
-    "zrodlo": "[68]"
+    "poprawna_odp": "A"
   },
   {
     "id": 67,
-    "pytanie": "Instrukcja 'csignal(c)' w monitorze służy do:",
+    "pytanie": "> ¡Ojalá ...... la asignatura! < Sí, pero ahora nos toca seguir estudiando.",
     "opcje": {
-      "A": "Zablokowania monitora przed dostępem innych procesów",
-      "B": "Wysłania sygnału błędu do jądra systemu operacyjnego",
-      "C": "Wznowienia procesu zablokowanego na warunku 'c'",
-      "D": "Wyczyszczenia wszystkich kolejek zmiennych warunkowych"
+      "A": "hubiéramos aprobado",
+      "B": "habíamos aprobado",
+      "C": "habríamos aprobado",
+      "D": ""
     },
-    "poprawna_odp": "C",
-    "zrodlo": "[69]"
+    "poprawna_odp": "A"
   },
   {
     "id": 68,
-    "pytanie": "Zakleszczenie (deadlock) to sytuacja, w której:",
+    "pytanie": "> ¿Cómo se encuentra tu cuñada? < Mejor, ya se va ...... de su operación.",
     "opcje": {
-      "A": "Procesor przegrzewa się i przerywa wykonywanie instrukcji",
-      "B": "Użytkownik zablokował dostęp do plików hasłem administratora",
-      "C": "Dwa procesory w klastrze mają różne czasy dostępu do RAM",
-      "D": "Zbiór procesów czeka na zdarzenia wywołane przez ten zbiór"
+      "A": "recuperar",
+      "B": "recuperada",
+      "C": "recuperando",
+      "D": ""
     },
-    "poprawna_odp": "D",
-    "zrodlo": "[70]"
+    "poprawna_odp": "C"
   },
   {
     "id": 69,
-    "pytanie": "Który z wymienionych jest warunkiem koniecznym deadlocka (Coffmana)?",
+    "pytanie": "> ...... más de cien artículos y no vemos nada interesante. < Sí, esto es interminable.",
     "opcje": {
-      "A": "Wstrzymanie i oczekiwanie (hold and wait)",
-      "B": "Pamięć wirtualna (virtual memory)",
-      "C": "Wieloprocesorowość symetryczna (SMP)",
-      "D": "Uruchamianie jądra z initramfs"
+      "A": "tenemos leído",
+      "B": "vienen leídos",
+      "C": "llevamos leídos",
+      "D": ""
     },
-    "poprawna_odp": "A",
-    "zrodlo": "[71]"
+    "poprawna_odp": "C"
   },
   {
     "id": 70,
-    "pytanie": "Strategia zapobiegania deadlockowi (prevention) polega na:",
+    "pytanie": "> No sé qué ingredientes lleva esta tarta, pero ¡qué buena ......! < Sí, en esta pastelería los productos ...... muy buenos.",
     "opcje": {
-      "A": "Cyklicznym restartowaniu systemu co ustalony czas",
-      "B": "Zablokowaniu wystąpienia min. jednego warunku Coffmana",
-      "C": "Ignorowaniu problemu i liczeniu na brak awarii",
-      "D": "Zwiększeniu ilości pamięci RAM dostępnej dla jądra"
+      "A": "es ... está",
+      "B": "está ... son",
+      "C": "es ... están",
+      "D": ""
     },
-    "poprawna_odp": "B",
-    "zrodlo": "[71]"
+    "poprawna_odp": "B"
   },
   {
     "id": 71,
-    "pytanie": "W algorytmie bankiera 'stan bezpieczny' oznacza, że:",
+    "pytanie": "> Mira lo que dice aquí: 'Una caja con cien mil € ...... descubierta por unos niños'. < ¡Vaya!",
     "opcje": {
-      "A": "Wszystkie dane na dysku są zaszyfrowane kluczem",
-      "B": "Użytkownik zalogował się poprawnym hasłem do GUI",
-      "C": "Istnieje sekwencja zakończenia wszystkich procesów",
-      "D": "System działa wyłącznie na przerwaniach maskowalnych"
+      "A": "está",
+      "B": "es",
+      "C": "sea",
+      "D": ""
     },
-    "poprawna_odp": "C",
-    "zrodlo": "[72]"
+    "poprawna_odp": "A"
   },
   {
     "id": 72,
-    "pytanie": "Odzyskiwanie po deadlocku może polegać na:",
+    "pytanie": "> Tiene ...... ideas ...... su abuela. < Sí, es verdad.",
     "opcje": {
-      "A": "Wymianie procesora na nowszy model w architekturze UMA",
-      "B": "Dodaniu większej liczby jednostek do wektora zasobów",
-      "C": "Skompilowaniu jądra z nowymi modułami LKM",
-      "D": "Wycofaniu (rollback) procesów do punktu kontrolnego"
+      "A": "las mismas ... que",
+      "B": "las iguales ... que",
+      "C": "las mismas ... como",
+      "D": ""
     },
-    "poprawna_odp": "D",
-    "zrodlo": "[73], [74]"
+    "poprawna_odp": "A"
   },
   {
     "id": 73,
-    "pytanie": "Procesor pobiera instrukcje zgodnie z licznikiem programu (PC) z:",
+    "pytanie": "> Lola no viene porque está de viaje, ¿no? < No, no ha venido porque ...... de viaje sino porque ...... una reunión.",
     "opcje": {
-      "A": "Pamięci głównej (operacyjnej)",
-      "B": "Kontrolerów wejścia-wyjścia (I/O)",
-      "C": "Sektora rozruchowego dysku SSD",
-      "D": "Pamięci podręcznej L1 kontrolera sieci"
+      "A": "esté ... tiene",
+      "B": "está ... tiene",
+      "C": "está ... tenga",
+      "D": ""
     },
-    "poprawna_odp": "A",
-    "zrodlo": "[29]"
+    "poprawna_odp": "B"
   },
   {
     "id": 74,
-    "pytanie": "Wieloprocesorowość symetryczna (SMP) oznacza, że:",
+    "pytanie": "> ¿Fuiste al concierto? < No, lo suspendieron porque el solista estaba ...... no podía ni hablar.",
     "opcje": {
-      "A": "Jeden procesor steruje pozostałymi (relacja master-slave)",
-      "B": "Wszystkie procesory są równorzędne i wykonują zadania SO",
-      "C": "Tylko jeden procesor ma dostęp do pamięci operacyjnej RAM",
-      "D": "Procesory muszą mieć identyczne temperatury pracy"
+      "A": "tal ... que",
+      "B": "tan ... como",
+      "C": "tan ... que",
+      "D": ""
     },
-    "poprawna_odp": "B",
-    "zrodlo": "[75], [76]"
+    "poprawna_odp": "C"
   },
   {
     "id": 75,
-    "pytanie": "Która ze struktur danych nie jest wymieniona jako używana w SO?",
+    "pytanie": "> ¿Sabe dónde hay una papelería? < Sí, siga todo recto y en la primera esquina nada más ...... hay una.",
     "opcje": {
-      "A": "Listy i stosy",
-      "B": "Kolejki i drzewa",
-      "C": "Pliki MP3 i AVI",
-      "D": "Bitmapy i hash mapy"
+      "A": "torcer",
+      "B": "tuerce",
+      "C": "tuerza",
+      "D": ""
     },
-    "poprawna_odp": "C",
-    "zrodlo": "[76]"
+    "poprawna_odp": "C"
   },
   {
     "id": 76,
-    "pytanie": "Do przekazywania parametrów do SO nie stosuje się:",
+    "pytanie": "> ¿Por qué no le dejas el vestido rojo? < Se lo dejaría en caso de que no lo ...... yo.",
     "opcje": {
-      "A": "Rejestrów procesora",
-      "B": "Bloków pamięci",
-      "C": "Stosu",
-      "D": "Głośników systemowych"
+      "A": "necesito",
+      "B": "necesitara",
+      "C": "necesitaré",
+      "D": ""
     },
-    "poprawna_odp": "D",
-    "zrodlo": "[76]"
+    "poprawna_odp": "B"
   },
   {
     "id": 77,
-    "pytanie": "Dlaczego aplikacje muszą być dostosowane do konkretnego SO?",
+    "pytanie": "> Estudiaremos la propuesta ...... nos digan lo contrario. < Pues empezamos cuando quieras.",
     "opcje": {
-      "A": "Przez różne formaty binarne i zestawy wywołań systemowych",
-      "B": "Z powodu różnych tapet i kolorów okien w GUI",
-      "C": "Przez konieczność używania różnych myszek i klawiatur",
-      "D": "Bo jądro Linux nie obsługuje języka programowania C"
+      "A": "en caso de que",
+      "B": "a no ser que",
+      "C": "a condición de que",
+      "D": ""
     },
-    "poprawna_odp": "A",
-    "zrodlo": "[3]"
+    "poprawna_odp": "B"
   },
   {
     "id": 78,
-    "pytanie": "Najprostszą strukturą organizującą system operacyjny jest:",
+    "pytanie": "> Van a vender la empresa ...... toda la plantilla está en contra. < Como siempre.",
     "opcje": {
-      "A": "Struktura warstwowa (Layered)",
-      "B": "Struktura monolityczna",
-      "C": "Struktura mikrojądra (Microkernel)",
-      "D": "Struktura hybrydowa (Hybrid)"
+      "A": "aunque",
+      "B": "a pesar de",
+      "C": "y eso",
+      "D": ""
     },
-    "poprawna_odp": "B",
-    "zrodlo": "[77]"
+    "poprawna_odp": "A"
   },
   {
     "id": 79,
-    "pytanie": "Stan 'Uninterruptible' (nieprzerwany) w Linux oznacza oczekiwanie na:",
+    "pytanie": "-Nací en Panamá. -No sabía que eras ......",
     "opcje": {
-      "A": "Dowolne przerwanie od użytkownika (np. Ctrl+C)",
-      "B": "Zwolnienie procesora przez planistę krótkoterminowego",
-      "C": "Krytyczne operacje I/O (np. dostęp do dysku)",
-      "D": "Zakończenie pracy wszystkich procesów potomnych"
+      "A": "panamense",
+      "B": "panameño",
+      "C": "panamayo",
+      "D": ""
     },
-    "poprawna_odp": "C",
-    "zrodlo": "[48]"
+    "poprawna_odp": "B"
   },
   {
     "id": 80,
-    "pytanie": "Proces w stanie 'Zombie' charakteryzuje się tym, że:",
+    "pytanie": "-Te presento a Rita. -......",
     "opcje": {
-      "A": "Czeka w kolejce gotowości (ready queue) na procesor",
-      "B": "Działa w tle bez przypisanego terminala sterującego",
-      "C": "Zużywa 100% czasu procesora w nieskończonej pętli",
-      "D": "Zakończył pracę, ale jego PCB czeka na odczyt przez rodzica"
+      "A": "encantado de conocerte",
+      "B": "buenas noches",
+      "C": "con mucho gusto",
+      "D": ""
     },
-    "poprawna_odp": "D",
-    "zrodlo": "[78]"
+    "poprawna_odp": "A"
   },
   {
     "id": 81,
-    "pytanie": "Kolejka gotowości (ready queue) przechowuje procesy, które:",
+    "pytanie": "-¿Cómo se escribe 1080? -......",
     "opcje": {
-      "A": "Mają wszystkie zasoby oprócz procesora (CPU)",
-      "B": "Właśnie zostały utworzone (stan New)",
-      "C": "Czekają na zakończenie operacji na urządzeniu I/O",
-      "D": "Są w trakcie usuwania z systemu przez jądro"
+      "A": "mil ochenta",
+      "B": "diez ochenta",
+      "C": "dieciochenta",
+      "D": ""
     },
-    "poprawna_odp": "A",
-    "zrodlo": "[50]"
+    "poprawna_odp": "A"
   },
   {
     "id": 82,
-    "pytanie": "Sekcja krytyczna to fragment kodu, w którym proces:",
+    "pytanie": "-¿En qué piso vive? -En el ......",
     "opcje": {
-      "A": "Pobiera instrukcje bezpośrednio z pamięci masowej",
-      "B": "Uzyskuje dostęp do wspólnego zasobu (np. danych)",
-      "C": "Wykonuje wyłącznie operacje na zmiennych lokalnych stosu",
-      "D": "Zamyka połączenie sieciowe w systemie rozproszonym"
+      "A": "dos",
+      "B": "segundo",
+      "C": "2",
+      "D": ""
     },
-    "poprawna_odp": "B",
-    "zrodlo": "[64], [79]"
+    "poprawna_odp": "B"
   },
   {
     "id": 83,
-    "pytanie": "Warunek braku zagłodzenia (no starvation) gwarantuje, że:",
+    "pytanie": "-¿En qué año llegó el hombre a la Luna? -En ......",
     "opcje": {
-      "A": "Proces otrzyma nieskończoną ilość pamięci operacyjnej",
-      "B": "Procesor nigdy nie wejdzie w stan bezczynności (idle)",
-      "C": "Proces otrzyma żądany zasób w skończonym czasie",
-      "D": "Wszystkie błędy sprzętowe zostaną automatycznie naprawione"
+      "A": "mil setecientos treinta",
+      "B": "en dos mil tres",
+      "C": "mil novecientos sesenta y nueve",
+      "D": ""
     },
-    "poprawna_odp": "C",
-    "zrodlo": "[80], [70], [81]"
+    "poprawna_odp": "C"
   },
   {
     "id": 84,
-    "pytanie": "Numery wektorów przerwań od 0 do 31 są zarezerwowane dla:",
+    "pytanie": "-¿Qué hora es? -Son las ......",
     "opcje": {
-      "A": "Urządzeń wejścia-wyjścia takich jak mysz i klawiatura",
-      "B": "Protokołów komunikacji sieciowej w klastrach",
-      "C": "Modułów jądra dających się ładować (LKM)",
-      "D": "Przerwąń niemaskowalnych (NMI) i błędów"
+      "A": "cinco y veinte",
+      "B": "cinco veinte",
+      "C": "veinte pasadas de las cinco",
+      "D": ""
     },
-    "poprawna_odp": "D",
-    "zrodlo": "[26], [27]"
+    "poprawna_odp": "A"
   },
   {
     "id": 85,
-    "pytanie": "Własność 'lotności' pamięci RAM oznacza, że:",
+    "pytanie": "-Yo ...... dos veces por semana.",
     "opcje": {
-      "A": "Dane są tracone po wyłączeniu zasilania",
-      "B": "Pamięć może być fizycznie usuwana podczas pracy",
-      "C": "Dostęp do danych jest wolniejszy niż na dysku",
-      "D": "Zawartość pamięci jest przesyłana drogą radiową"
+      "A": "hago ejercicio",
+      "B": "ceno",
+      "C": "me despierto",
+      "D": ""
     },
-    "poprawna_odp": "A",
-    "zrodlo": "[16], [82]"
+    "poprawna_odp": "A"
   },
   {
     "id": 86,
-    "pytanie": "Opcja '-h' w poleceniu 'df' (disk free) wyświetla wartości:",
+    "pytanie": "-¿Qué tiempo hace hoy? -Está ......",
     "opcje": {
-      "A": "Jako ukryte przed użytkownikami bez uprawnień root",
-      "B": "W czytelnych jednostkach (KB, MB, GB)",
-      "C": "W formacie szesnastkowym dla debugowania jądra",
-      "D": "Wyłącznie dla plików o statusie 'hidden'"
+      "A": "niebla",
+      "B": "nublado",
+      "C": "nevoso",
+      "D": ""
     },
-    "poprawna_odp": "B",
-    "zrodlo": "[23]"
+    "poprawna_odp": "B"
   },
   {
     "id": 87,
-    "pytanie": "Elementami wizualnymi GUI są m.in.:",
+    "pytanie": "-En Madrid en enero es...",
     "opcje": {
-      "A": "Linie komend i parametry pozycyjne shella",
-      "B": "Przerwania niemaskowalne i wektory błędów",
-      "C": "Okna, ikony i menu rozwijane",
-      "D": "Sektory rozruchowe i tablice partycji"
+      "A": "invierno",
+      "B": "primavera",
+      "C": "verano",
+      "D": ""
     },
-    "poprawna_odp": "C",
-    "zrodlo": "[83], [84]"
+    "poprawna_odp": "A"
   },
   {
     "id": 88,
-    "pytanie": "Rola API jako 'abstraktora sprzętu' polega na:",
+    "pytanie": "-Estoy haciendo un crucigrama: «Animal acuático que vive en una pecera». -Es ......",
     "opcje": {
-      "A": "Zastępowaniu fizycznej pamięci RAM pamięcią wirtualną",
-      "B": "Fizycznym usuwaniu zbędnych sterowników z dysku",
-      "C": "Zwiększaniu poboru mocy przez urządzenia peryferyjne",
-      "D": "Ukrywaniu szczegółów niskiego poziomu przed programistą"
+      "A": "perro",
+      "B": "gato",
+      "C": "pez",
+      "D": ""
     },
-    "poprawna_odp": "D",
-    "zrodlo": "[85]"
+    "poprawna_odp": "C"
+  },
+  {
+    "id": 89,
+    "pytanie": "-¿Qué son los Pirineos? -Unas ...... muy altas en el norte de España.",
+    "opcje": {
+      "A": "playas",
+      "B": "montañas",
+      "C": "valles",
+      "D": ""
+    },
+    "poprawna_odp": "B"
   },
   {
     "id": 90,
-    "pytanie": "Usługa 'Accounting' (Dziennik) śledzi zużycie zasobów w celu:",
+    "pytanie": "-¿Cómo se dice el marido de mi hermana en español? -Se dice ......",
     "opcje": {
-      "A": "Weryfikacji czy program jest oryginalny",
-      "B": "Monitorowania statystyk użycia systemu",
-      "C": "Automatycznego usuwania wirusów z RAM",
-      "D": "Zwiększenia priorytetu procesów rodzica"
+      "A": "yerno",
+      "B": "primo",
+      "C": "cuñado",
+      "D": ""
     },
-    "poprawna_odp": "B",
-    "zrodlo": "[14]"
+    "poprawna_odp": "C"
   },
   {
     "id": 91,
-    "pytanie": "Sekcja BSS w pamięci procesu przechowuje:",
+    "pytanie": "-¿No ves a Laura? Está aquí al lado. -No, no la veo. No llevo las ......",
     "opcje": {
-      "A": "Kopię jądra systemu operacyjnego",
-      "B": "Parametry przekazywane do funkcji systemowych",
-      "C": "Nieinicjalizowane zmienne globalne",
-      "D": "Instrukcje maszynowe sekcji tekstu"
+      "A": "pulseras",
+      "B": "botas",
+      "C": "gafas",
+      "D": ""
     },
-    "poprawna_odp": "C",
-    "zrodlo": "[47]"
+    "poprawna_odp": "C"
   },
   {
     "id": 92,
-    "pytanie": "Polecenie 'cd ..' w systemach Unix/Linux powoduje:",
+    "pytanie": "-¡Mira cómo está la habitación, con un montón de cosas por todas partes! Eres muy ......",
     "opcje": {
-      "A": "Usunięcie dwóch plików z bieżącego katalogu",
-      "B": "Przejście do katalogu domowego użytkownika (~)",
-      "C": "Wyświetlenie pomocy dla komendy change directory",
-      "D": "Przejście do katalogu nadrzędnego (o poziom wyżej)"
+      "A": "triste",
+      "B": "desordenado",
+      "C": "aburrido",
+      "D": ""
     },
-    "poprawna_odp": "D",
-    "zrodlo": "[18]"
+    "poprawna_odp": "B"
   },
   {
     "id": 93,
-    "pytanie": "Polecenie 'touch' jest najczęściej używane do:",
+    "pytanie": "-A Pedro le interesan todas las noticias. -Entonces debería ser ......",
     "opcje": {
-      "A": "Tworzenia pustych plików lub zmiany daty modyfikacji",
-      "B": "Fizycznego testowania powierzchni dysku twardego",
-      "C": "Uruchamiania procesów w trybie interaktywnym",
-      "D": "Wyświetlania dziesięciu ostatnich linii pliku log"
+      "A": "periodista",
+      "B": "veterinario",
+      "C": "peluquero",
+      "D": ""
     },
-    "poprawna_odp": "A",
-    "zrodlo": "[20]"
+    "poprawna_odp": "A"
   },
   {
     "id": 94,
-    "pytanie": "Polecenie 'mv' w wierszu poleceń służy do:",
+    "pytanie": "-Dame una ...... Necesito tener juntos estos papeles.",
     "opcje": {
-      "A": "Kopiowania plików z zachowaniem ich właściciela",
-      "B": "Przenoszenia plików lub zmiany ich nazw",
-      "C": "Wyświetlania zawartości katalogów w formacie listy",
-      "D": "Montowania systemów plików na dyskach SSD"
+      "A": "papelera",
+      "B": "cajones",
+      "C": "grapadora",
+      "D": ""
     },
-    "poprawna_odp": "B",
-    "zrodlo": "[20]"
+    "poprawna_odp": "C"
   },
   {
     "id": 95,
-    "pytanie": "Która opcja polecenia head określa liczbę wyświetlanych linii?",
+    "pytanie": "-No entiendo esta palabra. -Búscala en un ......",
     "opcje": {
-      "A": "-l",
-      "B": "-f",
-      "C": "-n",
-      "D": "-v"
+      "A": "libro",
+      "B": "cuaderno",
+      "C": "diccionario",
+      "D": ""
     },
-    "poprawna_odp": "C",
-    "zrodlo": "[21]"
+    "poprawna_odp": "C"
   },
   {
     "id": 96,
-    "pytanie": "Kiedy procesor otrzymuje przerwanie (interrupt):",
+    "pytanie": "-Estoy cansada. Me voy a dar un baño. -Mejor date una ...... Se gasta menos agua.",
     "opcje": {
-      "A": "Ignoruje je, dopóki nie skończy aktualnego zadania",
-      "B": "Natychmiast wyłącza zasilanie wszystkich urządzeń I/O",
-      "C": "Zwiększa taktowanie rdzenia, aby szybciej skończyć pracę",
-      "D": "Zatrzymuje pracę i przenosi wykonanie do procedury obsługi"
+      "A": "ducha",
+      "B": "champú",
+      "C": "esponja",
+      "D": ""
     },
-    "poprawna_odp": "D",
-    "zrodlo": "[86]"
+    "poprawna_odp": "A"
   },
   {
     "id": 97,
-    "pytanie": "Przepustowość (throughput) systemu to:",
+    "pytanie": "-No me encuentro bien. Está muy caliente. -Creo que tiene usted ......",
     "opcje": {
-      "A": "Liczba zadań wykonanych w jednostce czasu",
-      "B": "Maksymalna pojemność pamięci operacyjnej RAM",
-      "C": "Szybkość przesyłu danych przez magistralę systemową",
-      "D": "Czas startu jądra od momentu włączenia zasilania"
+      "A": "tensión alta",
+      "B": "fiebre",
+      "C": "dolor",
+      "D": ""
     },
-    "poprawna_odp": "A",
-    "zrodlo": "[4], [87]"
+    "poprawna_odp": "B"
   },
   {
     "id": 98,
-    "pytanie": "Pamięć wirtualna daje programom iluzję:",
+    "pytanie": "-Para practicar ...... se necesita una bicicleta. -Eso es obvio, ¿no?",
     "opcje": {
-      "A": "Posiadania procesora o większej liczbie rdzeni",
-      "B": "Dostępu do większej pamięci niż fizyczna",
-      "C": "Działania w systemie bez żadnych procesów jądra",
-      "D": "Posiadania szybszego połączenia sieciowego w klastrze"
+      "A": "natación",
+      "B": "tenis",
+      "C": "ciclismo",
+      "D": ""
     },
-    "poprawna_odp": "B",
-    "zrodlo": "[8]"
+    "poprawna_odp": "C"
   },
   {
     "id": 99,
-    "pytanie": "Konflikt dostępu do zasobów (np. drukarki) występuje, gdy:",
+    "pytanie": "-Voy a la compra. ¿Necesitamos algo? -Sí, compra ...... de huevos.",
     "opcje": {
-      "A": "Wszystkie procesy działają wyłącznie w trybie jądra",
-      "B": "Użytkownik nie posiada uprawnień do edycji plików",
-      "C": "Wiele procesów chce równocześnie korzystać z zasobu",
-      "D": "Pamięć operacyjna RAM uległa fizycznej awarii"
+      "A": "un cuarto",
+      "B": "un paquete",
+      "C": "media docena",
+      "D": ""
     },
-    "poprawna_odp": "C",
-    "zrodlo": "[88]"
+    "poprawna_odp": "C"
   },
   {
     "id": 100,
-    "pytanie": "Replikacja danych w systemie rozproszonym zwiększa:",
+    "pytanie": "-¿En qué se sirve la sopa? -En ......",
     "opcje": {
-      "A": "Zagrożenie błędem dzielenia przez zero w ALU",
-      "B": "Liczbę wymaganych wywołań systemowych w procesie",
-      "C": "Rozmiar sekcji BSS w strukturze każdego wątku",
-      "D": "Dostępność danych i niezawodność"
+      "A": "platos hondos",
+      "B": "platos llanos",
+      "C": "platos de postre",
+      "D": ""
     },
-    "poprawna_odp": "D",
-    "zrodlo": "[16], [89]"
+    "poprawna_odp": "A"
   },
   {
     "id": 101,
-    "pytanie": "Polecenie 'ls' bez żadnych opcji służy do:",
+    "pytanie": "El lugar donde se vende la carne es la ......",
     "opcje": {
-      "A": "Wylistowania nazw plików i podkatalogów",
-      "B": "Usunięcia plików z bieżącego folderu roboczego",
-      "C": "Zmiany uprawnień dostępu do plików systemowych",
-      "D": "Wyświetlenia pełnej ścieżki do katalogu głównego"
+      "A": "carnicero",
+      "B": "carnicera",
+      "C": "carnicería",
+      "D": ""
     },
-    "poprawna_odp": "A",
-    "zrodlo": "[17]"
+    "poprawna_odp": "C"
   },
   {
     "id": 102,
-    "pytanie": "Przerwania maskowalne (od 32 do 255):",
+    "pytanie": "-¿Qué desea de primer plato? -Tráigame una ...... de lechuga, tomate y atún.",
     "opcje": {
-      "A": "Są zarezerwowane dla krytycznych błędów procesora",
-      "B": "Można je włączać lub wyłączać (ignorować)",
-      "C": "Zawsze powodują restart systemu operacyjnego",
-      "D": "Nie wymagają procedury obsługi przerwania (ISR)"
+      "A": "ensalada",
+      "B": "pasta",
+      "C": "sopa",
+      "D": ""
     },
-    "poprawna_odp": "B",
-    "zrodlo": "[27]"
+    "poprawna_odp": "A"
   },
   {
     "id": 103,
-    "pytanie": "Polecenie 'make modules' podczas budowy jądra Linux służy do:",
+    "pytanie": "-Mi casa no tiene ...... -¿Entonces tienes que subir andando?",
     "opcje": {
-      "A": "Pobrania najnowszych sterowników z sieci Internet",
-      "B": "Instalacji jądra w katalogu /boot systemu operacyjnego",
-      "C": "Skompilowania modułów jądra",
-      "D": "Usunięcia wszystkich starych plików obiektowych .o"
+      "A": "escalera",
+      "B": "ascensor",
+      "C": "pasillo",
+      "D": ""
     },
-    "poprawna_odp": "C",
-    "zrodlo": "[46]"
+    "poprawna_odp": "B"
   },
   {
     "id": 104,
-    "pytanie": "W procesie startu systemu Linux, montowanie systemów plików odbywa się:",
+    "pytanie": "-¿Dónde pongo los platos? -Déjalos w el ...... para lavarlos después.",
     "opcje": {
-      "A": "Przez BIOS/UEFI przed wczytaniem bootloadera",
-      "B": "Przez użytkownika po zalogowaniu do interfejsu GUI",
-      "C": "Zawsze ręcznie za pomocą polecenia mount -a",
-      "D": "Przez jądro po zainstalowaniu sterowników"
+      "A": "fregadero",
+      "B": "horno",
+      "C": "frigorífico",
+      "D": ""
     },
-    "poprawna_odp": "D",
-    "zrodlo": "[90]"
+    "poprawna_odp": "A"
   },
   {
     "id": 105,
-    "pytanie": "Instrukcje uprzywilejowane (np. zarządzanie timerem) są wykonywane:",
+    "pytanie": "-¿Quieres que encienda la luz de la ......? -Sí, że voy a leer.",
     "opcje": {
-      "A": "Wyłącznie w trybie jądra (kernel mode)",
-      "B": "Tylko w trybie użytkownika (user mode)",
-      "C": "Przez dowolną aplikację napisaną w języku C",
-      "D": "Tylko wtedy, gdy procesor jest w stanie bezczynności"
+      "A": "televisión",
+      "B": "lámpara de pie",
+      "C": "radio",
+      "D": ""
     },
-    "poprawna_odp": "A",
-    "zrodlo": "[12], [74], [75]"
+    "poprawna_odp": "B"
   },
   {
     "id": 106,
-    "pytanie": "Proces współdziałający to taki, który:",
+    "pytanie": "-Voy al baño. -Toma, lleva ...... que no hay.",
     "opcje": {
-      "A": "Działa całkowicie niezależnie od innych procesów",
-      "B": "Może wpływać na inne procesy lub wymieniać dane",
-      "C": "Nie wymaga pamięci operacyjnej do swojego działania",
-      "D": "Jest wykonywany wyłącznie na systemach rozproszonych"
+      "A": "papel higiénico",
+      "B": "lavabo",
+      "C": "inodoro",
+      "D": ""
     },
-    "poprawna_odp": "B",
-    "zrodlo": "[91], [52]"
+    "poprawna_odp": "A"
   },
   {
     "id": 107,
-    "pytanie": "W buforze o pojemności zero (Zero Capacity) synchronizacja jest:",
+    "pytanie": "-Cambia ...... y haz ...... przed irte al colegio. -Sí, mamá.",
     "opcje": {
-      "A": "Niemożliwa do zrealizowania bez pamięci współdzielonej",
-      "B": "Ręczna – użytkownik musi zatwierdzić każdy komunikat",
-      "C": "Automatyczna (nadawca i odbiorca działają razem)",
-      "D": "Pełna asynchroniczność (nadawca nigdy nie czeka)"
+      "A": "la manta / la almohada",
+      "B": "las sábanas / la cama",
+      "C": "el despertador / el colchón",
+      "D": ""
     },
-    "poprawna_odp": "C",
-    "zrodlo": "[55]"
+    "poprawna_odp": "B"
   },
   {
     "id": 108,
-    "pytanie": "Model many-to-many w wielowątkowości polega na:",
+    "pytanie": "-¿Qué me pongo para la boda de Pablo? -Ponte un ...... largo.",
     "opcje": {
-      "A": "Mapowaniu wszystkich wątków na jeden wspólny PID",
-      "B": "Wyłączeniu wątków jądra w celu poprawy stabilności",
-      "C": "Mapowaniu jednego wątku użytkownika na wiele jądra",
-      "D": "Mapowaniu wielu użytkownika na wiele jądra"
+      "A": "calcetín",
+      "B": "sujetador",
+      "C": "vestido",
+      "D": ""
     },
-    "poprawna_odp": "D",
-    "zrodlo": "[62], [92]"
+    "poprawna_odp": "C"
   },
   {
     "id": 109,
-    "pytanie": "Struktura task_struct w Linux zawiera Identyfikatory takie jak:",
+    "pytanie": "-¡Me he comprado un ...... nuevo! -Me alegro, porque el otro nunca daba bien la hora.",
     "opcje": {
-      "A": "PID (Process ID) i identyfikator użytkownika",
-      "B": "Adres IP i numer portu w komunikacji sieciowej",
-      "C": "Nazwę i model zainstalowanej karty graficznej",
-      "D": "Hasło administratora zapisane w formacie MD5"
+      "A": "paraguas",
+      "B": "cinturón",
+      "C": "reloj",
+      "D": ""
     },
-    "poprawna_odp": "A",
-    "zrodlo": "[63]"
+    "poprawna_odp": "C"
   },
   {
     "id": 110,
-    "pytanie": "Kolejka 'Urgent queue' w monitorze jest przeznaczona dla procesów:",
+    "pytanie": "-¿Dónde compras el periódico? -En el ......",
     "opcje": {
-      "A": "Oczekujących na wejście do monitora po raz pierwszy",
-      "B": "Wybudzonych przez instrukcję csignal",
-      "C": "Zablokowanych z powodu błędu dzielenia przez zero",
-      "D": "Uruchomionych z najwyższym priorytetem przez jądro"
+      "A": "cine",
+      "B": "banco",
+      "C": "quiosco",
+      "D": ""
     },
-    "poprawna_odp": "B",
-    "zrodlo": "[80]"
+    "poprawna_odp": "C"
   },
   {
     "id": 111,
-    "pytanie": "W algorytmie bankiera Macierz Roszczeń (Claim matrix) zawiera:",
+    "pytanie": "-Voy a coger un taxi. -Ve en el ...... że es más barato.",
     "opcje": {
-      "A": "Aktualną liczbę zasobów przydzielonych każdemu procesowi",
-      "B": "Listę wszystkich plików otwartych przez procesy potomne",
-      "C": "Maksymalne zapotrzebowanie procesu na zasoby",
-      "D": "Numery wektorów przerwań obsługiwanych przez system"
+      "A": "autobús",
+      "B": "avión",
+      "C": "tren",
+      "D": ""
     },
-    "poprawna_odp": "C",
-    "zrodlo": "[73]"
+    "poprawna_odp": "A"
   },
   {
     "id": 112,
-    "pytanie": "Wymaganie wzajemnego wykluczania mówi, że proces w sekcji krytycznej:",
+    "pytanie": "-Desearía una habitación. -¿Sencilla o ......?",
     "opcje": {
-      "A": "Może zostać przerwany tylko przez proces o tym samym PID",
-      "B": "Muszą w niej przebywać minimum dwa wątki tego samego rodzica",
-      "C": "Działa w niej tak długo, aż system operacyjny go nie usunie",
-      "D": "Pozostaje w niej tylko przez skończony czas"
+      "A": "única",
+      "B": "doble",
+      "C": "simple",
+      "D": ""
     },
-    "poprawna_odp": "D",
-    "zrodlo": "[79]"
+    "poprawna_odp": "B"
   },
   {
     "id": 113,
-    "pytanie": "Zaletą specjalnych instrukcji maszynowych do synchronizacji jest:",
+    "pytanie": "-¿Quién es María Pérez? -Es muy famosa. Sale todos los días en las ......",
     "opcje": {
-      "A": "Prostota i możliwość użycia na wielu procesorach",
-      "B": "Całkowite wyeliminowanie zjawiska zakleszczenia (deadlock)",
-      "C": "Możliwość ich wykonywania wyłącznie w trybie użytkownika",
-      "D": "Zmniejszenie rozmiaru sekcji danych w bloku PCB"
+      "A": "periódicos",
+      "B": "revistas",
+      "C": "radio",
+      "D": ""
     },
-    "poprawna_odp": "A",
-    "zrodlo": "[79], [93]"
+    "poprawna_odp": "B"
   },
   {
     "id": 114,
-    "pytanie": "Semafor binarny o wartości 0 informuje, że:",
+    "pytanie": "-¿Quieres que vayamos al teatro? -Preferiría ir a la ...... de Picasso.",
     "opcje": {
-      "A": "Zasób jest aktualnie wolny i można go zająć",
-      "B": "Zasób jest zajęty",
-      "C": "Wystąpił błąd krytyczny w podsystemie I/O",
-      "D": "Semafor nie został jeszcze zainicjalizowany przez SO"
+      "A": "ópera",
+      "B": "discoteca",
+      "C": "exposición",
+      "D": ""
     },
-    "poprawna_odp": "B",
-    "zrodlo": "[81], [93]"
+    "poprawna_odp": "C"
   },
   {
     "id": 115,
-    "pytanie": "Warunek 'Oczekiwanie kołowe' (circular wait) polega na:",
+    "pytanie": "-ASINTA SEGUROS, ¿......? -¿Podría pasarme con el Señor Rodríguez? -Un momento, por favor.",
     "opcje": {
-      "A": "Czekaniu procesu na przydział kwantu czasu od planisty",
-      "B": "Pętli instrukcji skoku wykonywanej przez procesor w pętli",
-      "C": "Zamkniętym łańcuchu procesów czekających na zasoby",
-      "D": "Restartowaniu systemu operacyjnego po wystąpieniu pułapki"
+      "A": "qué quiere",
+      "B": "tanto gusto",
+      "C": "dígame",
+      "D": ""
     },
-    "poprawna_odp": "C",
-    "zrodlo": "[71], [93]"
+    "poprawna_odp": "C"
   },
   {
     "id": 116,
-    "pytanie": "Komponent zarządzający pamięcią w podsystemie I/O odpowiada za:",
+    "pytanie": "-¿Cuál es tu ......? -mgarcia3@hotmail.com",
     "opcje": {
-      "A": "Fizyczne rozmieszczenie głowic dysku twardego nad talerzem",
-      "B": "Tworzenie kopii zapasowych jądra w systemie rozproszonym",
-      "C": "Uwierzytelnianie użytkowników przy logowaniu do systemu",
-      "D": "Buforowanie, buforowanie (caching) i spooling"
+      "A": "correo electrónico",
+      "B": "página web",
+      "C": "foro de discusión",
+      "D": ""
     },
-    "poprawna_odp": "D",
-    "zrodlo": "[94], [95]"
+    "poprawna_odp": "A"
   },
   {
     "id": 117,
-    "pytanie": "Główną korzyścią z modułów jądra (LKM) jest to, że administrator może:",
+    "pytanie": "«No estamos en casa. Puede usted dejar un ...... después de oír la señal».",
     "opcje": {
-      "A": "Ładować sterowniki dynamicznie bez restartu systemu",
-      "B": "Uruchamiać aplikacje Windows bezpośrednio na jądrze Linux",
-      "C": "Omijać warstwę 0 (sprzętową) w celu przyspieszenia obliczeń",
-      "D": "Modyfikować kod źródłowy jądra bez użycia kompilatora make"
+      "A": "llamada",
+      "B": "mensaje",
+      "C": "móvil",
+      "D": ""
     },
-    "poprawna_odp": "A",
-    "zrodlo": "[40], [96], [97]"
+    "poprawna_odp": "B"
   },
   {
     "id": 118,
-    "pytanie": "Funkcja 'multiboot' we współczesnych bootloaderach pozwala na:",
+    "pytanie": "-Ya tengo barba. -¿Y por qué no ......?",
     "opcje": {
-      "A": "Uruchomienie wielu systemów operacyjnych naraz w RAM",
-      "B": "Wybór systemu (np. Linux, Windows) przy starcie",
-      "C": "Automatyczną naprawę błędów w sektorze rozruchowym MBR",
-      "D": "Instalację systemu operacyjnego przez sieć lokalną LAN"
+      "A": "te lavas",
+      "B": "te secas",
+      "C": "te afeitas",
+      "D": ""
     },
-    "poprawna_odp": "B",
-    "zrodlo": "[42]"
+    "poprawna_odp": "C"
   },
   {
     "id": 119,
-    "pytanie": "Architektura UMA (Uniform Memory Access) oznacza, że:",
+    "pytanie": "-¿A qué te dedicas? -Soy ...... Enseño matemáticas.",
     "opcje": {
-      "A": "Każdy procesor ma inny czas dostępu do lokalnej pamięci RAM",
-      "B": "Dostęp do dowolnej pamięci RAM trwa tyle samo dla każdego CPU",
-      "C": "Pamięć główna jest współdzielona wyłącznie przez urządzenia I/O",
-      "D": "Wszystkie procesory korzystają wyłącznie z pamięci trwałej SSD"
+      "A": "profesora",
+      "B": "bombera",
+      "C": "taxista",
+      "D": ""
     },
-    "poprawna_odp": "B",
-    "zrodlo": "[98]"
+    "poprawna_odp": "A"
   },
   {
     "id": 120,
-    "pytanie": "Zgodnie z Twoimi notatkami, program to 'jednostka pasywna', co oznacza:",
+    "pytanie": "Cuatro y diecinueve son ......",
     "opcje": {
-      "A": "Kod wykonujący operacje i konsumujący zasoby RAM",
-      "B": "Proces, który został tymczasowo wstrzymany przez użytkownika",
-      "C": "Bibliotekę standardową C załadowaną do trybu jądra",
-      "D": "Kod przechowywany na dysku (nieuruchomiony)"
+      "A": "veintiuno",
+      "B": "veinte",
+      "C": "veintitrés",
+      "D": ""
     },
-    "poprawna_odp": "D",
-    "zrodlo": "[6]"
+    "poprawna_odp": "C"
+  },
+  {
+    "id": 121,
+    "pytanie": "-¡Huy! ¡Qué ......! -Es que es una tormenta eléctrica.",
+    "opcje": {
+      "A": "relámpago",
+      "B": "arco iris",
+      "C": "sol",
+      "D": ""
+    },
+    "poprawna_odp": "A"
+  },
+  {
+    "id": 122,
+    "pytanie": "-Ahora es verano en Argentina. -Porque Argentina está en el ...... Sur.",
+    "opcje": {
+      "A": "polo",
+      "B": "Hemisfério",
+      "C": "Ecuador",
+      "D": ""
+    },
+    "poprawna_odp": "B"
+  },
+  {
+    "id": 123,
+    "pytanie": "-¿Tocas algún instrumento? -Sí. Toco el ...... -Como Chopin. -Ya quisiera yo.",
+    "opcje": {
+      "A": "piano",
+      "B": "violín",
+      "C": "guitarra",
+      "D": ""
+    },
+    "poprawna_odp": "A"
+  },
+  {
+    "id": 124,
+    "pytanie": "-Mi padre ya ha cumplido 65 años y ya no trabaja. -¡Ah! Está ......",
+    "opcje": {
+      "A": "de vacaciones",
+      "B": "en paro",
+      "C": "jubilado",
+      "D": ""
+    },
+    "poprawna_odp": "C"
+  },
+  {
+    "id": 125,
+    "pytanie": "-Fuimos a un ...... -¿De música clásica?",
+    "opcje": {
+      "A": "concierto",
+      "B": "museo",
+      "C": "cine",
+      "D": ""
+    },
+    "poprawna_odp": "A"
+  },
+  {
+    "id": 126,
+    "pytanie": "-Tiene un piso en Barcelona con una ...... enorme. -¿Y se ve desde ahí el puerto?",
+    "opcje": {
+      "A": "trastero",
+      "B": "calefacción",
+      "C": "terraza",
+      "D": ""
+    },
+    "poprawna_odp": "C"
+  },
+  {
+    "id": 127,
+    "pytanie": "-¿Dónde está Magali? -Ha ido al ...... a comprar sellos.",
+    "opcje": {
+      "A": "colegio",
+      "B": "estanco",
+      "C": "banco",
+      "D": ""
+    },
+    "poprawna_odp": "B"
+  },
+  {
+    "id": 128,
+    "pytanie": "-¿Qué vas a llevar a la playa? -Solo el ...... para tomar el sol.",
+    "opcje": {
+      "A": "calzoncillo",
+      "B": "biquini",
+      "C": "traje",
+      "D": ""
+    },
+    "poprawna_odp": "B"
+  },
+  {
+    "id": 129,
+    "pytanie": "-¿Qué te gustó más de Tenerife? -El Teide, un ...... de 3.718 metros.",
+    "opcje": {
+      "A": "volcán",
+      "B": "río",
+      "C": "océano",
+      "D": ""
+    },
+    "poprawna_odp": "A"
+  },
+  {
+    "id": 130,
+    "pytanie": "-No me gusta calentar el pollo en el microondas. -Pues hazlo en el ......",
+    "opcje": {
+      "A": "frigorífico",
+      "B": "horno",
+      "C": "lavavajillas",
+      "D": ""
+    },
+    "poprawna_odp": "B"
+  },
+  {
+    "id": 131,
+    "pytanie": "Estar en forma es ......",
+    "opcje": {
+      "A": "no engordar",
+      "B": "liberar estrés",
+      "C": "estar en buena forma física",
+      "D": ""
+    },
+    "poprawna_odp": "C"
+  },
+  {
+    "id": 132,
+    "pytanie": "Hablar por los codos significa ......",
+    "opcje": {
+      "A": "hablar sin parar",
+      "B": "hablar moviendo los brazos",
+      "C": "tener los brazos largos",
+      "D": ""
+    },
+    "poprawna_odp": "A"
+  },
+  {
+    "id": 133,
+    "pytanie": "Una persona traviesa es una persona ......",
+    "opcje": {
+      "A": "habladora y sociable",
+      "B": "paciente y tranquila",
+      "C": "bromista e inquieta",
+      "D": ""
+    },
+    "poprawna_odp": "C"
+  },
+  {
+    "id": 134,
+    "pytanie": "Me encuentro ...... y creo que tengo fiebre.",
+    "opcje": {
+      "A": "fatal",
+      "B": "de buen humor",
+      "C": "contenta",
+      "D": ""
+    },
+    "poprawna_odp": "A"
+  },
+  {
+    "id": 135,
+    "pytanie": "-Estoy aburrido. -Pues ......",
+    "opcje": {
+      "A": "vamos al cine",
+      "B": "vete al médico",
+      "C": "ten paciencia",
+      "D": ""
+    },
+    "poprawna_odp": "A"
+  },
+  {
+    "id": 136,
+    "pytanie": "Sonia vive con Francisco pero no están casados, por lo tanto ......",
+    "opcje": {
+      "A": "están divorciados",
+      "B": "es viuda",
+      "C": "son pareja de hecho",
+      "D": ""
+    },
+    "poprawna_odp": "C"
+  },
+  {
+    "id": 137,
+    "pytanie": "Hay que enviar las ...... para la boda.",
+    "opcje": {
+      "A": "celebraciones",
+      "B": "brindis",
+      "C": "invitaciones",
+      "D": ""
+    },
+    "poprawna_odp": "C"
+  },
+  {
+    "id": 138,
+    "pytanie": "Un brindis consiste en ......",
+    "opcje": {
+      "A": "chocar las copas para celebrar algo",
+      "B": "una celebración religiosa",
+      "C": "un obsequio",
+      "D": ""
+    },
+    "poprawna_odp": "A"
+  },
+  {
+    "id": 139,
+    "pytanie": "Mi vecina se ha ...... y le ha quedado muy poca pensión.",
+    "opcje": {
+      "A": "contratado",
+      "B": "jubilado",
+      "C": "renovado el contrato",
+      "D": ""
+    },
+    "poprawna_odp": "B"
+  },
+  {
+    "id": 140,
+    "pytanie": "Una persona que hace el trabajo de otra de forma temporal es un ......",
+    "opcje": {
+      "A": "oficio",
+      "B": "empleado",
+      "C": "sustituto",
+      "D": ""
+    },
+    "poprawna_odp": "C"
+  },
+  {
+    "id": 141,
+    "pytanie": "Lupe se encarga de ...... la compra esta semana.",
+    "opcje": {
+      "A": "preparar",
+      "B": "hacer",
+      "C": "limpiar",
+      "D": ""
+    },
+    "poprawna_odp": "B"
+  },
+  {
+    "id": 142,
+    "pytanie": "Los helados se deben guardar en ......",
+    "opcje": {
+      "A": "la lavadora",
+      "B": "la nevera",
+      "C": "el congelador",
+      "D": ""
+    },
+    "poprawna_odp": "C"
+  },
+  {
+    "id": 143,
+    "pytanie": "En la dieta mediterránea predominan ......",
+    "opcje": {
+      "A": "los productos vegetales",
+      "B": "las grasas",
+      "C": "las conservas",
+      "D": ""
+    },
+    "poprawna_odp": "A"
+  },
+  {
+    "id": 144,
+    "pytanie": "¿En qué sección del supermercado encontraremos los garbanzos?",
+    "opcje": {
+      "A": "en la de lácteos",
+      "B": "en la de legumbres",
+      "C": "en la de embutidos",
+      "D": ""
+    },
+    "poprawna_odp": "B"
+  },
+  {
+    "id": 145,
+    "pytanie": "Hay que picar ...... de ajo przed rehogar la verdura.",
+    "opcje": {
+      "A": "un diente",
+      "B": "una docena",
+      "C": "un gramo",
+      "D": ""
+    },
+    "poprawna_odp": "A"
+  },
+  {
+    "id": 146,
+    "pytanie": "Si tienes resaca significa que ......",
+    "opcje": {
+      "A": "te ha sentado mal la comida",
+      "B": "has bebido mucho alcohol",
+      "C": "no digieres bien la comida",
+      "D": ""
+    },
+    "poprawna_odp": "B"
+  },
+  {
+    "id": 147,
+    "pytanie": "Rebeca quiere hacer un ...... con algún estudiante americano.",
+    "opcje": {
+      "A": "matrícula",
+      "B": "examen",
+      "C": "intercambio",
+      "D": ""
+    },
+    "poprawna_odp": "C"
+  },
+  {
+    "id": 148,
+    "pytanie": "Mira, Pedro, has ...... el examen de Matemáticas con un 4.",
+    "opcje": {
+      "A": "aprobado",
+      "B": "suspendido",
+      "C": "corregido",
+      "D": ""
+    },
+    "poprawna_odp": "B"
+  },
+  {
+    "id": 149,
+    "pytanie": "El más alto grado académico es el ......",
+    "opcje": {
+      "A": "grado",
+      "B": "doctorado",
+      "C": "máster",
+      "D": ""
+    },
+    "poprawna_odp": "B"
+  },
+  {
+    "id": 150,
+    "pytanie": "El violín es un instrumento de ......",
+    "opcje": {
+      "A": "cuerda",
+      "B": "percusión",
+      "C": "viento",
+      "D": ""
+    },
+    "poprawna_odp": "A"
+  },
+  {
+    "id": 151,
+    "pytanie": "Si se quiere decir a alguien que se vaya a otro sitio a molestar, se dice ......",
+    "opcje": {
+      "A": "te voy a cantar las cuarenta",
+      "B": "me suena a música celestial",
+      "C": "vete con la música a otra parte",
+      "D": ""
+    },
+    "poprawna_odp": "C"
+  },
+  {
+    "id": 152,
+    "pytanie": "Antonio Gaudí fue un ...... excepcional.",
+    "opcje": {
+      "A": "escultor",
+      "B": "pintor",
+      "C": "arquitecto",
+      "D": ""
+    },
+    "poprawna_odp": "C"
+  },
+  {
+    "id": 153,
+    "pytanie": "Los musulmanes rezan en la ......, los judíos en la ...... y los cristianos en la ......",
+    "opcje": {
+      "A": "mezquita, iglesia, sinagoga",
+      "B": "mezquita, sinagoga, iglesia",
+      "C": "iglesia, mezquita, sinagoga",
+      "D": ""
+    },
+    "poprawna_odp": "B"
+  },
+  {
+    "id": 154,
+    "pytanie": "Cien Años de Soledad es ...... de Gabriel García Márquez.",
+    "opcje": {
+      "A": "una novela",
+      "B": "un cómic",
+      "C": "un poema",
+      "D": ""
+    },
+    "poprawna_odp": "A"
+  },
+  {
+    "id": 155,
+    "pytanie": "-Me gusta la ......, ¡los versos suenan tan bien...! -Yo prefiero los ......, ¡me encanta dibujar!",
+    "opcje": {
+      "A": "novela policíaca / cómic",
+      "B": "poesía / cómics",
+      "C": "poesía / novela científica",
+      "D": ""
+    },
+    "poprawna_odp": "B"
+  },
+  {
+    "id": 156,
+    "pytanie": "-¿Quieres que vayamos al cine? -Vale, ¿a qué ...... vamos?",
+    "opcje": {
+      "A": "entrada",
+      "B": "cartelera",
+      "C": "sesión",
+      "D": ""
+    },
+    "poprawna_odp": "C"
+  },
+  {
+    "id": 157,
+    "pytanie": "-Yo ...... sellos, ¿tú qué afición tienes? -A mí me gustan los ......",
+    "opcje": {
+      "A": "colecciono / pasatiempos",
+      "B": "hago / bricolaje",
+      "C": "me divierto / informativos",
+      "D": ""
+    },
+    "poprawna_odp": "A"
+  },
+  {
+    "id": 158,
+    "pytanie": "-Ayer vi una ...... muy interesante w la TV. -Yo empecé a verla pero cambié de ......",
+    "opcje": {
+      "A": "película / informativo",
+      "B": "cadena / serie",
+      "C": "película / canal",
+      "D": ""
+    },
+    "poprawna_odp": "C"
+  },
+  {
+    "id": 159,
+    "pytanie": "-¿Qué es un ......? -Un ...... de ciudad que va por vías.",
+    "opcje": {
+      "A": "tranvía / medio de transporte",
+      "B": "tren / medio de transporte",
+      "C": "parapente / medio de transporte",
+      "D": ""
+    },
+    "poprawna_odp": "A"
+  },
+  {
+    "id": 160,
+    "pytanie": "¿Qué es un alojamiento similar a un hotel pero de categoría inferior?",
+    "opcje": {
+      "A": "un albergue",
+      "B": "un apartamento",
+      "C": "un hostal",
+      "D": ""
+    },
+    "poprawna_odp": "C"
+  },
+  {
+    "id": 161,
+    "pytanie": "-¿Por qué frenas? -Porque tenemos una ......",
+    "opcje": {
+      "A": "gasolinera",
+      "B": "área de servicio",
+      "C": "rueda pinchada",
+      "D": ""
+    },
+    "poprawna_odp": "C"
+  },
+  {
+    "id": 162,
+    "pytanie": "-¿Tienes seguro a todo riesgo? -No, es muy caro, solo tengo ......",
+    "opcje": {
+      "A": "seguro del hogar",
+      "B": "seguro obligatorio",
+      "C": "mapa de carreteras",
+      "D": ""
+    },
+    "poprawna_odp": "B"
+  },
+  {
+    "id": 163,
+    "pytanie": "El ...... en el coche y el ...... en la moto te pueden salvar la vida en caso de accidente.",
+    "opcje": {
+      "A": "motor / volante",
+      "B": "atasco / stop",
+      "C": "cinturón / casco",
+      "D": ""
+    },
+    "poprawna_odp": "C"
+  },
+  {
+    "id": 164,
+    "pytanie": "-Me gustaría tener flores en mi jardín. -Pues primero hay que ...... las semillas y luego ......",
+    "opcje": {
+      "A": "sembrar / regarlas",
+      "B": "cortar / regarlas / cultivar",
+      "C": "trasplantar / plantar / regarlas",
+      "D": ""
+    },
+    "poprawna_odp": "A"
+  },
+  {
+    "id": 165,
+    "pytanie": "-Los animales más peligrosos son los osos y los delfines. -No, los ...... no son peligrosos.",
+    "opcje": {
+      "A": "delfines",
+      "B": "tigres",
+      "C": "cocodrilos",
+      "D": ""
+    },
+    "poprawna_odp": "A"
+  },
+  {
+    "id": 166,
+    "pytanie": "-El ...... salta si hay poca luz, ¿no? -Sí pero tienes que ...... mejor porque la última foto te ha salido borrosa.",
+    "opcje": {
+      "A": "flash / enfocar",
+      "B": "flash / disparar",
+      "C": "trípode / sacar",
+      "D": ""
+    },
+    "poprawna_odp": "A"
+  },
+  {
+    "id": 167,
+    "pytanie": "-¿Practicas algún ......? -Sí. Me gusta mucho ...... sobre hielo.",
+    "opcje": {
+      "A": "deporte / remar",
+      "B": "deporte / patinar",
+      "C": "deporte / hacer ala delta",
+      "D": ""
+    },
+    "poprawna_odp": "B"
+  },
+  {
+    "id": 168,
+    "pytanie": "En el fútbol lo más importante es marcar ...... al ...... contrario.",
+    "opcje": {
+      "A": "goles / equipo",
+      "B": "balón / jugador",
+      "C": "patada / árbitro",
+      "D": ""
+    },
+    "poprawna_odp": "A"
+  },
+  {
+    "id": 169,
+    "pytanie": "-¿Me va a hacer ...... si me llevo dos televisores? -Le haré descuento solo si me paga ......",
+    "opcje": {
+      "A": "descuento / a plazos",
+      "B": "descuento / con tarjeta",
+      "C": "descuento / al contado",
+      "D": ""
+    },
+    "poprawna_odp": "C"
+  },
+  {
+    "id": 170,
+    "pytanie": "-¿Te has comprado un vestido ...... de flores? No te ...... con el bolso verde.",
+    "opcje": {
+      "A": "estampado / queda bien",
+      "B": "de rayas / pones",
+      "C": "de seda / usa",
+      "D": ""
+    },
+    "poprawna_odp": "A"
+  },
+  {
+    "id": 171,
+    "pytanie": "El ...... es el propietario del piso y no quiere venderlo. ¡Yo que iba a pedir una ...... para comprarlo!",
+    "opcje": {
+      "A": "portero / comunidad",
+      "B": "alquiler / propiedad",
+      "C": "casero / hipoteca",
+      "D": ""
+    },
+    "poprawna_odp": "C"
+  },
+  {
+    "id": 172,
+    "pytanie": "-Me duele mucho. ¿No puede darme un ......? -Sí, pero tiene la ...... muy alta y, además, un poco de ......",
+    "opcje": {
+      "A": "antibiótico / orina / herida",
+      "B": "calmante / tensión / fiebre",
+      "C": "análisis / pastilla / recuperación",
+      "D": ""
+    },
+    "poprawna_odp": "B"
+  },
+  {
+    "id": 173,
+    "pytanie": "-¡Mi madre se ha caído y se ha ...... un brazo! -¿La han llevado al ......?",
+    "opcje": {
+      "A": "roto / traumatólogo",
+      "B": "torcido / dermatólogo",
+      "C": "curado / ginecólogo",
+      "D": ""
+    },
+    "poprawna_odp": "A"
+  },
+  {
+    "id": 174,
+    "pytanie": "Una ...... es una cinta autoadhesiva para proteger una herida pequeña.",
+    "opcje": {
+      "A": "receta",
+      "B": "pomada",
+      "C": "tirita",
+      "D": ""
+    },
+    "poprawna_odp": "C"
+  },
+  {
+    "id": 175,
+    "pytanie": "-¿Quiere enviar la carta ...... o por correo ......?",
+    "opcje": {
+      "A": "urgente / ordinario",
+      "B": "certificada / ordinario",
+      "C": "ordinaria / certificado",
+      "D": ""
+    },
+    "poprawna_odp": "A"
+  },
+  {
+    "id": 176,
+    "pytanie": "-La quiero ......, y con ...... Es más seguro que le llegue al destinatario.",
+    "opcje": {
+      "A": "certificada / destinatario",
+      "B": "certificada / acuse de recibo",
+      "C": "urgente / giro postal",
+      "D": ""
+    },
+    "poprawna_odp": "B"
+  },
+  {
+    "id": 177,
+    "pytanie": "-Pilar se ha ...... a Internet. -Es muy útil. Puedes ...... fotos y todo tipo de información interesante.",
+    "opcje": {
+      "A": "conectado / descargar",
+      "B": "copiado / entrar",
+      "C": "descargado / abrir",
+      "D": ""
+    },
+    "poprawna_odp": "A"
+  },
+  {
+    "id": 178,
+    "pytanie": "-No tengo ...... en el móvil. ¿Tienes tú saldo en el tuyo? -Lo siento, yo no tengo ......",
+    "opcje": {
+      "A": "cobertura / batería",
+      "B": "mensaje / buzón de voz",
+      "C": "batería / celular",
+      "D": ""
+    },
+    "poprawna_odp": "A"
+  },
+  {
+    "id": 179,
+    "pytanie": "El ...... tuvo lugar en el banco. Los ...... se llevaron medio millón de euros.",
+    "opcje": {
+      "A": "robo / atracadores",
+      "B": "golpe / vigilantes",
+      "C": "asesinato / policías",
+      "D": ""
+    },
+    "poprawna_odp": "A"
+  },
+  {
+    "id": 180,
+    "pytanie": "-¿Por qué hay agujeros en la capa de ozono? -Por la ...... del aire y la ...... de gases.",
+    "opcje": {
+      "A": "lluvia ácida / basura",
+      "B": "energía solar / contaminación",
+      "C": "contaminación / emisión",
+      "D": ""
+    },
+    "poprawna_odp": "C"
+  },
+  {
+    "id": 181,
+    "pytanie": "-A mí me dan mucho miedo los ...... y los ...... -Es lo mismo pero en tierra o en agua.",
+    "opcje": {
+      "A": "huracanes / desastres naturales",
+      "B": "terremotos / maremotos",
+      "C": "volcanes / fuegos",
+      "D": ""
+    },
+    "poprawna_odp": "B"
+  },
+  {
+    "id": 182,
+    "pytanie": "-Pues a mí me parecen peor la ...... y los ...... Dejan todo seco y agotado.",
+    "opcje": {
+      "A": "contaminación / volcanes",
+      "B": "sequía / incendios forestales",
+      "C": "inundación / erupción volcánica",
+      "D": ""
+    },
+    "poprawna_odp": "B"
+  },
+  {
+    "id": 183,
+    "pytanie": "-¿Por qué los helados se miden en ......? -No lo sé, será porque si se derrite es un líquido. ¿Y por que un yogur se mide en ......?",
+    "opcje": {
+      "A": "litros / gramos",
+      "B": "metros / kilos",
+      "C": "centímetros / kilómetros",
+      "D": ""
+    },
+    "poprawna_odp": "A"
+  },
+  {
+    "id": 184,
+    "pytanie": "-Las monedas son de forma ...... igual que las ruedas. -Y los cuadernos y las pizarras son de forma ......",
+    "opcje": {
+      "A": "redonda / triangular",
+      "B": "cuadrada / rectangular",
+      "C": "redonda / rectangular",
+      "D": ""
+    },
+    "poprawna_odp": "C"
+  },
+  {
+    "id": 185,
+    "pytanie": "Me encanta tocar la ......",
+    "opcje": {
+      "A": "gitara",
+      "B": "gitarra",
+      "C": "guitara",
+      "D": "guitarra"
+    },
+    "poprawna_odp": "D"
+  },
+  {
+    "id": 186,
+    "pytanie": "Domingo, 23 de octubre.",
+    "opcje": {
+      "A": "Estoy a",
+      "B": "Somos a",
+      "C": "Estamos a",
+      "D": "Estamos"
+    },
+    "poprawna_odp": "D"
+  },
+  {
+    "id": 187,
+    "pytanie": "Por la tarde me gusta ponerme ...... y ver la tele acostada en ......",
+    "opcje": {
+      "A": "el pijama / el sofá",
+      "B": "la pijama / la sofá",
+      "C": "el pijama / la sofá",
+      "D": "la pijama / el sofá"
+    },
+    "poprawna_odp": "A"
+  },
+  {
+    "id": 188,
+    "pytanie": "Mis dos cosas favoritas son: ...... y ......",
+    "opcje": {
+      "A": "el noche / el cine",
+      "B": "la noche / la cine",
+      "C": "el noche / la cine",
+      "D": "la noche / el cine"
+    },
+    "poprawna_odp": "D"
+  },
+  {
+    "id": 189,
+    "pytanie": "Necesito ......",
+    "opcje": {
+      "A": "una gafa nueva",
+      "B": "unas gafas nuevos",
+      "C": "unos gafas nuevos",
+      "D": "unas gafas nuevas"
+    },
+    "poprawna_odp": "D"
+  },
+  {
+    "id": 190,
+    "pytanie": "Todos los años viajan a España muchos turistas ......",
+    "opcje": {
+      "A": "belgicos e ingleses",
+      "B": "belgos e inglesos",
+      "C": "belgas e ingleses",
+      "D": "belgas e inglesos"
+    },
+    "poprawna_odp": "C"
+  },
+  {
+    "id": 191,
+    "pytanie": "Las organizaciones ecologistas tienen ......",
+    "opcje": {
+      "A": "líderes valientes",
+      "B": "lideros valientos",
+      "C": "una líder valienta",
+      "D": "un líder valiento"
+    },
+    "poprawna_odp": "A"
+  },
+  {
+    "id": 192,
+    "pytanie": "Los vecinos de María ...... emigrantes.",
+    "opcje": {
+      "A": "es",
+      "B": "está",
+      "C": "son",
+      "D": "están"
+    },
+    "poprawna_odp": "C"
+  },
+  {
+    "id": 193,
+    "pytanie": "Los suegros de Javier ...... siempre en su casa",
+    "opcje": {
+      "A": "es",
+      "B": "está",
+      "C": "son",
+      "D": "están"
+    },
+    "poprawna_odp": "D"
+  },
+  {
+    "id": 194,
+    "pytanie": "Tengo el móvil ...... bolso.",
+    "opcje": {
+      "A": "dentro del",
+      "B": "dentro el",
+      "C": "dentro",
+      "D": "en del"
+    },
+    "poprawna_odp": "A"
+  },
+  {
+    "id": 195,
+    "pytanie": "El perro está ...... la pared del hospital.",
+    "opcje": {
+      "A": "junto a",
+      "B": "junto de",
+      "C": "al lado a",
+      "D": "al lado"
+    },
+    "poprawna_odp": "A"
+  },
+  {
+    "id": 196,
+    "pytanie": "En Varsovia ...... mucho tráfico.",
+    "opcje": {
+      "A": "hay",
+      "B": "está",
+      "C": "están",
+      "D": "tiene"
+    },
+    "poprawna_odp": "A"
+  },
+  {
+    "id": 197,
+    "pytanie": "El lápiz ...... junto al cuaderno.",
+    "opcje": {
+      "A": "hay",
+      "B": "está",
+      "C": "están",
+      "D": "tiene"
+    },
+    "poprawna_odp": "B"
+  },
+  {
+    "id": 198,
+    "pytanie": "-(Por teléfono) Buenos días, ¿puedo hablar con ...... señora Tejas? -Sí, claro. Ahora mismo le paso con ella.",
+    "opcje": {
+      "A": "la",
+      "B": "una",
+      "C": "Ø",
+      "D": ""
+    },
+    "poprawna_odp": "A"
+  },
+  {
+    "id": 199,
+    "pytanie": "...... Rey de España se llama Felipe VI.",
+    "opcje": {
+      "A": "el",
+      "B": "un",
+      "C": "Ø",
+      "D": ""
+    },
+    "poprawna_odp": "A"
+  },
+  {
+    "id": 200,
+    "pytanie": "En la pared del comedor hay ...... foto de la boda de mis padres.",
+    "opcje": {
+      "A": "una",
+      "B": "un",
+      "C": "Ø",
+      "D": "la"
+    },
+    "poprawna_odp": "A"
+  },
+  {
+    "id": 201,
+    "pytanie": "En el cajón del armario tengo ...... arma de mi abuelo.",
+    "opcje": {
+      "A": "una",
+      "B": "un",
+      "C": "Ø",
+      "D": ""
+    },
+    "poprawna_odp": "B"
+  },
+  {
+    "id": 202,
+    "pytanie": "En verano muchos estudiantes trabajan como ......",
+    "opcje": {
+      "A": "el",
+      "B": "Ø",
+      "C": "unos",
+      "D": "los"
+    },
+    "poprawna_odp": "B"
+  },
+  {
+    "id": 203,
+    "pytanie": "-Buenos días, ...... señor Pérez, ¿cómo está? -Muy bien, gracias.",
+    "opcje": {
+      "A": "el",
+      "B": "Ø",
+      "C": "un",
+      "D": ""
+    },
+    "poprawna_odp": "B"
+  },
+  {
+    "id": 204,
+    "pytanie": "En mi pueblo viven ...... personas.",
+    "opcje": {
+      "A": "cincocientos",
+      "B": "cincocientas",
+      "C": "quinientos",
+      "D": "quinientas"
+    },
+    "poprawna_odp": "D"
+  },
+  {
+    "id": 205,
+    "pytanie": "El hombre llega a la Luna en ......",
+    "opcje": {
+      "A": "mil novecientos sesenta y nueve",
+      "B": "mil nuevecientos sesenta y nueve",
+      "C": "un mil novecientos sesenta y nueve",
+      "D": "un mil nuevecientos sesenta y nueve"
+    },
+    "poprawna_odp": "A"
+  },
+  {
+    "id": 206,
+    "pytanie": "El sábado es el ...... día de la semana.",
+    "opcje": {
+      "A": "tercero",
+      "B": "tercera",
+      "C": "tercer",
+      "D": "tres"
+    },
+    "poprawna_odp": "C"
+  },
+  {
+    "id": 207,
+    "pytanie": "El sábado es el ...... día de la semana.",
+    "opcje": {
+      "A": "séptimo",
+      "B": "seis",
+      "C": "sexta",
+      "D": "sexto"
+    },
+    "poprawna_odp": "D"
+  },
+  {
+    "id": 208,
+    "pytanie": "-¿Esta colección de ceniceros es de tu abuelo? -Sí, es ......",
+    "opcje": {
+      "A": "suya",
+      "B": "suyo",
+      "C": "su",
+      "D": "sus"
+    },
+    "poprawna_odp": "A"
+  },
+  {
+    "id": 209,
+    "pytanie": "Un familiar ...... visita Estados Unidos el próximo mes.",
+    "opcje": {
+      "A": "mi",
+      "B": "mía",
+      "C": "mí",
+      "D": "mío"
+    },
+    "poprawna_odp": "D"
+  },
+  {
+    "id": 210,
+    "pytanie": "¿Exactamente en qué calle ......?",
+    "opcje": {
+      "A": "vivéis",
+      "B": "vivis",
+      "C": "vivís",
+      "D": "vevis"
+    },
+    "poprawna_odp": "C"
+  },
+  {
+    "id": 211,
+    "pytanie": "Las clases de la escuela ...... a las ocho de la mañana.",
+    "opcje": {
+      "A": "empiezan",
+      "B": "empezan",
+      "C": "empuezan",
+      "D": "empesan"
+    },
+    "poprawna_odp": "A"
+  },
+  {
+    "id": 212,
+    "pytanie": "En esta discoteca la música ...... muy alta.",
+    "opcje": {
+      "A": "sona",
+      "B": "siena",
+      "C": "suena",
+      "D": "sueña"
+    },
+    "poprawna_odp": "C"
+  },
+  {
+    "id": 213,
+    "pytanie": "...... las indicaciones de la policía cuando hay un accidente de tráfico.",
+    "opcje": {
+      "A": "Siguimos",
+      "B": "Siguemos",
+      "C": "Seguemos",
+      "D": "Seguimos"
+    },
+    "poprawna_odp": "D"
+  },
+  {
+    "id": 214,
+    "pytanie": "Siempre ...... un café en el bar de la facultad.",
+    "opcje": {
+      "A": "pedo",
+      "B": "pido",
+      "C": "piedo",
+      "D": "pidio"
+    },
+    "poprawna_odp": "B"
+  },
+  {
+    "id": 215,
+    "pytanie": "¿Por qué nunca ...... nada?",
+    "opcje": {
+      "A": "decéis",
+      "B": "dicis",
+      "C": "dicéis",
+      "D": "decís"
+    },
+    "poprawna_odp": "D"
+  },
+  {
+    "id": 216,
+    "pytanie": "Por la tarde ...... de paseo con mis tres perros.",
+    "opcje": {
+      "A": "salgo",
+      "B": "salo",
+      "C": "salco",
+      "D": "sé"
+    },
+    "poprawna_odp": "A"
+  },
+  {
+    "id": 217,
+    "pytanie": "Me ...... mucho las pizzas sin piña.",
+    "opcje": {
+      "A": "gusta",
+      "B": "gustan",
+      "C": "parece",
+      "D": "parecen"
+    },
+    "poprawna_odp": "B"
+  },
+  {
+    "id": 218,
+    "pytanie": "A mis vecinos les encanta el heavy metal y a mí ......",
+    "opcje": {
+      "A": "no",
+      "B": "tampoco",
+      "C": "también no",
+      "D": "sí"
+    },
+    "poprawna_odp": "A"
+  },
+  {
+    "id": 219,
+    "pytanie": "A Sara ...... parecen interesantes las películas de Carlos Saura.",
+    "opcje": {
+      "A": "les",
+      "B": "le",
+      "C": "se",
+      "D": "Ø"
+    },
+    "poprawna_odp": "B"
+  },
+  {
+    "id": 220,
+    "pytanie": "...... veo un partido de fútbol en el estadio.",
+    "opcje": {
+      "A": "Dos veces al mes",
+      "B": "Dos veces en el mes",
+      "C": "Dos veces en un mes",
+      "D": "Dos veces por el mes"
+    },
+    "poprawna_odp": "A"
+  },
+  {
+    "id": 221,
+    "pytanie": "...... tomo el autobús para ir a la universidad.",
+    "opcje": {
+      "A": "Todos días",
+      "B": "Todos los días",
+      "C": "Cada días",
+      "D": "Cada los días"
+    },
+    "poprawna_odp": "B"
+  },
+  {
+    "id": 222,
+    "pytanie": "...... cocina como tú.",
+    "opcje": {
+      "A": "Alguien",
+      "B": "Nadie no",
+      "C": "Nadie",
+      "D": "Alguien no"
+    },
+    "poprawna_odp": "C"
+  },
+  {
+    "id": 223,
+    "pytanie": "...... estudio los domingos por la mañana.",
+    "opcje": {
+      "A": "Nunca no / Ø",
+      "B": "Nunca / no",
+      "C": "No nunca / Ø",
+      "D": "No / nunca"
+    },
+    "poprawna_odp": "B"
+  },
+  {
+    "id": 224,
+    "pytanie": "A mucha gente le ...... aburridos los libros de Cervantes.",
+    "opcje": {
+      "A": "interesa",
+      "B": "interesan",
+      "C": "parece",
+      "D": "parecen"
+    },
+    "poprawna_odp": "D"
+  },
+  {
+    "id": 225,
+    "pytanie": "Mañana ...... el pelo porque lo tengo muy largo.",
+    "opcje": {
+      "A": "a cortarme voy",
+      "B": "voy a cortarme",
+      "C": "voy cortarme",
+      "D": "voy a me cortar"
+    },
+    "poprawna_odp": "B"
+  },
+  {
+    "id": 226,
+    "pytanie": "Este invierno Isabel ...... en los Alpes.",
+    "opcje": {
+      "A": "va a esquiar",
+      "B": "va esquiar",
+      "C": "va esquiando",
+      "D": "a esquiar va"
+    },
+    "poprawna_odp": "A"
+  },
+  {
+    "id": 227,
+    "pytanie": "Teresa está ...... para ir al trabajo.",
+    "opcje": {
+      "A": "vistiendo",
+      "B": "vistiéndose",
+      "C": "se vistiendo",
+      "D": "vistienda"
+    },
+    "poprawna_odp": "B"
+  },
+  {
+    "id": 228,
+    "pytanie": "Jaime está ...... y no puede ponerse al teléfono.",
+    "opcje": {
+      "A": "dormiendo",
+      "B": "dormendo",
+      "C": "durmendo",
+      "D": "durmiendo"
+    },
+    "poprawna_odp": "D"
+  },
+  {
+    "id": 229,
+    "pytanie": "Hay que ...... deporte todas las semanas.",
+    "opcje": {
+      "A": "practicarse",
+      "B": "practicas",
+      "C": "practico",
+      "D": "practicar"
+    },
+    "poprawna_odp": "D"
+  },
+  {
+    "id": 230,
+    "pytanie": "...... que lavarme el pelo.",
+    "opcje": {
+      "A": "Tengo",
+      "B": "Hay",
+      "C": "Me tengo",
+      "D": "Me hay"
+    },
+    "poprawna_odp": "A"
+  },
+  {
+    "id": 231,
+    "pytanie": "¿...... son esas chicas que cantan?",
+    "opcje": {
+      "A": "Quién",
+      "B": "Quiénes",
+      "C": "Dónde",
+      "D": "Cuál"
+    },
+    "poprawna_odp": "B"
+  },
+  {
+    "id": 232,
+    "pytanie": "¿...... de estos coches prefieres?",
+    "opcje": {
+      "A": "Qué",
+      "B": "Cómo",
+      "C": "Cuál",
+      "D": "Por qué"
+    },
+    "poprawna_odp": "C"
+  },
+  {
+    "id": 233,
+    "pytanie": "Este libro está roto. ¿Me da ......?",
+    "opcje": {
+      "A": "eso",
+      "B": "ese",
+      "C": "esto",
+      "D": "este"
+    },
+    "poprawna_odp": "B"
+  },
+  {
+    "id": 234,
+    "pytanie": "-¿Dónde puedo dejar ......? -Déjalo aquí.",
+    "opcje": {
+      "A": "eso",
+      "B": "esto",
+      "C": "esta",
+      "D": "aquel"
+    },
+    "poprawna_odp": "B"
+  },
+  {
+    "id": 235,
+    "pytanie": "No hay libros ......",
+    "opcje": {
+      "A": "aburridíssimos",
+      "B": "aburridismos",
+      "C": "aburridísimos",
+      "D": "aburridisimos"
+    },
+    "poprawna_odp": "C"
+  },
+  {
+    "id": 236,
+    "pytanie": "En casa tengo una mesa que es ......",
+    "opcje": {
+      "A": "antiguísima",
+      "B": "antiquísima",
+      "C": "antigüísima",
+      "D": "antiquisima"
+    },
+    "poprawna_odp": "A"
+  },
+  {
+    "id": 237,
+    "pytanie": "No sé dónde ...... mi cartera. La ...... en algún lugar y no recuerdo dónde.",
+    "opcje": {
+      "A": "es / dejo",
+      "B": "es / he prestado",
+      "C": "está / he dejado",
+      "D": "está / dejé"
+    },
+    "poprawna_odp": "C"
+  },
+  {
+    "id": 238,
+    "pytanie": "¿Alguna vez ...... problemas con tus profesores?",
+    "opcje": {
+      "A": "tuviste",
+      "B": "hubieron",
+      "C": "han habido",
+      "D": "has tenido"
+    },
+    "poprawna_odp": "D"
+  },
+  {
+    "id": 239,
+    "pytanie": "-¿Vienes conmigo al cine? -Sí, ...... he terminado los deberes.",
+    "opcje": {
+      "A": "todavía",
+      "B": "todavía no",
+      "C": "todavía sí",
+      "D": "ya"
+    },
+    "poprawna_odp": "D"
+  },
+  {
+    "id": 240,
+    "pytanie": "-¿Habéis escuchado el último disco de Álvaro Soler? -No, todavía no ...... hemos escuchado.",
+    "opcje": {
+      "A": "los",
+      "B": "lo",
+      "C": "les",
+      "D": "le"
+    },
+    "poprawna_odp": "B"
+  },
+  {
+    "id": 241,
+    "pytanie": "-¿Has comprado a tu padre el libro que te pidió? -Sí, ya ...... he comprado.",
+    "opcje": {
+      "A": "le lo",
+      "B": "se lo",
+      "C": "lo le",
+      "D": "lo se"
+    },
+    "poprawna_odp": "B"
+  },
+  {
+    "id": 242,
+    "pytanie": "Mañana es mi cumpleaños y ...... celebro en casa con amigos.",
+    "opcje": {
+      "A": "lo",
+      "B": "los",
+      "C": "le",
+      "D": "les"
+    },
+    "poprawna_odp": "A"
+  },
+  {
+    "id": 243,
+    "pytanie": "Estas naranjas ...... ha comprado mi padre en el mercado.",
+    "opcje": {
+      "A": "lo",
+      "B": "le",
+      "C": "las",
+      "D": "la"
+    },
+    "poprawna_odp": "C"
+  },
+  {
+    "id": 244,
+    "pytanie": "...... he regalado a Verónica un pintalabios y un lápiz de ojos.",
+    "opcje": {
+      "A": "lo",
+      "B": "le",
+      "C": "los",
+      "D": "les"
+    },
+    "poprawna_odp": "B"
+  },
+  {
+    "id": 245,
+    "pytanie": "Todos los fines de semana visito ...... hijo de mis vecinos. Está enfermo y nunca sale a la calle.",
+    "opcje": {
+      "A": "Ø",
+      "B": "a",
+      "C": "al",
+      "D": "a la"
+    },
+    "poprawna_odp": "C"
+  },
+  {
+    "id": 246,
+    "pytanie": "Tengo ...... muchos amigos, ale ninguno contesta a mis llamadas.",
+    "opcje": {
+      "A": "Ø",
+      "B": "a",
+      "C": "a los",
+      "D": "a las"
+    },
+    "poprawna_odp": "B"
+  },
+  {
+    "id": 247,
+    "pytanie": "La semana pasada buscaste un buen restaurante y no encontraste nada. Ayer yo ...... uno y lo ...... sin problemas.",
+    "opcje": {
+      "A": "buscé / encontré",
+      "B": "busqué / encontré",
+      "C": "buscó / encontró",
+      "D": "buscó / encuentró"
+    },
+    "poprawna_odp": "B"
+  },
+  {
+    "id": 248,
+    "pytanie": "Natalia, antes de casarse, ...... tres años en la universidad.",
+    "opcje": {
+      "A": "estudió",
+      "B": "estudié",
+      "C": "ha estudiado",
+      "D": "estudiaba"
+    },
+    "poprawna_odp": "A"
+  },
+  {
+    "id": 249,
+    "pytanie": "Ayer ...... toda la tarde para llegar a tiempo a la fiesta.",
+    "opcje": {
+      "A": "conducí",
+      "B": "conduje",
+      "C": "condujé",
+      "D": "conducía"
+    },
+    "poprawna_odp": "B"
+  },
+  {
+    "id": 250,
+    "pytanie": "La semana pasada Lidia ...... muy elegantemente para ir a la boda de su hermano.",
+    "opcje": {
+      "A": "se ponió",
+      "B": "se puso",
+      "C": "se vestió",
+      "D": "se vistió"
+    },
+    "poprawna_odp": "C"
+  },
+  {
+    "id": 251,
+    "pytanie": "-¿Dónde está Javier? -No lo sé. No ......",
+    "opcje": {
+      "A": "ha llamado",
+      "B": "llamó",
+      "C": "llamé",
+      "D": "llamaba"
+    },
+    "poprawna_odp": "A"
+  },
+  {
+    "id": 252,
+    "pytanie": "El año pasado no ...... muchos museos de arte, ale este año ya ...... a tres.",
+    "opcje": {
+      "A": "visité / he ido",
+      "B": "visitaba / he ido",
+      "C": "visité / fui",
+      "D": "visitaba / iba"
+    },
+    "poprawna_odp": "A"
+  },
+  {
+    "id": 253,
+    "pytanie": "(en casa) Andrés hoy ...... los libros a la biblioteca.",
+    "opcje": {
+      "A": "ha llevado consigo",
+      "B": "ha traído consigo",
+      "C": "ha llevado",
+      "D": "ha traído"
+    },
+    "poprawna_odp": "D"
+  },
+  {
+    "id": 254,
+    "pytanie": "Siempre ...... a la clase cuando el profesor ya ha empezado a explicar la lección.",
+    "opcje": {
+      "A": "va",
+      "B": "viene",
+      "C": "llega",
+      "D": "lleva"
+    },
+    "poprawna_odp": "C"
+  },
+  {
+    "id": 255,
+    "pytanie": "Compre crema de protección solar y ...... la piel de sus hijos.",
+    "opcje": {
+      "A": "protege",
+      "B": "proteje",
+      "C": "protega",
+      "D": "proteja"
+    },
+    "poprawna_odp": "D"
+  },
+  {
+    "id": 256,
+    "pytanie": "Señores, por favor, ...... antes de salir.",
+    "opcje": {
+      "A": "pagen",
+      "B": "paguen",
+      "C": "pagad",
+      "D": "paga"
+    },
+    "poprawna_odp": "B"
+  },
+  {
+    "id": 257,
+    "pytanie": "-¡...... pronto! -Sí, mamá.",
+    "opcje": {
+      "A": "volve",
+      "B": "vuelve",
+      "C": "volva",
+      "D": "vuelva"
+    },
+    "poprawna_odp": "B"
+  },
+  {
+    "id": 258,
+    "pytanie": "Después de la fiesta, ...... el suelo.",
+    "opcje": {
+      "A": "fregad",
+      "B": "freguad",
+      "C": "friegen",
+      "D": "freguen"
+    },
+    "poprawna_odp": "A"
+  },
+  {
+    "id": 259,
+    "pytanie": "Mi madre siempre me repite los mismos consejos: '...... la verdad, ...... los deberes, ...... a visitar a tu abuela'.",
+    "opcje": {
+      "A": "di / hace / ve",
+      "B": "dice / hace / vaya",
+      "C": "di / haz / ve",
+      "D": "dice / haz / va"
+    },
+    "poprawna_odp": "C"
+  },
+  {
+    "id": 260,
+    "pytanie": "-¿Puedo terminar ya el test? -Claro, ...... ahora o más tarde.",
+    "opcje": {
+      "A": "termínalo",
+      "B": "terminalo",
+      "C": "terminaló",
+      "D": "lo termina"
+    },
+    "poprawna_odp": "A"
+  },
+  {
+    "id": 261,
+    "pytanie": "...... la chaqueta antes de salir a la calle. Hace frío.",
+    "opcje": {
+      "A": "Ponedos",
+      "B": "Ponédos",
+      "C": "Ponéos",
+      "D": "Poneos"
+    },
+    "poprawna_odp": "D"
+  },
+  {
+    "id": 262,
+    "pytanie": "...... todo a tu madre.",
+    "opcje": {
+      "A": "Cuentaselo",
+      "B": "Cuéntaselo",
+      "C": "Cuenteselo",
+      "D": "Cuénteselo"
+    },
+    "poprawna_odp": "B"
+  },
+  {
+    "id": 263,
+    "pytanie": "Mi mejor amigo ...... moreno de joven y ...... el pelo largo tres años.",
+    "opcje": {
+      "A": "era / llevaba",
+      "B": "fue / llevó",
+      "C": "era / llevó",
+      "D": "fue / llevaba"
+    },
+    "poprawna_odp": "A"
+  },
+  {
+    "id": 264,
+    "pytanie": "El Ayuntamiento siempre ...... el edificio más antiguo de la ciudad.",
+    "opcje": {
+      "A": "fue",
+      "B": "era",
+      "C": "ha sido",
+      "D": "ha estado"
+    },
+    "poprawna_odp": "C"
+  },
+  {
+    "id": 265,
+    "pytanie": "El coche que ...... no ...... rueda de recambio.",
+    "opcje": {
+      "A": "comprábamos / tenía",
+      "B": "compramos / tuvo",
+      "C": "comprábamos / tuvo",
+      "D": "compramos / tenía"
+    },
+    "poprawna_odp": "D"
+  },
+  {
+    "id": 266,
+    "pytanie": "El sábado pasado a las once y media todavía ...... en la cama.",
+    "opcje": {
+      "A": "estaba",
+      "B": "estuvo",
+      "C": "era",
+      "D": "ha estado"
+    },
+    "poprawna_odp": "A"
+  },
+  {
+    "id": 267,
+    "pytanie": "Esta mañana los estudiantes ...... al profesor quince minutos y después ......",
+    "opcje": {
+      "A": "esperaron / se fueron",
+      "B": "han esperado / se han ido",
+      "C": "esperaban / se iban",
+      "D": "esperaban / se han ido"
+    },
+    "poprawna_odp": "B"
+  },
+  {
+    "id": 268,
+    "pytanie": "El año pasado ...... todo el verano en Grecia.",
+    "opcje": {
+      "A": "pasé",
+      "B": "pasaba",
+      "C": "he pasado",
+      "D": "estaba"
+    },
+    "poprawna_odp": "A"
+  },
+  {
+    "id": 269,
+    "pytanie": "El sábado ...... toda la noche en un restaurante español nuevo que hay en Cracovia y ...... paella.",
+    "opcje": {
+      "A": "estuve / cené",
+      "B": "he estado / he cenado",
+      "C": "estaba / cenaba",
+      "D": "estaba / cené"
+    },
+    "poprawna_odp": "A"
+  },
+  {
+    "id": 270,
+    "pytanie": "La semana pasada ...... al cine, pero ...... que la película ...... una comedia romántica y no ......",
+    "opcje": {
+      "A": "fui / vi / era / entré",
+      "B": "iba / veía / fue / entraba",
+      "C": "fui / veía / era / entré",
+      "D": "iba / vi / fue / entré"
+    },
+    "poprawna_odp": "A"
+  },
+  {
+    "id": 271,
+    "pytanie": "Los domingos por la tarde siempre ...... a casa de mis padres, después ...... a otra ciudad.",
+    "opcje": {
+      "A": "fui / me mudaba",
+      "B": "iba / me mudé",
+      "C": "fui / me mudé",
+      "D": "iba / me mudaba"
+    },
+    "poprawna_odp": "B"
+  },
+  {
+    "id": 272,
+    "pytanie": "Esta mañana el profesor ...... muy enfadado porque ...... tarde.",
+    "opcje": {
+      "A": "ha estado / hemos llegado",
+      "B": "estaba / llegábamos",
+      "C": "estaba / hemos llegado",
+      "D": "ha estado / llegábamos"
+    },
+    "poprawna_odp": "C"
+  },
+  {
+    "id": 273,
+    "pytanie": "...... tiene muchos problemas con sus vecinos, ha decidido cambiar de piso.",
+    "opcje": {
+      "A": "Porque",
+      "B": "Cómo",
+      "C": "Por qué",
+      "D": "Como"
+    },
+    "poprawna_odp": "D"
+  },
+  {
+    "id": 274,
+    "pytanie": "No he conseguido convencerlo ...... es muy terco.",
+    "opcje": {
+      "A": "porque",
+      "B": "por qué",
+      "C": "si",
+      "D": "como"
+    },
+    "poprawna_odp": "A"
+  },
+  {
+    "id": 275,
+    "pytanie": "El regalo ...... María os lo he enviado ...... correo.",
+    "opcje": {
+      "A": "por / para",
+      "B": "para / para",
+      "C": "para / por",
+      "D": "por / por"
+    },
+    "poprawna_odp": "C"
+  },
+  {
+    "id": 276,
+    "pytanie": "Necesito un billete ...... Madrid ...... mañana ...... la tarde.",
+    "opcje": {
+      "A": "por / por / para",
+      "B": "por / para / para",
+      "C": "para / por / por",
+      "D": "para / para / por"
+    },
+    "poprawna_odp": "D"
+  },
+  {
+    "id": 277,
+    "pytanie": "Si ...... cansado de ...... aquí, nos ...... a casa.",
+    "opcje": {
+      "A": "eres / estar / vamos",
+      "B": "estás / ser / venimos",
+      "C": "eres / estar / venimos",
+      "D": "estás / estar / vamos"
+    },
+    "poprawna_odp": "D"
+  },
+  {
+    "id": 278,
+    "pytanie": "Anteayer ...... la mañana ...... más tarde porque ...... domingo.",
+    "opcje": {
+      "A": "por / me he levantado / era",
+      "B": "para / me levantó / estaba",
+      "C": "por / me levanté / era",
+      "D": "para / me ha levantado / estaba"
+    },
+    "poprawna_odp": "C"
+  },
+  {
+    "id": 279,
+    "pytanie": "Como tiene ...... problemas, está ...... deprimido.",
+    "opcje": {
+      "A": "muchos / un poco",
+      "B": "pocas / muy",
+      "C": "muchas / poco",
+      "D": "pocos / bastante"
+    },
+    "poprawna_odp": "A"
+  },
+  {
+    "id": 280,
+    "pytanie": "Decidimos hacer un viaje ...... Polonia porque ...... más barato.",
+    "opcje": {
+      "A": "por / era",
+      "B": "por / estaba",
+      "C": "para / era",
+      "D": "para / estaba"
+    },
+    "poprawna_odp": "A"
+  },
+  {
+    "id": 281,
+    "pytanie": "...... en Katowice durante ...... años.",
+    "opcje": {
+      "A": "Viví / muchos",
+      "B": "Vivía / bastantes",
+      "C": "Viví / mucho",
+      "D": "Estaba / pocos"
+    },
+    "poprawna_odp": "A"
+  },
+  {
+    "id": 282,
+    "pytanie": "Estos pantalones ...... muy cómodos, ale ...... rotos. Tengo que comprarme otros.",
+    "opcje": {
+      "A": "están / están",
+      "B": "están / son",
+      "C": "son / están",
+      "D": "son / son"
+    },
+    "poprawna_odp": "C"
+  },
+  {
+    "id": 283,
+    "pytanie": "Ayer ...... estudiando gramática toda la tarde.",
+    "opcje": {
+      "A": "hemos estado",
+      "B": "estuvimos",
+      "C": "estábamos",
+      "D": "habíamos estado"
+    },
+    "poprawna_odp": "B"
+  },
+  {
+    "id": 284,
+    "pytanie": "- ¿Sabes qué ocurrió ayer? -No, no ...... sé.",
+    "opcje": {
+      "A": "la",
+      "B": "los",
+      "C": "lo",
+      "D": "le"
+    },
+    "poprawna_odp": "C"
+  },
+  {
+    "id": 285,
+    "pytanie": "- ¿Estáis perdidas? -Sí, la verdad es que ...... estamos.",
+    "opcje": {
+      "A": "la",
+      "B": "las",
+      "C": "lo",
+      "D": "los"
+    },
+    "poprawna_odp": "C"
+  },
+  {
+    "id": 286,
+    "pytanie": "Su esposa es ...... reconocida científica.",
+    "opcje": {
+      "A": "una",
+      "B": "la",
+      "C": "Ø",
+      "D": "uno"
+    },
+    "poprawna_odp": "A"
+  },
+  {
+    "id": 287,
+    "pytanie": "Este es ...... libro que me regalaste por mi cumpleaños.",
+    "opcje": {
+      "A": "el",
+      "B": "un",
+      "C": "Ø",
+      "D": "la"
+    },
+    "poprawna_odp": "A"
+  },
+  {
+    "id": 288,
+    "pytanie": "Cuenta la historia de una mujer nacida en ...... Sudáfrica del apartheid.",
+    "opcje": {
+      "A": "Ø",
+      "B": "el",
+      "C": "una",
+      "D": "la"
+    },
+    "poprawna_odp": "D"
+  },
+  {
+    "id": 289,
+    "pytanie": "Ya he visto ...... capítulos de Juego de tronos.",
+    "opcje": {
+      "A": "todos",
+      "B": "ningunos",
+      "C": "varios de",
+      "D": "todos los"
+    },
+    "poprawna_odp": "D"
+  },
+  {
+    "id": 290,
+    "pytanie": "¿No conoces a ......? Es que se me ha estropeado el coche.",
+    "opcje": {
+      "A": "alguno mecánico",
+      "B": "ningún mecánico",
+      "C": "ningunos mecánicos",
+      "D": "alguien mecánico"
+    },
+    "poprawna_odp": "B"
+  },
+  {
+    "id": 291,
+    "pytanie": "-¿Ha pasado algo? -Tranquila, ...... ha pasado ......",
+    "opcje": {
+      "A": "no / nada.",
+      "B": "no / algo.",
+      "C": "Ø / nada.",
+      "D": "Ø / algo."
+    },
+    "poprawna_odp": "A"
+  },
+  {
+    "id": 292,
+    "pytanie": "-¿Cuál es tu habitación? -...... al fondo.",
+    "opcje": {
+      "A": "La que está",
+      "B": "La que es",
+      "C": "Que está",
+      "D": "El que es"
+    },
+    "poprawna_odp": "A"
+  },
+  {
+    "id": 293,
+    "pytanie": "Pedro, no ...... más. Ya lo he encontrado: estaba debajo de la mesa.",
+    "opcje": {
+      "A": "lo busques",
+      "B": "la buscas",
+      "C": "búscalo",
+      "D": "lo buscas"
+    },
+    "poprawna_odp": "A"
+  },
+  {
+    "id": 294,
+    "pytanie": "Por favor, no ...... ruido, que quiero dormir.",
+    "opcje": {
+      "A": "hacéis",
+      "B": "haced",
+      "C": "haréis",
+      "D": "hagáis"
+    },
+    "poprawna_odp": "D"
+  },
+  {
+    "id": 295,
+    "pytanie": "Venga, Ignacio, ......, że ya son más de las 11.",
+    "opcje": {
+      "A": "despertarte",
+      "B": "despertaos",
+      "C": "despiértate",
+      "D": "te despierta"
+    },
+    "poprawna_odp": "C"
+  },
+  {
+    "id": 296,
+    "pytanie": "En el año 2050 mi nieto ...... 70 años.",
+    "opcje": {
+      "A": "estará teniendo",
+      "B": "estará",
+      "C": "será",
+      "D": "tendrá"
+    },
+    "poprawna_odp": "D"
+  },
+  {
+    "id": 297,
+    "pytanie": "Si te gustan los caramelos, ...... alguno de esta cestita. No tengas vergüenza.",
+    "opcje": {
+      "A": "coja",
+      "B": "coge",
+      "C": "no cojas",
+      "D": "no coges"
+    },
+    "poprawna_odp": "B"
+  },
+  {
+    "id": 298,
+    "pytanie": "Señores, ¿...... hablar en voz baja? Gracias.",
+    "opcje": {
+      "A": "les importaría",
+      "B": "podríais",
+      "C": "les importarían",
+      "D": "importarían"
+    },
+    "poprawna_odp": "A"
+  },
+  {
+    "id": 299,
+    "pytanie": "Yo que tú, ...... con un especialista.",
+    "opcje": {
+      "A": "consulté",
+      "B": "consultarías",
+      "C": "consultaré",
+      "D": "consultaría"
+    },
+    "poprawna_odp": "D"
+  },
+  {
+    "id": 300,
+    "pytanie": "Cuando abrí los ojos, el monstruo ya ......",
+    "opcje": {
+      "A": "se ha ido.",
+      "B": "fue.",
+      "C": "se había ido.",
+      "D": "no estuvo."
+    },
+    "poprawna_odp": "C"
+  },
+  {
+    "id": 301,
+    "pytanie": "¡Ojalá mis hijos ...... bien!",
+    "opcje": {
+      "A": "son",
+      "B": "sean",
+      "C": "están",
+      "D": "estén"
+    },
+    "poprawna_odp": "D"
+  },
+  {
+    "id": 302,
+    "pytanie": "¿Quieres que te ...... en el mapa los lugares más interesantes?",
+    "opcje": {
+      "A": "indica",
+      "B": "indicamos",
+      "C": "indique",
+      "D": "indicaré"
+    },
+    "poprawna_odp": "C"
+  },
+  {
+    "id": 303,
+    "pytanie": "Supongo que ...... un aumento de sueldo, ¿no?",
+    "opcje": {
+      "A": "necesitas",
+      "B": "exijas",
+      "C": "quieras",
+      "D": "pidas"
+    },
+    "poprawna_odp": "A"
+  },
+  {
+    "id": 304,
+    "pytanie": "Es posible que el próximo año ...... un curso de alemán. Pero todavía no me he decidido.",
+    "opcje": {
+      "A": "empiece",
+      "B": "empezaré",
+      "C": "empiezo",
+      "D": "empieza"
+    },
+    "poprawna_odp": "A"
+  },
+  {
+    "id": 305,
+    "pytanie": "-¿Por qué no está Lucía? -No lo sé, ...... que ...... enferma.",
+    "opcje": {
+      "A": "es probable que",
+      "B": "a lo mejor",
+      "C": "es posible que",
+      "D": "puede que"
+    },
+    "poprawna_odp": "D"
+  },
+  {
+    "id": 306,
+    "pytanie": "Me parece que Ignacio ...... że ...... con él.",
+    "opcje": {
+      "A": "prefiera / vayas",
+      "B": "prefiere / vayas",
+      "C": "prefiere / vas",
+      "D": "prefiera / vas"
+    },
+    "poprawna_odp": "B"
+  },
+  {
+    "id": 307,
+    "pytanie": "Me preocupa que la gente ...... que ...... egoísta.",
+    "opcje": {
+      "A": "piense / soy",
+      "B": "piensen / sea",
+      "C": "piensa / estoy",
+      "D": "piensan / esté"
+    },
+    "poprawna_odp": "B"
+  },
+  {
+    "id": 308,
+    "pytanie": "...... que Jaime fume.",
+    "opcje": {
+      "A": "Creo",
+      "B": "Detesto",
+      "C": "Tal vez",
+      "D": "No hay duda de"
+    },
+    "poprawna_odp": "B"
+  },
+  {
+    "id": 309,
+    "pytanie": "Es natural que Ernesto ...... independizarse. Ya es adulto y gana un buen sueldo.",
+    "opcje": {
+      "A": "quiera",
+      "B": "querría",
+      "C": "quiere",
+      "D": "querrá"
+    },
+    "poprawna_odp": "A"
+  },
+  {
+    "id": 310,
+    "pytanie": "Es horrible że todavía ...... cosas tan feas w el mundo.",
+    "opcje": {
+      "A": "pasan",
+      "B": "ocurran",
+      "C": "suceden",
+      "D": "hay"
+    },
+    "poprawna_odp": "B"
+  },
+  {
+    "id": 311,
+    "pytanie": "Ayer Esteban me dijo que ...... con su nueva novia.",
+    "opcje": {
+      "A": "vaya",
+      "B": "venga",
+      "C": "irá",
+      "D": "iría"
+    },
+    "poprawna_odp": "D"
+  },
+  {
+    "id": 312,
+    "pytanie": "La entrevistadora me preguntó ...... ganar.",
+    "opcje": {
+      "A": "si quiero",
+      "B": "cuánto quería",
+      "C": "cómo podré",
+      "D": "cuándo quise"
+    },
+    "poprawna_odp": "B"
+  },
+  {
+    "id": 313,
+    "pytanie": "El revisor nos ha pedido że ...... los billetes.",
+    "opcje": {
+      "A": "le enseñamos",
+      "B": "le enseñemos",
+      "C": "lo enseñemos",
+      "D": "lo enseñamos"
+    },
+    "poprawna_odp": "B"
+  },
+  {
+    "id": 314,
+    "pytanie": "Nos contaron que ...... habían asistido a un concierto genial.",
+    "opcje": {
+      "A": "la semana que viene",
+      "B": "al día siguiente",
+      "C": "dos semanas después",
+      "D": "el día anterior"
+    },
+    "poprawna_odp": "D"
+  },
+  {
+    "id": 315,
+    "pytanie": "-¿Para que me ...... un consejo si luego no lo sigues? -Para que ...... útil.",
+    "opcje": {
+      "A": "pides / te sientas",
+      "B": "pides / te sientes",
+      "C": "pides / te sientes",
+      "D": "pides / te sientas"
+    },
+    "poprawna_odp": "A"
+  },
+  {
+    "id": 316,
+    "pytanie": "Cuando ...... pequeña, a Ana ...... cantar canciones de Disney.",
+    "opcje": {
+      "A": "fue / les gustó",
+      "B": "era / le gustaba",
+      "C": "fue / la gusta",
+      "D": "sea / le gusten"
+    },
+    "poprawna_odp": "B"
+  },
+  {
+    "id": 317,
+    "pytanie": "Cuando ...... que te ...... una mano, ......",
+    "opcje": {
+      "A": "tengas ganas de / echamos / nos avisarás",
+      "B": "quieras / echamos / pídenosla",
+      "C": "deseas / echemos / llámanos",
+      "D": "necesites / echemos / dínoslo"
+    },
+    "poprawna_odp": "D"
+  },
+  {
+    "id": 318,
+    "pytanie": "Estaré satisfecho aunque no ...... el trabajo. En realidad no me importa.",
+    "opcje": {
+      "A": "consigo",
+      "B": "conseguiré",
+      "C": "conseguiría",
+      "D": "consiga"
+    },
+    "poprawna_odp": "D"
+  },
+  {
+    "id": 319,
+    "pytanie": "Aunque ...... todos los días por seguir la dieta, no adelgazo. Ya no sé qué hacer.",
+    "opcje": {
+      "A": "me esfuerzo",
+      "B": "me esfuerce",
+      "C": "me esforzaré",
+      "D": "me había esforzado"
+    },
+    "poprawna_odp": "A"
+  },
+  {
+    "id": 320,
+    "pytanie": "En la carretera había ...... curvas que ......",
+    "opcje": {
+      "A": "tantas / nos mareemos",
+      "B": "tanto / me mareo",
+      "C": "tantas / me mareé",
+      "D": "tanto / me mareó"
+    },
+    "poprawna_odp": "C"
+  },
+  {
+    "id": 321,
+    "pytanie": "No entendía nada, ...... hice algunas preguntas.",
+    "opcje": {
+      "A": "así que",
+      "B": "cuando",
+      "C": "de un modo que",
+      "D": "porque"
+    },
+    "poprawna_odp": "A"
+  },
+  {
+    "id": 322,
+    "pytanie": "Estábamos ...... comer cuando ...... la luz.",
+    "opcje": {
+      "A": "de / se iría",
+      "B": "a punto de / se fue",
+      "C": "para / se iba",
+      "D": "a / se vaya"
+    },
+    "poprawna_odp": "B"
+  },
+  {
+    "id": 323,
+    "pytanie": "Para que Ana ...... con nosotros, ...... intentar że esté contenta.",
+    "opcje": {
+      "A": "siga colaborando / tenemos que",
+      "B": "continúa colaborando / debemos",
+      "C": "empiece colaborar / tenemos",
+      "D": "póngase a colaborar / debemos"
+    },
+    "poprawna_odp": "A"
+  },
+  {
+    "id": 324,
+    "pytanie": "Cuando ...... llover, ...... setas.",
+    "opcje": {
+      "A": "empiece / nos comeremos las",
+      "B": "deje / buscaremos más",
+      "C": "se ponga a / nos pongamos a buscar",
+      "D": "pare de / continuaremos buscando"
+    },
+    "poprawna_odp": "B"
+  },
+  {
+    "id": 325,
+    "pytanie": "No creo que ...... los parques todas las noches.",
+    "opcje": {
+      "A": "se rieguen",
+      "B": "se riega",
+      "C": "se riegue",
+      "D": "se riegan"
+    },
+    "poprawna_odp": "A"
+  },
+  {
+    "id": 326,
+    "pytanie": "Es imposible que ...... de todo lo que ocurrió.",
+    "opcje": {
+      "A": "os acordéis",
+      "B": "acuerde",
+      "C": "nos acordamos",
+      "D": "se acuerdan"
+    },
+    "poprawna_odp": "A"
+  },
+  {
+    "id": 327,
+    "pytanie": "Me costó un buen rato ......, ale luego ...... dormido muy profundamente.",
+    "opcje": {
+      "A": "dormir / se quedó",
+      "B": "dormirme / me quedé",
+      "C": "dormirse / me quedaba",
+      "D": "dormirnos / quedamos"
+    },
+    "poprawna_odp": "B"
+  },
+  {
+    "id": 328,
+    "pytanie": "Me parece że últimamente Laura ...... un poco rara, creo que ...... enfadada.",
+    "opcje": {
+      "A": "es / sea",
+      "B": "sea / esté",
+      "C": "está / está",
+      "D": "esté / es"
+    },
+    "poprawna_odp": "C"
+  },
+  {
+    "id": 329,
+    "pytanie": "Le asusta ...... solo. Es uno de sus grandes miedos.",
+    "opcje": {
+      "A": "quedarse",
+      "B": "quedarle",
+      "C": "que le quede",
+      "D": "que se queda"
+    },
+    "poprawna_odp": "A"
+  },
+  {
+    "id": 330,
+    "pytanie": "Cuando iba a salir, la puerta ...... cerrada y ...... histérico porque creía que ...... encerrado en el edificio.",
+    "opcje": {
+      "A": "fue / se puso / se ha quedado",
+      "B": "estuvo / me ponía / estaba",
+      "C": "estaba / me puse / me había quedado",
+      "D": "fue / me puso / me volví"
+    },
+    "poprawna_odp": "C"
   }
 ]
